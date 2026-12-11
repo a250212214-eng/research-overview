@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股上周涨幅复盘 | 2026年12月7日 — 12月13日</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f6fa; color: #2d3436; line-height: 1.7; padding: 24px; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #fff;
+    border-radius: 16px; padding: 32px 40px; margin-bottom: 24px; }
+  .header h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+  .header .subtitle { font-size: 15px; opacity: 0.8; }
+  .header .date-tag { display: inline-block; background: rgba(255,255,255,0.15);
+    padding: 4px 14px; border-radius: 20px; font-size: 13px; margin-top: 10px; }
+  .tldr { background: #fff; border-radius: 12px; padding: 24px 28px; margin-bottom: 24px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 4px solid #e74c3c; }
+  .tldr h2 { font-size: 18px; margin-bottom: 12px; color: #1a1a2e; }
+  .tldr p { font-size: 14px; color: #555; margin-bottom: 8px; }
+  .tldr .highlight { color: #e74c3c; font-weight: 600; }
+  .tldr .highlight-green { color: #27ae60; font-weight: 600; }
+  .section { background: #fff; border-radius: 12px; padding: 28px; margin-bottom: 24px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  .section h2 { font-size: 20px; font-weight: 700; color: #1a1a2e; margin-bottom: 16px;
+    padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
+  .section h3 { font-size: 16px; font-weight: 600; color: #2d3436; margin: 18px 0 10px; }
+  .chart-box { width: 100%; height: 380px; margin: 16px 0; }
+  .chart-box-sm { width: 100%; height: 340px; margin: 16px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0; }
+  th { background: #f8f9fa; padding: 10px 12px; text-align: left; font-weight: 600;
+    color: #2d3436; border-bottom: 2px solid #e0e0e0; }
+  td { padding: 8px 12px; border-bottom: 1px solid #f0f0f0; color: #555; }
+  tr:hover td { background: #fafbfc; }
+  .red { color: #e74c3c; font-weight: 600; }
+  .green { color: #27ae60; font-weight: 600; }
+  .flat { color: #7f8c8d; font-weight: 600; }
+  .daily-card { border-radius: 10px; padding: 20px 24px; margin-bottom: 16px;
+    border: 1px solid #e8e8e8; background: #fff; }
+  .daily-card.mon { border-left: 4px solid #e74c3c; }
+  .daily-card.tue { border-left: 4px solid #27ae60; }
+  .daily-card.wed { border-left: 4px solid #e74c3c; }
+  .daily-card.thu { border-left: 4px solid #27ae60; }
+  .daily-card.fri { border-left: 4px solid #e74c3c; }
+  .daily-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .daily-header .day { font-size: 16px; font-weight: 700; color: #1a1a2e; }
+  .daily-header .idx { font-size: 13px; color: #666; }
+  .daily-tags { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+  .tag { display: inline-block; padding: 3px 10px; border-radius: 4px; font-size: 12px; font-weight: 500; }
+  .tag-up { background: #fde8e8; color: #c0392b; }
+  .tag-down { background: #e8f8e8; color: #27ae60; }
+  .tag-info { background: #e8f0fe; color: #1a73e8; }
+  .daily-body { font-size: 13px; color: #555; }
+  .daily-body p { margin-bottom: 6px; }
+  .daily-body strong { color: #2d3436; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 768px) { .grid-2 { grid-template-columns: 1fr; } }
+  .summary-box { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff;
+    border-radius: 12px; padding: 24px 28px; margin-bottom: 24px; }
+  .summary-box h2 { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); }
+  .summary-box p { font-size: 14px; margin-bottom: 8px; opacity: 0.95; }
+  .summary-box strong { font-weight: 700; }
+  .source { font-size: 12px; color: #999; margin-top: 8px; padding-top: 8px; border-top: 1px dashed #e0e0e0; }
+  .disclaimer { background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 8px;
+    padding: 16px 20px; margin-top: 24px; font-size: 12px; color: #856404; line-height: 1.8; }
+</style>
+<!-- AUTH_GATE --><script src="auth.js"></script></head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>A股上周涨幅复盘</h1>
+    <div class="subtitle">市场热点深度解析 | 每日上涨热点梳理（数据自动生成版）</div>
+    <span class="date-tag">2026年12月7日 — 12月13日</span>
+  </div>
+
+  <div class="tldr">
+    <h2>核心结论</h2>
+    <p>本周A股主要指数方面，<span class="highlight">中证500 周涨 +1.12%</span> 表现最强，<span class="highlight-green">北证50 周跌 2.21%</span> 相对最弱。</p><p>31 个申万一级行业中 <span class="highlight">26 个上涨、5 个下跌</span>；强势方向为 <span class="highlight">社会服务、美容护理、食品饮料</span>，弱势方向为 <span class="highlight-green">电子、通信、国防军工</span>。</p><p>概念涨幅居前：<span class="highlight">旅游酒店 +15.45%</span>、<span class="highlight">旅游概念 +10.65%</span>、<span class="highlight">社区团购 +10.19%</span>、<span class="highlight">冰雪经济 +9.85%</span>、<span class="highlight">调味品概念 +8.79%</span>。</p><p>全周涨停家数从 51 只（周一 12/7）到 57 只（周五 12/11），最高连板 5 板；日均成交 1.59 万亿。</p>
+  </div>
+
+  <div class="section">
+    <h2>一、主要指数周涨跌幅</h2>
+    <p style="font-size:14px;color:#666;margin-bottom:8px;">周涨跌幅基期为区间首日前一交易日（12-04）收盘。</p>
+    <div id="chart-index" class="chart-box"></div>
+    <table>
+      <thead><tr><th>指数</th><th>代码</th><th>收盘点位</th><th>周涨跌幅</th><th>风格特征</th></tr></thead>
+      <tbody><tr><td>中证500</td><td>000905.SH</td><td>6,486.88</td><td class="red">+1.12%</td><td>中盘</td></tr><tr><td>中证1000</td><td>000852.SH</td><td>6,135.91</td><td class="red">+1.09%</td><td>小盘</td></tr><tr><td>红利指数</td><td>000015.SH</td><td>3,299.98</td><td class="red">+0.98%</td><td>高股息</td></tr><tr><td>上证指数</td><td>000001.SH</td><td>3,629.10</td><td class="red">+0.29%</td><td>沪市主板</td></tr><tr><td>科创200</td><td>000699.SH</td><td>1,165.43</td><td class="green">-0.08%</td><td>科创小盘</td></tr><tr><td>深证成指</td><td>399001.SZ</td><td>10,684.36</td><td class="green">-0.16%</td><td>深市成指</td></tr><tr><td>沪深300</td><td>000300.SH</td><td>3,989.75</td><td class="green">-0.40%</td><td>权重核心</td></tr><tr><td>上证50</td><td>000016.SH</td><td>2,799.54</td><td class="green">-0.82%</td><td>大盘蓝筹</td></tr><tr><td>科创50</td><td>000688.SH</td><td>1,347.97</td><td class="green">-0.96%</td><td>硬科技</td></tr><tr><td>创业板指</td><td>399006.SZ</td><td>2,316.96</td><td class="green">-1.58%</td><td>成长风向标</td></tr><tr><td>北证50</td><td>899050.BJ</td><td>810.76</td><td class="green">-2.21%</td><td>北交所</td></tr></tbody>
+    </table>
+    <div class="source">数据来源：腾讯财经 | 数据时点：2026-12-11收盘</div>
+  </div>
+
+  <div class="section">
+    <h2>二、申万一级行业涨跌排名</h2>
+    <p style="font-size:14px;color:#666;margin-bottom:8px;">31 个申万一级行业中 26 涨 5 跌 个。周涨跌幅采用 5 日口径（基期同为 12-04 收盘）。</p>
+    <div id="chart-sector" class="chart-box"></div>
+    <h3>涨幅前五行业</h3>
+    <table><thead><tr><th>行业</th><th>周涨跌幅</th><th>5日主力净额（亿）</th></tr></thead>
+      <tbody><tr><td>社会服务</td><td class="red">+9.10%</td><td class="red">+12.6</td></tr><tr><td>美容护理</td><td class="red">+8.10%</td><td class="red">+15.7</td></tr><tr><td>食品饮料</td><td class="red">+7.81%</td><td class="red">+7.0</td></tr><tr><td>商贸零售</td><td class="red">+6.01%</td><td class="red">+11.5</td></tr><tr><td>轻工制造</td><td class="red">+5.50%</td><td class="green">-0.6</td></tr></tbody></table>
+    <h3>跌幅前五行业</h3>
+    <table><thead><tr><th>行业</th><th>周涨跌幅</th><th>5日主力净额（亿）</th></tr></thead>
+      <tbody><tr><td>计算机</td><td class="green">-0.02%</td><td class="green">-139.0</td></tr><tr><td>银行</td><td class="green">-0.07%</td><td class="green">-56.6</td></tr><tr><td>电子</td><td class="green">-0.82%</td><td class="green">-49.3</td></tr><tr><td>通信</td><td class="green">-0.98%</td><td class="green">-49.9</td></tr><tr><td>国防军工</td><td class="green">-1.50%</td><td class="green">-26.6</td></tr></tbody></table>
+    <div class="source">数据来源：东方财富（申万一级口径） | 数据时点：2026-12-11收盘</div>
+  </div>
+
+  <div class="section">
+    <h2>三、每日成交额变化</h2>
+    <p style="font-size:14px;color:#666;margin-bottom:8px;">沪深两市每日成交额（上证指数 + 深证综指）。</p>
+    <div id="chart-volume" class="chart-box-sm"></div>
+    <div class="source">数据来源：腾讯财经 | 单位：万亿</div>
+  </div>
+
+  <div class="section">
+    <h2>四、概念板块涨幅TOP10</h2>
+    <p style="font-size:14px;color:#666;margin-bottom:8px;">按 5 日涨跌幅排序（基期同为 12-04 收盘）。</p>
+    <div id="chart-concept" class="chart-box-sm"></div>
+    <div class="source">数据来源：东方财富 | 数据时点：2026-12-11收盘</div>
+  </div>
+
+  <div class="section">
+    <h2>五、资金流向</h2>
+    <p style="font-size:14px;color:#666;margin-bottom:8px;">按申万一级行业 5 日主力净额（f164 口径）排序。</p>
+    <div class="grid-2">
+      <div>
+        <h3 style="color:#c0392b;">主力净流入行业TOP5</h3>
+        <table><thead><tr><th>行业</th><th>净流入（亿）</th></tr></thead><tbody><tr><td>机械设备</td><td class="red">+40.3</td></tr><tr><td>电力设备</td><td class="red">+18.3</td></tr><tr><td>有色金属</td><td class="red">+16.7</td></tr><tr><td>美容护理</td><td class="red">+15.7</td></tr><tr><td>汽车</td><td class="red">+14.4</td></tr></tbody></table>
+      </div>
+      <div>
+        <h3 style="color:#27ae60;">主力净流出行业TOP5</h3>
+        <table><thead><tr><th>行业</th><th>净流出（亿）</th></tr></thead><tbody><tr><td>家用电器</td><td class="green">-38.8</td></tr><tr><td>电子</td><td class="green">-49.3</td></tr><tr><td>通信</td><td class="green">-49.9</td></tr><tr><td>银行</td><td class="green">-56.6</td></tr><tr><td>计算机</td><td class="green">-139.0</td></tr></tbody></table>
+      </div>
+    </div>
+    <div class="source">数据来源：东方财富 | 数据时点：2026-12-11收盘</div>
+  </div>
+
+  <div class="section">
+    <h2>六、每日上涨热点详解</h2>
+    <p style="font-size:14px;color:#666;margin-bottom:16px;">按交易日梳理成交额、涨停家数、涨停最集中的板块与连板梯队（数据自动汇总）。</p>
+
+    <div class="daily-card mon">
+      <div class="daily-header">
+        <span class="day">12月7日（周一）| 涨停 51 只 · 跌停 42 只</span>
+        <span class="idx">沪指 <span class="green">-0.50%</span> | 深成指 <span class="green">-0.95%</span> | 创业板指 <span class="green">-2.25%</span></span>
+      </div>
+      <div class="daily-body">
+        <p><strong>成交额</strong>：1.57万亿（较前日 -0.45万亿）| <strong>涨停</strong>：51只 | <strong>跌停</strong>：42只</p>
+        <p><strong>涨停最集中的板块</strong>：</p>
+        <div class="daily-tags"><span class="tag tag-up">装修建材 4家</span><span class="tag tag-up">IT服务Ⅱ 3家</span><span class="tag tag-up">通用设备 3家</span><span class="tag tag-up">非白酒 3家</span><span class="tag tag-up">家居用品 2家</span></div>
+        <p><strong>连板梯队</strong>：华映科技(000536) 4连板、格尔软件(603232) 4连板、神州信息(000555) 3连板、博菲电气(001255) 3连板、电科网安(002268) 3连板、四通股份(603838) 2连板、华立股份(603038) 2连板、捷荣技术(002855) 2连板</p>
+      </div>
+    </div>
+    <div class="daily-card tue">
+      <div class="daily-header">
+        <span class="day">12月8日（周二）| 涨停 108 只 · 跌停 4 只</span>
+        <span class="idx">沪指 <span class="red">+1.08%</span> | 深成指 <span class="red">+1.59%</span> | 创业板指 <span class="red">+1.51%</span></span>
+      </div>
+      <div class="daily-body">
+        <p><strong>成交额</strong>：1.56万亿（较前日 -0.02万亿）| <strong>涨停</strong>：108只 | <strong>跌停</strong>：4只</p>
+        <p><strong>涨停最集中的板块</strong>：</p>
+        <div class="daily-tags"><span class="tag tag-up">通用设备 10家</span><span class="tag tag-up">汽车零部 8家</span><span class="tag tag-up">房地产开 7家</span><span class="tag tag-up">半导体 6家</span><span class="tag tag-up">专用设备 5家</span></div>
+        <p><strong>连板梯队</strong>：电科网安(002268) 4连板、捷荣技术(002855) 3连板、华立股份(603038) 3连板、长虹美菱(000521) 3连板、西安饮食(000721) 2连板、中央商场(600280) 2连板、绿康生化(002868) 2连板、会稽山(601579) 2连板</p>
+      </div>
+    </div>
+    <div class="daily-card wed">
+      <div class="daily-header">
+        <span class="day">12月9日（周三）| 涨停 53 只 · 跌停 7 只</span>
+        <span class="idx">沪指 <span class="green">-0.12%</span> | 深成指 <span class="green">-0.94%</span> | 创业板指 <span class="green">-1.35%</span></span>
+      </div>
+      <div class="daily-body">
+        <p><strong>成交额</strong>：1.42万亿（较前日 -0.14万亿）| <strong>涨停</strong>：53只 | <strong>跌停</strong>：7只</p>
+        <p><strong>涨停最集中的板块</strong>：</p>
+        <div class="daily-tags"><span class="tag tag-up">汽车零部 4家</span><span class="tag tag-up">计算机设 3家</span><span class="tag tag-up">IT服务Ⅱ 3家</span><span class="tag tag-up">自动化设 3家</span><span class="tag tag-up">酒店餐饮 2家</span></div>
+        <p><strong>连板梯队</strong>：电科网安(002268) 5连板、长虹美菱(000521) 4连板、西安饮食(000721) 3连板、新坐标(603040) 3连板、会稽山(601579) 3连板、银宝山新(002786) 2连板、诚邦股份(603316) 2连板、奥普光电(002338) 2连板</p>
+      </div>
+    </div>
+    <div class="daily-card thu">
+      <div class="daily-header">
+        <span class="day">12月10日（周四）| 涨停 59 只 · 跌停 1 只</span>
+        <span class="idx">沪指 <span class="red">+0.49%</span> | 深成指 <span class="red">+1.20%</span> | 创业板指 <span class="red">+1.52%</span></span>
+      </div>
+      <div class="daily-body">
+        <p><strong>成交额</strong>：1.67万亿（较前日 +0.25万亿）| <strong>涨停</strong>：59只 | <strong>跌停</strong>：1只</p>
+        <p><strong>涨停最集中的板块</strong>：</p>
+        <div class="daily-tags"><span class="tag tag-up">旅游及景 6家</span><span class="tag tag-up">通信服务 3家</span><span class="tag tag-up">汽车零部 3家</span><span class="tag tag-up">房地产开 3家</span><span class="tag tag-up">通用设备 2家</span></div>
+        <p><strong>连板梯队</strong>：西安饮食(000721) 4连板、会稽山(601579) 4连板、银宝山新(002786) 3连板、诚邦股份(603316) 3连板、二六三(002467) 3连板、百傲化学(603360) 3连板、华新精科(603370) 2连板、快克智能(603203) 2连板</p>
+      </div>
+    </div>
+    <div class="daily-card fri">
+      <div class="daily-header">
+        <span class="day">12月11日（周五）| 涨停 57 只 · 跌停 6 只</span>
+        <span class="idx">沪指 <span class="green">-0.65%</span> | 深成指 <span class="green">-1.03%</span> | 创业板指 <span class="green">-0.96%</span></span>
+      </div>
+      <div class="daily-body">
+        <p><strong>成交额</strong>：1.71万亿（较前日 +0.05万亿）| <strong>涨停</strong>：57只 | <strong>跌停</strong>：6只</p>
+        <p><strong>涨停最集中的板块</strong>：</p>
+        <div class="daily-tags"><span class="tag tag-up">电力 4家</span><span class="tag tag-up">包装印刷 4家</span><span class="tag tag-up">旅游及景 3家</span><span class="tag tag-up">IT服务Ⅱ 3家</span><span class="tag tag-up">一般零售 3家</span></div>
+        <p><strong>连板梯队</strong>：西安饮食(000721) 5连板、峨眉山Ａ(000888) 3连板、华新精科(603370) 3连板、东信和平(002017) 3连板、富奥股份(000030) 2连板、桂林旅游(000978) 2连板、一鸣食品(605179) 2连板、冰山冷热(000530) 2连板</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="summary-box">
+    <h2>七、市场主线与情绪分析（量化口径）</h2>
+    <p><strong>市场环境判断</strong>：修复档 — 涨停家数与连板高度同步抬升，赚钱效应回暖。</p><p><strong>最强方向</strong>：社会服务（周 +9.10%，5日主力净额 12.6 亿）；弱势方向：国防军工（-1.50%）。</p><p><strong>资金主线</strong>：净流入居前 机械设备（40.3 亿）、电力设备（18.3 亿）；净流出居前 计算机（-139.0 亿）。</p><p><strong>题材热点</strong>：旅游酒店（+15.45%）、旅游概念（+10.65%）、社区团购（+10.19%）、冰雪经济（+9.85%）、调味品概念（+8.79%）。</p><p><strong>情绪周期</strong>：涨停家数 [51, 108, 53, 59, 57]，最高连板 [4, 4, 5, 4, 5]；日均成交 1.59 万亿。</p><p><strong>后续观察重点</strong>：① 连板高度能否维持/突破（投机情绪温度计）；② 资金净流入方向能否延续（主线确认信号）；③ 两市成交额能否回升至 2 万亿以上（增量资金信号）。</p>
+  </div>
+
+  <div class="disclaimer">
+    <strong>免责声明</strong>：以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。
+  </div>
+
+  <div style="text-align:center;padding:20px;font-size:12px;color:#999;">
+    数据来源：腾讯财经、东方财富 | 报告生成时间：2026-12-11 16:00（服务器自动生成）
+  </div>
+
+</div>
+
+<script>
+echarts.init(document.getElementById('chart-index')).setOption({
+  tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+  grid: { left: '8%', right: '5%', bottom: '10%', top: '8%' },
+  xAxis: { type: 'category', data: ['中证500','中证1000','红利指数','上证指数','科创200','深证成指','沪深300','上证50','科创50','创业板指','北证50'], axisLabel: { fontSize: 11, rotate: 20 } },
+  yAxis: { type: 'value', name: '周涨跌幅(%)', axisLabel: { formatter: '{value}%' } },
+  series: [{ type: 'bar', data: [{value:1.12,itemStyle:{color:'#e74c3c'}},{value:1.09,itemStyle:{color:'#e74c3c'}},{value:0.98,itemStyle:{color:'#e74c3c'}},{value:0.29,itemStyle:{color:'#e74c3c'}},{value:-0.08,itemStyle:{color:'#27ae60'}},{value:-0.16,itemStyle:{color:'#27ae60'}},{value:-0.40,itemStyle:{color:'#27ae60'}},{value:-0.82,itemStyle:{color:'#27ae60'}},{value:-0.96,itemStyle:{color:'#27ae60'}},{value:-1.58,itemStyle:{color:'#27ae60'}},{value:-2.21,itemStyle:{color:'#27ae60'}}],
+    label: { show: true, position: 'top',
+      formatter: function(p){ return (p.value > 0 ? '+' : '') + p.value + '%'; },
+      fontSize: 11, color: '#555' }, barWidth: '50%' }]
+});
+echarts.init(document.getElementById('chart-sector')).setOption({
+  tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+  grid: { left: '15%', right: '8%', bottom: '5%', top: '5%' },
+  xAxis: { type: 'value', name: '周涨跌幅(%)', axisLabel: { formatter: '{value}%' } },
+  yAxis: { type: 'category', data: ['社会服务','美容护理','食品饮料','商贸零售','轻工制造','计算机','银行','电子','通信','国防军工'], axisLabel: { fontSize: 12 } },
+  series: [{ type: 'bar', data: [{value:9.10,itemStyle:{color:'#e74c3c'}},{value:8.10,itemStyle:{color:'#e74c3c'}},{value:7.81,itemStyle:{color:'#e74c3c'}},{value:6.01,itemStyle:{color:'#e74c3c'}},{value:5.50,itemStyle:{color:'#e74c3c'}},{value:-0.02,itemStyle:{color:'#27ae60'}},{value:-0.07,itemStyle:{color:'#27ae60'}},{value:-0.82,itemStyle:{color:'#27ae60'}},{value:-0.98,itemStyle:{color:'#27ae60'}},{value:-1.50,itemStyle:{color:'#27ae60'}}],
+    label: { show: true, position: 'right',
+      formatter: function(p){ return (p.value > 0 ? '+' : '') + p.value + '%'; },
+      fontSize: 11, color: '#555' }, barWidth: '55%' }]
+});
+echarts.init(document.getElementById('chart-volume')).setOption({
+  tooltip: { trigger: 'axis' },
+  grid: { left: '8%', right: '5%', bottom: '10%', top: '10%' },
+  xAxis: { type: 'category', data: ['周一 12/7','周二 12/8','周三 12/9','周四 12/10','周五 12/11'], axisLabel: { fontSize: 12 } },
+  yAxis: { type: 'value', name: '成交额(万亿)', min: 1.28, max: 1.89 },
+  series: [{ type: 'bar', data: [{value:1.57,itemStyle:{color:'#3498db'}},{value:1.56,itemStyle:{color:'#3498db'}},{value:1.42,itemStyle:{color:'#3498db'}},{value:1.67,itemStyle:{color:'#3498db'}},{value:1.71,itemStyle:{color:'#3498db'}}],
+    label: { show: true, position: 'top', formatter: '{c}万亿', fontSize: 12, color: '#555' },
+    barWidth: '45%',
+    markLine: { data: [{ type: 'average', name: '日均' }],
+      lineStyle: { color: '#e67e22', type: 'dashed' },
+      label: { formatter: '日均: {c}万亿', color: '#e67e22' } } }]
+});
+echarts.init(document.getElementById('chart-concept')).setOption({
+  tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+  grid: { left: '22%', right: '8%', bottom: '5%', top: '5%' },
+  xAxis: { type: 'value', name: '周涨跌幅(%)', axisLabel: { formatter: '{value}%' } },
+  yAxis: { type: 'category', data: ['轮毂电机','托育服务','地摊经济','预制菜概念','乳业','调味品概念','冰雪经济','社区团购','旅游概念','旅游酒店'], axisLabel: { fontSize: 12 }, inverse: true },
+  series: [{ type: 'bar', data: [{value:7.21,itemStyle:{color:'#e74c3c'}},{value:7.36,itemStyle:{color:'#e74c3c'}},{value:8.25,itemStyle:{color:'#e74c3c'}},{value:8.35,itemStyle:{color:'#e74c3c'}},{value:8.62,itemStyle:{color:'#e74c3c'}},{value:8.79,itemStyle:{color:'#e74c3c'}},{value:9.85,itemStyle:{color:'#e74c3c'}},{value:10.19,itemStyle:{color:'#e74c3c'}},{value:10.65,itemStyle:{color:'#e74c3c'}},{value:15.45,itemStyle:{color:'#e74c3c'}}],
+    label: { show: true, position: 'right', formatter: '+{c}%', fontSize: 11, color: '#555' },
+    barWidth: '55%' }]
+});
+</script>
+</body>
+</html>
