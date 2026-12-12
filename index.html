@@ -402,66 +402,105 @@ function filterDaily(v){
   });
 }
 
-// ── 日报：运行时全量同步（服务器推送后自动补齐，含历史缺口） ──
+// ── 日报：同源 daily-index.json 同步（2026-12-12 起，不再依赖 api.github.com） ──
 (function(){
+  var INDEX_URL = 'daily-index.json';
   var TREE = 'https://api.github.com/repos/a250212214-eng/research-overview/git/trees/main?recursive=1';
-  async function syncDailyFull(){
-    var wrap = document.getElementById('dailyList'); if (!wrap) return;
-    var map = {};
-    try {
-      var r = await fetch(TREE, {headers: {'Accept': 'application/vnd.github+json'}});
-      if (!r.ok) return;
-      var j = await r.json();
-      (j.tree || []).forEach(function(t) {
-        var mm = /^(\d{4}-\d{2})\/(\d{4}-\d{2}-\d{2})\.html$/.exec(t.path || '');
-        if (mm) map[mm[2]] = mm[1] + '/' + mm[2] + '.html';
-      });
-    } catch (e) { return; }
-    if (!Object.keys(map).length) return;
-    // 合并页面上已有的静态条目（本地快照可能含线上已无的项，保留）
-    wrap.querySelectorAll('.d-item').forEach(function(a) {
+  function statusBox(){
+    var box = document.getElementById('dailySync');
+    if (!box) {
+      box = document.createElement('div');
+      box.id = 'dailySync';
+      box.style.cssText = 'font-size:12px;color:var(--muted);margin:6px 0 10px';
+      var h3 = document.querySelector('#sec-daily h3');
+      var wrap0 = document.getElementById('dailyList');
+      if (h3 && h3.parentNode) h3.parentNode.insertBefore(box, h3.nextSibling);
+      else if (wrap0 && wrap0.parentNode) wrap0.parentNode.insertBefore(box, wrap0);
+    }
+    return box;
+  }
+  function setStatus(msg){
+    var box = statusBox();
+    if (box) box.textContent = msg || '';
+  }
+  function applyMap(map){
+    var wrap = document.getElementById('dailyList');
+    if (!wrap) return false;
+    var merged = {};
+    Object.keys(map || {}).forEach(function(d){
+      if (/^\d{4}-\d{2}-\d{2}$/.test(d) && map[d]) merged[d] = map[d];
+    });
+    wrap.querySelectorAll('.d-item').forEach(function(a){
       var dt = a.querySelector('.d-date'); if (!dt) return;
       var d = dt.textContent.trim();
-      if (/^\d{4}-\d{2}-\d{2}$/.test(d) && !map[d]) {
-        map[d] = a.getAttribute('href') || (d.slice(0, 7) + '/' + d + '.html');
+      if (/^\d{4}-\d{2}-\d{2}$/.test(d) && !merged[d]) {
+        merged[d] = a.getAttribute('href') || (d.slice(0, 7) + '/' + d + '.html');
       }
     });
-    var dates = Object.keys(map).sort().reverse();
-    var before = Array.prototype.map.call(
-      wrap.querySelectorAll('.d-item .d-date'),
-      function(x){ return x.textContent.trim(); }
-    ).join(',');
-    if (before === dates.join(',')) return;   // 已一致，不动 DOM
-    var groups = {}, order = [];
-    dates.forEach(function(d) {
-      var mk = d.slice(0, 7);
-      if (!groups[mk]) { groups[mk] = []; order.push(mk); }
-      groups[mk].push(d);
-    });
-    var html = '';
-    order.forEach(function(mk) {
-      html += '<div class="month-group"><div class="month-title">📁 ' + mk
-            + ' <span class="month-count">' + groups[mk].length + ' 期</span></div><div class="d-list">';
-      groups[mk].forEach(function(d) {
-        html += '<a class="d-item" href="' + map[d] + '" target="_blank">'
-             + '<span class="d-date">' + d + '</span>'
-             + '<span class="d-title">调研纪要日报</span>'
-             + '<span class="d-tag">在线</span></a>';
+    var dates = Object.keys(merged).sort().reverse();
+    if (!dates.length) return false;
+    var before = Array.prototype.map.call(wrap.querySelectorAll('.d-item .d-date'),
+      function(x){ return x.textContent.trim(); }).join(',');
+    if (before !== dates.join(',')) {
+      var groups = {}, order = [];
+      dates.forEach(function(d){
+        var mk = d.slice(0, 7);
+        if (!groups[mk]) { groups[mk] = []; order.push(mk); }
+        groups[mk].push(d);
       });
-      html += '</div></div>';
-    });
-    wrap.innerHTML = html;
+      var out = '';
+      order.forEach(function(mk){
+        out += '<div class="month-group"><div class="month-title">📁 ' + mk
+             + ' <span class="month-count">' + groups[mk].length + ' 期</span></div><div class="d-list">';
+        groups[mk].forEach(function(d){
+          out += '<a class="d-item" href="' + merged[d] + '" target="_blank">'
+               + '<span class="d-date">' + d + '</span>'
+               + '<span class="d-title">调研纪要日报</span>'
+               + '<span class="d-tag">在线</span></a>';
+        });
+        out += '</div></div>';
+      });
+      wrap.innerHTML = out;
+    }
     var n = dates.length;
     var h3 = document.querySelector('#sec-daily h3');
     if (h3) h3.innerHTML = h3.innerHTML.replace(/共\s*\d+\s*期/, '共 ' + n + ' 期');
-    document.querySelectorAll('.stat').forEach(function(s) {
+    document.querySelectorAll('.stat').forEach(function(s){
       var k = s.querySelector('.k'), v = s.querySelector('.v');
       if (k && v && k.textContent.indexOf('每日日报') >= 0) v.textContent = n;
     });
     var nc = document.querySelector('.ncard[href="#/stock/daily"] .s');
     if (nc) nc.textContent = n + ' 期 · 调研纪要';
+    return true;
   }
-  syncDailyFull();
+  async function loadIndex(attempt){
+    try {
+      var url = attempt === 0 ? INDEX_URL : INDEX_URL + '?t=' + Date.now();
+      var r = await fetch(url, {cache: 'no-store'});
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      var j = await r.json();
+      if (j && j.dates && applyMap(j.dates)) { setStatus(''); return true; }
+    } catch (e) {}
+    if (attempt < 2) {
+      await new Promise(function(res){ setTimeout(res, 600 * (attempt + 1)); });
+      return loadIndex(attempt + 1);
+    }
+    return false;
+  }
+  async function fallbackTree(){
+    try {
+      var r = await fetch(TREE + '&t=' + Date.now(), {headers: {'Accept': 'application/vnd.github+json'}});
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      var j = await r.json(), map = {};
+      (j.tree || []).forEach(function(t){
+        var mm = /^(\d{4}-\d{2})\/(\d{4}-\d{2}-\d{2})\.html$/.exec(t.path || '');
+        if (mm) map[mm[2]] = mm[1] + '/' + mm[2] + '.html';
+      });
+      if (applyMap(map)) { setStatus(''); return; }
+    } catch (e) {}
+    setStatus('⚠ 日报索引同步失败，当前显示的是离线快照（可能不是最新）。');
+  }
+  loadIndex(0).then(function(ok){ if (!ok) fallbackTree(); });
 })();
 
 // ── 自选股：行业筛选 ──
