@@ -54,13 +54,70 @@ a{color:var(--accent2);word-break:break-all;}
  table{min-width:460px;font-size:.84rem;}
  th,td{padding:7px 9px;}
 }
+
+/* ── 左侧轮次目录 ── */
+html{scroll-behavior:smooth;}
+h2.turn{scroll-margin-top:18px;}
+.toc{position:fixed;top:16px;left:16px;width:236px;max-height:calc(100vh - 32px);overflow-y:auto;
+background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 9px 12px;
+box-shadow:0 4px 18px rgba(16,32,64,.10);z-index:60;font-size:.8rem;line-height:1.4;}
+.toc::-webkit-scrollbar{width:6px;}
+.toc::-webkit-scrollbar-thumb{background:#c9d5e8;border-radius:3px;}
+.toc-h{font-size:.92rem;font-weight:700;color:var(--accent);padding:2px 8px 4px;}
+.toc-tip{font-size:.72rem;color:#93a0b3;padding:0 8px 9px;border-bottom:1px solid var(--line);margin-bottom:6px;}
+.toc a{display:block;padding:6px 8px;margin:1px 0;border-radius:6px;color:#44546e;text-decoration:none;
+word-break:break-all;transition:background .12s,color .12s;}
+.toc a:hover{background:#eef4ff;color:var(--accent2);}
+.toc a.active{background:var(--accent2);color:#fff;font-weight:600;}
+.toc .num{display:inline-block;min-width:23px;color:#9aa8bb;font-variant-numeric:tabular-nums;font-weight:600;}
+.toc a.active .num{color:#dbe7ff;}
+@media (min-width:1180px){ body{padding-left:268px;} .wrap{max-width:900px;margin:0 auto;} }
+@media (max-width:1179px){ .toc{position:static;width:auto;max-height:none;margin:0 0 20px;
+box-shadow:none;padding:10px 12px;} .toc a{display:inline-block;margin:2px 4px 2px 0;padding:4px 9px;} }
+
 </style>
 </head>
 <body>
+<nav class="toc" id="toc">
+<div class="toc-h">对话目录 · 32 轮</div>
+<div class="toc-tip">点击跳转对应轮次</div>
+<a href="#t1" data-t="t1"><span class="num">1</span>002606 参考目前的券商预测，还有多少的上涨空间</a>
+<a href="#t2" data-t="t2"><span class="num">2</span>002606 20260116为什么高开并大涨，随后…</a>
+<a href="#t3" data-t="t3"><span class="num">3</span>4🈷23号呢</a>
+<a href="#t4" data-t="t4"><span class="num">4</span>6月3号为什么跌</a>
+<a href="#t5" data-t="t5"><span class="num">5</span>7月10号</a>
+<a href="#t6" data-t="t6"><span class="num">6</span>7月23号</a>
+<a href="#t7" data-t="t7"><span class="num">7</span>10月23号</a>
+<a href="#t8" data-t="t8"><span class="num">8</span>这几个季度的财报来看 2026年整体还是不错的啊，2…</a>
+<a href="#t9" data-t="t9"><span class="num">9</span>按照目前披露额中标节奏，收入回得来么</a>
+<a href="#t10" data-t="t10"><span class="num">10</span>感觉市场还有有点低估了，乐观给个20倍的PE可以么</a>
+<a href="#t11" data-t="t11"><span class="num">11</span>他现在产能是怎么样的， 清晰的统计一下，海外的产能扩…</a>
+<a href="#t12" data-t="t12"><span class="num">12</span>这种就很烦，扩产了，后面特高压的建设下来了，产能又闲…</a>
+<a href="#t13" data-t="t13"><span class="num">13</span>对比下你说那那三家公司，看看别的公司有没有什么机会</a>
+<a href="#t14" data-t="t14"><span class="num">14</span>金利华电11月18号跌什么</a>
+<a href="#t15" data-t="t15"><span class="num">15</span>他的玻璃绝缘子特高压不用么？为什么这波特高压上涨他不…</a>
+<a href="#t16" data-t="t16"><span class="num">16</span>创元科技呢，能拿到订单么？大连电瓷和国网有什么关系么…</a>
+<a href="#t17" data-t="t17"><span class="num">17</span>大连电瓷2017-2018发生了什么，为什么股价先暴…</a>
+<a href="#t18" data-t="t18"><span class="num">18</span>质押爆仓后，杭州锐奇是怎样拿到控股权的，为什么质押率…</a>
+<a href="#t19" data-t="t19"><span class="num">19</span>他质押给了谁，可以查到么</a>
+<a href="#t20" data-t="t20"><span class="num">20</span>应坚这个人是谁，查一下他的历史资料</a>
+<a href="#t21" data-t="t21"><span class="num">21</span>股权激励方案通过了么</a>
+<a href="#t22" data-t="t22"><span class="num">22</span>股权激励的股份分配明细</a>
+<a href="#t23" data-t="t23"><span class="num">23</span>这个方案上市公司会亏多少，感觉和3个亿的利润相比占比…</a>
+<a href="#t24" data-t="t24"><span class="num">24</span>但是李军54了， 陈灵敏56了， 他们能干几年撒</a>
+<a href="#t25" data-t="t25"><span class="num">25</span>还有个问题，应坚成本价8.63元，质押了这么久，算上…</a>
+<a href="#t26" data-t="t26"><span class="num">26</span>不分红：... ****你这里不对吧，分红了，他可以…</a>
+<a href="#t27" data-t="t27"><span class="num">27</span>2026/11 券商首次深度报告，哪些券商覆盖，公司…</a>
+<a href="#t28" data-t="t28"><span class="num">28</span>国家电网有限公司2026年特高压项目第六次设备招标采…</a>
+<a href="#t29" data-t="t29"><span class="num">29</span>600312这几天开始提前涨了，是不是招标结果出来的…</a>
+<a href="#t30" data-t="t30"><span class="num">30</span>这次开标，许继电气和600312谁会更受益一些</a>
+<a href="#t31" data-t="t31"><span class="num">31</span>还有个中国西电，为啥最近别人都涨就他不涨</a>
+<a href="#t32" data-t="t32"><span class="num">32</span>把我今天和你的所有聊天记录，整理成一个文档，要求原文…</a>
+</nav>
 <div style="max-width:920px;margin:14px auto 0;padding:0 16px;"><a href="index.html#/product" style="display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#2f6bd8;text-decoration:none;background:#fff;border:1px solid #dde3ed;border-radius:20px;padding:6px 14px;">← 返回研究总览 · 研究资料库</a></div>
 <div class="wrap"><header class="top"><h1>大连电瓷（002606）及电网设备板块研讨纪要</h1><div class="meta"><b>对话日期</b>：2026 年 12 月 14 日（周一）<br><b>对话轮次</b>：32 轮问答<br><b>记录方式</b>：按时间顺序完整收录，原文未删减、未改写</div></header><div class="note">本文档收录当日关于大连电瓷（002606.SZ）及电网设备板块的全部问答，涵盖历次行情归因、财务与产能分析、股权结构与激励方案、特高压招标窗口回测，以及平高电气、许继电气、中国西电、创元科技、金利华电的横向对比。所有行情与财务数据截至 2026-12-14。</div><div id="root"><div class="content"><p><strong>对话日期</strong>：2026 年 12 月 14 日（周一）<br/>
 <strong>对话轮次</strong>：32 轮问答（含本次导出请求）<br/>
-<strong>整理说明</strong>：本文档按时间顺序完整收录当日全部问答原文，未作删减或改写。</p><hr/><h2 class="turn">第 1 轮</h2><div class="msg user"><div class="who">用户</div><p>002606 参考目前的券商预测，还有多少的上涨空间</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我先取 002606 的最新股价与券商一致预期目标价，再核算上涨空间。</p><h3>结论：券商口径下，002606 的上涨空间大致落在 20%–60% 区间，但"唯一在架明确目标价"已明显过时</h3><h4>一、当前基准数据（截至 2026-12-14 收盘）</h4><div class="table-wrap"><table>
+<strong>整理说明</strong>：本文档按时间顺序完整收录当日全部问答原文，未作删减或改写。</p><hr/><h2 class="turn" id="t1">第 1 轮</h2><div class="msg user"><div class="who">用户</div><p>002606 参考目前的券商预测，还有多少的上涨空间</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我先取 002606 的最新股价与券商一致预期目标价，再核算上涨空间。</p><h3>结论：券商口径下，002606 的上涨空间大致落在 20%–60% 区间，但"唯一在架明确目标价"已明显过时</h3><h4>一、当前基准数据（截至 2026-12-14 收盘）</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>项目</th>
@@ -154,7 +211,7 @@ a{color:var(--accent2);word-break:break-all;}
 20.40 元 ÷ 当时 2026E EPS 0.68 元 ≈ 30 倍 PE。若沿用 30 倍、换成现在的 2026E EPS 0.88 元，隐含约 26 元——但这属于拉伸测算，不建议作为基准。</p><h4>四、两点必须提示</h4><ol>
 <li><strong>目标价时效性</strong>：20.40 元基于 4 月时较保守的净利预测（2026E 2.99 亿），而公司前三季度归母净利已达 2.82 亿、市场预期全年 3.85 亿，业绩明显超当初假设。意味着目标价"没跟着上调"，58% 的空间既可能被低估、也可能是机构尚未重估，不能简单当作确定性空间。</li>
 <li><strong>增速在放缓</strong>：2026Q3 单季营收同比仅 +7.8%（前三季度 +29.3%），增长主要由毛利率提升（单季 40.58%，同比 +8.18pct）驱动而非放量。若 2027 年毛利率见顶回落，20 倍以上估值难以维持，实际空间会收窄至 20% 附近。</li>
-</ol><p><strong>综合看</strong>：以 2027E EPS 1.05 元、行业可比 15–18 倍给值，合理区间 16–19 元，对应 <strong>+25% 至 +47%</strong>；若按在架 20.40 元目标价则约 +58%。现价 14.7 倍 2026E 估值不贵，但上行弹性取决于海外订单（2025 年新签超 10 亿）与复合绝缘子放量能否续接。</p><hr/></div><h2 class="turn">第 2 轮</h2><div class="msg user"><div class="who">用户</div><p>002606 20260116为什么高开并大涨，随后来了一波行情</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我先核对 2026 年 1 月中旬的日行情细节，再检索该时点的公告与消息面。</p><h3>结论：1 月 16 日的跳空高开并非公司自身消息驱动，而是 1 月 15 日国网"十五五"4 万亿投资计划引发的板块集体行情，该股以"补涨"方式在开盘时一步到位；随后的行情是同一主题的延续与资金接力</h3><h4>一、当天盘口事实（前复权口径）</h4><div class="table-wrap"><table>
+</ol><p><strong>综合看</strong>：以 2027E EPS 1.05 元、行业可比 15–18 倍给值，合理区间 16–19 元，对应 <strong>+25% 至 +47%</strong>；若按在架 20.40 元目标价则约 +58%。现价 14.7 倍 2026E 估值不贵，但上行弹性取决于海外订单（2025 年新签超 10 亿）与复合绝缘子放量能否续接。</p><hr/></div><h2 class="turn" id="t2">第 2 轮</h2><div class="msg user"><div class="who">用户</div><p>002606 20260116为什么高开并大涨，随后来了一波行情</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我先核对 2026 年 1 月中旬的日行情细节，再检索该时点的公告与消息面。</p><h3>结论：1 月 16 日的跳空高开并非公司自身消息驱动，而是 1 月 15 日国网"十五五"4 万亿投资计划引发的板块集体行情，该股以"补涨"方式在开盘时一步到位；随后的行情是同一主题的延续与资金接力</h3><h4>一、当天盘口事实（前复权口径）</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>日期</th>
@@ -211,7 +268,7 @@ a{color:var(--accent2);word-break:break-all;}
 - 1/19：振幅 10.15%、最高 10.84 元，再度放量上攻<br/>
 - 1/20：盘中最高 11.80 元，成交额 12.99 亿元，为本轮阶段天量<br/>
 - 1/28：收 11.27 元，中途整理<br/>
-- 2/2 涨 +9.97%、2/3 涨 +5.42% 至 12.44 元，形成第二个高点</p><p>延续的催化主要来自卖方系统性重估：1 月中下旬国泰海通、国联民生、国金、汇丰前海等密集召开发布会，把逻辑具体化为可验证的数字——2026 年国网投资增速由 5% 上修至接近 10%、2026 年预计核准 4–5 条直流＋3–4 条交流特高压、2025 年国网输变电设备招标额 918.8 亿元同比增长 25.3%、配网集采价格由"以价换量"转向回升、"反内卷"提价预期。这些把"4 万亿"从口号变成了订单与业绩路径，主题才得以延续 3 周。</p><h4>五、需要留意的提示</h4><p>这一轮的起点是政策主题＋小盘弹性，而非业绩兑现，1 月 16 日"高开 8%、收涨 3.7%"本身就是一次明确的信号：在情绪高点开盘买入的筹码，当天即为亏损。行情在 2 月 3 日见 12.44 元后，2 月 5 日单日回落 4.45%，随后进入震荡。后续真正支撑股价的是 2026 年业绩（前三季度归母净利 2.82 亿、同比 +144%），而不是 1 月那则消息本身。</p><hr/></div><h2 class="turn">第 3 轮</h2><div class="msg user"><div class="who">用户</div><p>4🈷23号呢</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2026 年 4 月 23 日前后的行情与消息面。</p><h3>结论：4 月 23 日是一字涨停（开=高=低=收=13.34 元，+9.98%），核心原因在于当天盘前公司披露的 2026 年一季报大超预期，与 1 月那次纯主题炒作不同，这次由业绩驱动</h3><h4>一、当天及之后的盘口</h4><div class="table-wrap"><table>
+- 2/2 涨 +9.97%、2/3 涨 +5.42% 至 12.44 元，形成第二个高点</p><p>延续的催化主要来自卖方系统性重估：1 月中下旬国泰海通、国联民生、国金、汇丰前海等密集召开发布会，把逻辑具体化为可验证的数字——2026 年国网投资增速由 5% 上修至接近 10%、2026 年预计核准 4–5 条直流＋3–4 条交流特高压、2025 年国网输变电设备招标额 918.8 亿元同比增长 25.3%、配网集采价格由"以价换量"转向回升、"反内卷"提价预期。这些把"4 万亿"从口号变成了订单与业绩路径，主题才得以延续 3 周。</p><h4>五、需要留意的提示</h4><p>这一轮的起点是政策主题＋小盘弹性，而非业绩兑现，1 月 16 日"高开 8%、收涨 3.7%"本身就是一次明确的信号：在情绪高点开盘买入的筹码，当天即为亏损。行情在 2 月 3 日见 12.44 元后，2 月 5 日单日回落 4.45%，随后进入震荡。后续真正支撑股价的是 2026 年业绩（前三季度归母净利 2.82 亿、同比 +144%），而不是 1 月那则消息本身。</p><hr/></div><h2 class="turn" id="t3">第 3 轮</h2><div class="msg user"><div class="who">用户</div><p>4🈷23号呢</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2026 年 4 月 23 日前后的行情与消息面。</p><h3>结论：4 月 23 日是一字涨停（开=高=低=收=13.34 元，+9.98%），核心原因在于当天盘前公司披露的 2026 年一季报大超预期，与 1 月那次纯主题炒作不同，这次由业绩驱动</h3><h4>一、当天及之后的盘口</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>日期</th>
@@ -324,7 +381,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td>有业绩支撑，后续 4 月底站上 15 元</td>
 </tr>
 </tbody>
-</table></div><p>一句话：1 月那次是"消息买在情绪高点"，4 月那次是"业绩买在预期差之前"。这也解释了为什么 4 月之后股价中枢能稳定抬升到 12-15 元区间，而 1 月那波在 2 月 3 日就结束了。</p><hr/></div><h2 class="turn">第 4 轮</h2><div class="msg user"><div class="who">用户</div><p>6月3号为什么跌</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我来查 2026 年 6 月 3 日的行情细节与消息面。</p><h3>结论：6 月 3 日跌停，公司没有任何利空公告，原因是<strong>前期涨幅过大、融资盘高位加杠杆、筹码高度散户化</strong>三者叠加，交易层面集中兑现</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
+</table></div><p>一句话：1 月那次是"消息买在情绪高点"，4 月那次是"业绩买在预期差之前"。这也解释了为什么 4 月之后股价中枢能稳定抬升到 12-15 元区间，而 1 月那波在 2 月 3 日就结束了。</p><hr/></div><h2 class="turn" id="t4">第 4 轮</h2><div class="msg user"><div class="who">用户</div><p>6月3号为什么跌</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我来查 2026 年 6 月 3 日的行情细节与消息面。</p><h3>结论：6 月 3 日跌停，公司没有任何利空公告，原因是<strong>前期涨幅过大、融资盘高位加杠杆、筹码高度散户化</strong>三者叠加，交易层面集中兑现</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>日期</th>
@@ -408,7 +465,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li>6 月 1 日融资净买入 <strong>4124.61 万元，创 2026 年 4 月 27 日以来新高</strong>，连续 2 日净买入；融资余额升至 3.22 亿元，占流通市值 <strong>4.34%</strong></li>
 <li>6 月 2 日融资余额进一步升至 3.24 亿，占流通市值 4.63%</li>
 <li>6 月 3 日主力资金净流出 <strong>1.38 亿元</strong>，其中特大单净流出 8039.83 万元、大单净流出 5760.80 万元；近 5 日主力累计净流出 1.56 亿</li>
-</ul><p>融资余额占流通市值 4% 以上，对一只 60 多亿市值的小盘股已属高位。股价一旦跌破成本线，融资盘只能被动减仓，形成"下跌→平仓→再下跌"的负反馈。6 月 3 日龙虎榜显示，机构专用席位净卖出 230.83 万元，营业部席位反而净买入 1181.52 万元——机构在减仓，游资在接盘，这也是短期见顶的常见配合。</p><p><strong>4× 筹码极度散户化：股东户数一个月增加 15%</strong></p><p>6 月 3 日披露的数据（截至 5 月 31 日）：股东总户数 <strong>6.14 万户，较 5 月 20 日增加 8007 户、增幅 14.98%</strong>；户均持股数下降 13.03% 至 6854 股，户均市值 11.27 万元。近一年股东户数从 3.5 万增至 6.14 万，<strong>增幅 75.52%</strong>。</p><p>这段数据很关键：股价上涨过程中，筹码从少数人手中扩散到大量散户手中，户均持股下降——意味着主力在派发、散户在接盘。这种结构最脆弱，稍有风吹草动就是踩踏。</p><h4>三、还有一个容易误判的细节</h4><p>6 月 3 日当天，<strong>电网设备 ETF 盘中还涨超 2.2%</strong>，申万电网设备板块并未系统性下跌。也就是说，这是<strong>个股单独下跌、板块并未系统下跌</strong>——不是行业逻辑出了问题，而是这只股票自身的筹码和杠杆结构撑不住了。</p><h4>四、后续</h4><p>6 月 3 日跌停后并未止跌：6 月 4 日再跌 6.49%、6 月 8 日跌 5.33% 至 13.14 元，从 6 月 1 日高点 17.62 元算 6 个交易日回撤 <strong>25.4%</strong>，几乎回到了 4 月底 15 元下方再往下。直到 6 月 9 日才反弹 4.79%。成交量也从 13.8 亿萎缩至 4 亿以下，说明杀跌的主要是杠杆盘和获利盘，量缩之后才逐步止稳。</p><p><strong>一句话总结</strong>：6 月 3 日不存在公司层面的负面消息，是"两个月涨 52% + 融资余额占流通市值 4.6% + 股东户数一个月增加 15%"这个组合在板块风格切换时点上的自我出清。这类下跌通常跌得快、但跌幅在 25% 左右会阶段性收敛，与 4 月 23 日那一字涨停同属"筹码驱动"，只是方向相反。</p><hr/></div><h2 class="turn">第 5 轮</h2><div class="msg user"><div class="who">用户</div><p>7月10号</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我来查 2026 年 7 月 10 日前后的行情与消息。</p><h3>结论：7 月 10 日是一字涨停（+10.04%），由当天盘前披露的 2026 年半年度业绩预告驱动；但当天正值电网设备板块大跌，这个涨停只维持了一个交易日</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
+</ul><p>融资余额占流通市值 4% 以上，对一只 60 多亿市值的小盘股已属高位。股价一旦跌破成本线，融资盘只能被动减仓，形成"下跌→平仓→再下跌"的负反馈。6 月 3 日龙虎榜显示，机构专用席位净卖出 230.83 万元，营业部席位反而净买入 1181.52 万元——机构在减仓，游资在接盘，这也是短期见顶的常见配合。</p><p><strong>4× 筹码极度散户化：股东户数一个月增加 15%</strong></p><p>6 月 3 日披露的数据（截至 5 月 31 日）：股东总户数 <strong>6.14 万户，较 5 月 20 日增加 8007 户、增幅 14.98%</strong>；户均持股数下降 13.03% 至 6854 股，户均市值 11.27 万元。近一年股东户数从 3.5 万增至 6.14 万，<strong>增幅 75.52%</strong>。</p><p>这段数据很关键：股价上涨过程中，筹码从少数人手中扩散到大量散户手中，户均持股下降——意味着主力在派发、散户在接盘。这种结构最脆弱，稍有风吹草动就是踩踏。</p><h4>三、还有一个容易误判的细节</h4><p>6 月 3 日当天，<strong>电网设备 ETF 盘中还涨超 2.2%</strong>，申万电网设备板块并未系统性下跌。也就是说，这是<strong>个股单独下跌、板块并未系统下跌</strong>——不是行业逻辑出了问题，而是这只股票自身的筹码和杠杆结构撑不住了。</p><h4>四、后续</h4><p>6 月 3 日跌停后并未止跌：6 月 4 日再跌 6.49%、6 月 8 日跌 5.33% 至 13.14 元，从 6 月 1 日高点 17.62 元算 6 个交易日回撤 <strong>25.4%</strong>，几乎回到了 4 月底 15 元下方再往下。直到 6 月 9 日才反弹 4.79%。成交量也从 13.8 亿萎缩至 4 亿以下，说明杀跌的主要是杠杆盘和获利盘，量缩之后才逐步止稳。</p><p><strong>一句话总结</strong>：6 月 3 日不存在公司层面的负面消息，是"两个月涨 52% + 融资余额占流通市值 4.6% + 股东户数一个月增加 15%"这个组合在板块风格切换时点上的自我出清。这类下跌通常跌得快、但跌幅在 25% 左右会阶段性收敛，与 4 月 23 日那一字涨停同属"筹码驱动"，只是方向相反。</p><hr/></div><h2 class="turn" id="t5">第 5 轮</h2><div class="msg user"><div class="who">用户</div><p>7月10号</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我来查 2026 年 7 月 10 日前后的行情与消息。</p><h3>结论：7 月 10 日是一字涨停（+10.04%），由当天盘前披露的 2026 年半年度业绩预告驱动；但当天正值电网设备板块大跌，这个涨停只维持了一个交易日</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>日期</th>
@@ -552,7 +609,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td>次日开板回落，一周内跌回原点</td>
 </tr>
 </tbody>
-</table></div><p>同样是一字板，4 月那次有板块顺风，能走出一段行情；7 月这次是逆风中的孤军，业绩利好被板块系统性下跌对冲掉了。这也说明：<strong>业绩决定"能不能涨"，板块资金面决定"能涨多久"</strong>。</p><p>另外提一句，7 月 13 日临时股东会审议限制性股票激励计划，中小股东反对票占 65.1%，虽然大股东票数通过，但这个比例在治理层面是个值得留意的信号。</p><hr/></div><h2 class="turn">第 6 轮</h2><div class="msg user"><div class="who">用户</div><p>7月23号</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2026 年 7 月 23 日前后的行情与消息。</p><h3>结论：7 月 23 日是<strong>日内反转涨停</strong>（开盘小跌 −0.24%，收盘 +10.02% 封板），由"电网投资政策定调 + 特高压第三批招标结果落地"双重催化引爆的板块涨停潮带动，也是 7 月这轮调整的底部</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
+</table></div><p>同样是一字板，4 月那次有板块顺风，能走出一段行情；7 月这次是逆风中的孤军，业绩利好被板块系统性下跌对冲掉了。这也说明：<strong>业绩决定"能不能涨"，板块资金面决定"能涨多久"</strong>。</p><p>另外提一句，7 月 13 日临时股东会审议限制性股票激励计划，中小股东反对票占 65.1%，虽然大股东票数通过，但这个比例在治理层面是个值得留意的信号。</p><hr/></div><h2 class="turn" id="t6">第 6 轮</h2><div class="msg user"><div class="who">用户</div><p>7月23号</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2026 年 7 月 23 日前后的行情与消息。</p><h3>结论：7 月 23 日是<strong>日内反转涨停</strong>（开盘小跌 −0.24%，收盘 +10.02% 封板），由"电网投资政策定调 + 特高压第三批招标结果落地"双重催化引爆的板块涨停潮带动，也是 7 月这轮调整的底部</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>日期</th>
@@ -683,7 +740,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td><strong>反弹 26%，成为底部</strong></td>
 </tr>
 </tbody>
-</table></div><p>规律很清楚：<strong>业绩决定方向，板块决定幅度</strong>。7 月 23 日之所以能成为底部，是因为"公司业绩已经被预告确认（7/10）+ 行业政策与订单在同一天落地（7/23）"这两件事第一次同时成立。</p><hr/></div><h2 class="turn">第 7 轮</h2><div class="msg user"><div class="who">用户</div><p>10月23号</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我来查 2026 年 10 月 23 日前后的行情与消息。</p><h3>结论：10 月 23 日是<strong>三季报披露前的资金抢跑行情</strong>（+7.95%，主力净流入 3567 万元），叠加特高压核准催化与超跌反弹；真正的财报在两天后才公布，10 月 26 日开盘冲上涨停后又回落</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
+</table></div><p>规律很清楚：<strong>业绩决定方向，板块决定幅度</strong>。7 月 23 日之所以能成为底部，是因为"公司业绩已经被预告确认（7/10）+ 行业政策与订单在同一天落地（7/23）"这两件事第一次同时成立。</p><hr/></div><h2 class="turn" id="t7">第 7 轮</h2><div class="msg user"><div class="who">用户</div><p>10月23号</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我来查 2026 年 10 月 23 日前后的行情与消息。</p><h3>结论：10 月 23 日是<strong>三季报披露前的资金抢跑行情</strong>（+7.95%，主力净流入 3567 万元），叠加特高压核准催化与超跌反弹；真正的财报在两天后才公布，10 月 26 日开盘冲上涨停后又回落</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>日期</th>
@@ -850,7 +907,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td>冲涨停后回落</td>
 </tr>
 </tbody>
-</table></div><p>一句话：<strong>10 月 23 日涨的是"预期"，10 月 26 日跌的是"兑现后的挑剔"</strong>。这也提示一个规律——这只股票对"收入增速"比对"利润增速"更敏感，Q3 单季 +7.8% 的营收增速是这轮反弹没能延续的核心原因。</p><hr/></div><h2 class="turn">第 8 轮</h2><div class="msg user"><div class="who">用户</div><p>这几个季度的财报来看 2026年整体还是不错的啊，2027年特高压也还有空间，为啥今年整体涨幅不高？</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>这是个好问题。拆开看，"涨幅不高"和"业绩不错"之间其实并不矛盾——<strong>业绩涨了，但估值被杀了</strong>。</p><h3>一、先把事实摆清楚</h3><p>2026 年年初至今（截至 12/14）：</p><div class="table-wrap"><table>
+</table></div><p>一句话：<strong>10 月 23 日涨的是"预期"，10 月 26 日跌的是"兑现后的挑剔"</strong>。这也提示一个规律——这只股票对"收入增速"比对"利润增速"更敏感，Q3 单季 +7.8% 的营收增速是这轮反弹没能延续的核心原因。</p><hr/></div><h2 class="turn" id="t8">第 8 轮</h2><div class="msg user"><div class="who">用户</div><p>这几个季度的财报来看 2026年整体还是不错的啊，2027年特高压也还有空间，为啥今年整体涨幅不高？</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>这是个好问题。拆开看，"涨幅不高"和"业绩不错"之间其实并不矛盾——<strong>业绩涨了，但估值被杀了</strong>。</p><h3>一、先把事实摆清楚</h3><p>2026 年年初至今（截至 12/14）：</p><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>指标</th>
@@ -990,7 +1047,7 @@ a{color:var(--accent2);word-break:break-all;}
 </ul><p>在这种环境下，个股很难逆势走独立行情。002606 已经是板块内表现最好的之一（+48% vs 板块 −14%），但它也没能摆脱板块的估值中枢下移。</p><h3>三、那"2027 年特高压还有空间"为什么没被定价？</h3><p>这是关键问题。市场不是不知道 2027 年有空间，而是<strong>不愿意为"2027 年的空间"付钱</strong>，原因有三个：</p><p><strong>1× 2027 年的量已经被 2026 年提前透支了</strong></p><p>2026 年招标 580 亿元，同比 +160%，这个增速是不可持续的。2027 年即使维持 500-600 亿，也只是"持平"，不再是"增长"。<strong>市场买的是增速的加速度，不是绝对量。</strong></p><p><strong>2× 交付节奏的问题</strong></p><p>2026 年招标的订单，交付期在 2027-2028 年。也就是说，2027 年的收入已经"锁定"了，但<strong>2028 年之后的订单还没有着落</strong>。特高压的核准节奏是"十四五"末集中核准、"十五五"初集中交付，2028 年之后可能进入平台期。</p><p><strong>3× 产能瓶颈</strong></p><p>公司三大基地已经满产（2026 年 10 月调研确认"基本满产"），2027 年即使订单更多，产能也接不住。<strong>没有产能弹性，就没有业绩弹性，市场自然不给成长股估值。</strong></p><h3>四、一句话总结</h3><p><strong>它不是"涨幅不高"，而是"涨得太早、太快，然后用 7 个月还债"。</strong></p><ul>
 <li>1-5 月：业绩 + 主题双驱动，涨 107%（8.74 → 18.13）</li>
 <li>6-12 月：收入失速 + 板块杀估值，回撤 29%（18.13 → 12.88）</li>
-</ul><p>全年 +48%、跑赢板块 62 个百分点，<strong>在板块跌 14% 的年份里，这已经是很好的相对收益</strong>。</p><p>真正的问题不是"今年为什么涨得少"，而是"<strong>2027 年靠什么再涨</strong>"——答案只能是：收入增速重新回到 20% 以上（需要产能扩张或外协），或者海外订单超预期。这两件事目前都还没有明确的落地信号。</p><hr/></div><h2 class="turn">第 9 轮</h2><div class="msg user"><div class="who">用户</div><p>按照目前披露额中标节奏，收入回得来么</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我核对一下 2026 年的中标节奏、在手订单与产能约束，再判断收入能否兑现。</p><h3>结论：<strong>收入能回来，但幅度有限——2027 年回到 +20%~25% 是大概率，回到 +35% 以上很难，瓶颈不在订单，在产能</strong></h3><h4>一、先看订单端：2026 年的招标确实在大幅放量</h4><div class="table-wrap"><table>
+</ul><p>全年 +48%、跑赢板块 62 个百分点，<strong>在板块跌 14% 的年份里，这已经是很好的相对收益</strong>。</p><p>真正的问题不是"今年为什么涨得少"，而是"<strong>2027 年靠什么再涨</strong>"——答案只能是：收入增速重新回到 20% 以上（需要产能扩张或外协），或者海外订单超预期。这两件事目前都还没有明确的落地信号。</p><hr/></div><h2 class="turn" id="t9">第 9 轮</h2><div class="msg user"><div class="who">用户</div><p>按照目前披露额中标节奏，收入回得来么</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我核对一下 2026 年的中标节奏、在手订单与产能约束，再判断收入能否兑现。</p><h3>结论：<strong>收入能回来，但幅度有限——2027 年回到 +20%~25% 是大概率，回到 +35% 以上很难，瓶颈不在订单，在产能</strong></h3><h4>一、先看订单端：2026 年的招标确实在大幅放量</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>年份</th>
@@ -1148,7 +1205,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li>2026 年招标 553 亿，是 2025 年的 2.5 倍</li>
 <li>特高压"十五五"规划新增 15 回直流，2027 年预计核准 6 直 2 交</li>
 <li>公司市占率 40%，553 亿 × 40% = 221 亿的行业订单池，公司能分到多少取决于产能</li>
-</ul><p><strong>换句话说：现在的瓶颈是"接不住订单"，不是"没有订单"。</strong> 这也是为什么公司选择"小规模内部扩建"（大连、江西扩充复合与支柱绝缘子产能）而不是大规模新建——它在等一个更明确的信号。</p><hr/></div><h2 class="turn">第 10 轮</h2><div class="msg user"><div class="who">用户</div><p>感觉市场还有有点低估了，乐观给个20倍的PE可以么</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我给同业做个横向对照，再判断 20 倍是否站得住。</p><h3>结论：20 倍 PE 在<strong>同业比较中不算激进</strong>，甚至偏低；但对 002606 自身而言，20 倍需要用"2027 年"的业绩来撑，用 2026 年撑不住</h3><h4>一、同业估值现状（2026-12-14）</h4><div class="table-wrap"><table>
+</ul><p><strong>换句话说：现在的瓶颈是"接不住订单"，不是"没有订单"。</strong> 这也是为什么公司选择"小规模内部扩建"（大连、江西扩充复合与支柱绝缘子产能）而不是大规模新建——它在等一个更明确的信号。</p><hr/></div><h2 class="turn" id="t10">第 10 轮</h2><div class="msg user"><div class="who">用户</div><p>感觉市场还有有点低估了，乐观给个20倍的PE可以么</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我给同业做个横向对照，再判断 20 倍是否站得住。</p><h3>结论：20 倍 PE 在<strong>同业比较中不算激进</strong>，甚至偏低；但对 002606 自身而言，20 倍需要用"2027 年"的业绩来撑，用 2026 年撑不住</h3><h4>一、同业估值现状（2026-12-14）</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>公司</th>
@@ -1232,7 +1289,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li><strong>别用 2027E 的 20 倍去算空间</strong>，那是 21 元，需要产能扩张兑现，风险较高。用 2026E 的 20 倍（17.54 元）更稳妥。</li>
 <li><strong>同业 24.8 倍的中位数本身可能偏高</strong>。电网设备板块 2026 年整体跌 14%，说明市场在杀估值，中位数 24.8 倍可能是"还没跌完"的状态，不宜作为锚。</li>
 <li><strong>20 倍的核心支撑是毛利率</strong>。如果 2027 年毛利率从 40% 回落到 35%，即使收入做到 25.87 亿，净利也只有 3.5 亿左右，20 倍就撑不住了。</li>
-</ol><p><strong>一句话</strong>：20 倍 PE 对应 17.5-21 元，逻辑上站得住；但"乐观"这个词用在这里不准确——<strong>真正的乐观是给 25-30 倍（对应 22-26 元），那需要 2027 年收入 +30% 以上，目前产能不支持。</strong></p><hr/></div><h2 class="turn">第 11 轮</h2><div class="msg user"><div class="who">用户</div><p>他现在产能是怎么样的， 清晰的统计一下，海外的产能扩张和计划</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我把三大基地的产能、利用率、以及海外布局梳理成表。</p><h3>一、国内三大生产基地（截至 2026 年 10 月调研口径）</h3><div class="table-wrap"><table>
+</ol><p><strong>一句话</strong>：20 倍 PE 对应 17.5-21 元，逻辑上站得住；但"乐观"这个词用在这里不准确——<strong>真正的乐观是给 25-30 倍（对应 22-26 元），那需要 2027 年收入 +30% 以上，目前产能不支持。</strong></p><hr/></div><h2 class="turn" id="t11">第 11 轮</h2><div class="msg user"><div class="who">用户</div><p>他现在产能是怎么样的， 清晰的统计一下，海外的产能扩张和计划</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我把三大基地的产能、利用率、以及海外布局梳理成表。</p><h3>一、国内三大生产基地（截至 2026 年 10 月调研口径）</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>基地</th>
@@ -1419,7 +1476,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li><strong>短期（2026-2027）</strong>：靠满产 + 提价 + 外协，收入能做到 +20%~25%</li>
 <li><strong>中期（2028+）</strong>：如果需求真的到 30 亿营收，必须实质性扩产，但目前看不到信号（在建工程 912 万元）</li>
 <li><strong>海外的意义</strong>：不是"产能扩张"，是"市场准入"——沙特组装厂是为了拿订单资格，不是为了降成本</li>
-</ul><p><strong>这也是市场给它 14.7 倍 PE（而不是同业 24.8 倍）的核心原因：没有产能弹性，就没有业绩弹性。</strong></p><hr/></div><h2 class="turn">第 12 轮</h2><div class="msg user"><div class="who">用户</div><p>这种就很烦，扩产了，后面特高压的建设下来了，产能又闲置，现在不扩产，收入增速又上不去，这种情况怎么解</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>这是个真问题，也是所有周期性制造业的共同困境。我给你拆成"问题本质 + 五种解法 + 各自代价"。</p><h3>一、先把这个两难说清楚</h3><div class="table-wrap"><table>
+</ul><p><strong>这也是市场给它 14.7 倍 PE（而不是同业 24.8 倍）的核心原因：没有产能弹性，就没有业绩弹性。</strong></p><hr/></div><h2 class="turn" id="t12">第 12 轮</h2><div class="msg user"><div class="who">用户</div><p>这种就很烦，扩产了，后面特高压的建设下来了，产能又闲置，现在不扩产，收入增速又上不去，这种情况怎么解</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>这是个真问题，也是所有周期性制造业的共同困境。我给你拆成"问题本质 + 五种解法 + 各自代价"。</p><h3>一、先把这个两难说清楚</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>选择</th>
@@ -1532,7 +1589,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li><strong>短期</strong>：用外协接脉冲（不承担折旧），用结构升级提吨价（不提产量）</li>
 <li><strong>中期</strong>：用新品类（复合、支柱）扩张收入，降低对悬式瓷产量的依赖</li>
 <li><strong>长期</strong>：只有在"订单覆盖 3 年 + 需求可持续 5 年 + IRR&gt;12%"三个条件同时满足时，才做重资产新建</li>
-</ul><p><strong>大连电瓷目前选的是"保守 + 结构升级"路线，这在周期高点是对的</strong>——因为它保住了毛利率（39.4%，行业最高之一）和现金流（2026 前三季 2.94 亿）。代价是收入增速慢，估值给不上去。</p><p><strong>这不是错误，是取舍。</strong> 市场用 14.7 倍 PE 给它定价，本质上是在说："我认可你的盈利质量，但不为你的成长性付溢价。"</p><hr/></div><h2 class="turn">第 13 轮</h2><div class="msg user"><div class="who">用户</div><p>对比下你说那那三家公司，看看别的公司有没有什么机会</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我把三家放在一起做横向对比，再说各自的机会与风险。</p><h3>一、三家核心数据对比（2026-12-14）</h3><div class="table-wrap"><table>
+</ul><p><strong>大连电瓷目前选的是"保守 + 结构升级"路线，这在周期高点是对的</strong>——因为它保住了毛利率（39.4%，行业最高之一）和现金流（2026 前三季 2.94 亿）。代价是收入增速慢，估值给不上去。</p><p><strong>这不是错误，是取舍。</strong> 市场用 14.7 倍 PE 给它定价，本质上是在说："我认可你的盈利质量，但不为你的成长性付溢价。"</p><hr/></div><h2 class="turn" id="t13">第 13 轮</h2><div class="msg user"><div class="who">用户</div><p>对比下你说那那三家公司，看看别的公司有没有什么机会</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我把三家放在一起做横向对比，再说各自的机会与风险。</p><h3>一、三家核心数据对比（2026-12-14）</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>指标</th>
@@ -1658,7 +1715,7 @@ a{color:var(--accent2);word-break:break-all;}
 </ol><p><strong>但要提醒两点</strong>：</p><ul>
 <li>创元科技的"业务分散折价"可能长期存在，不要期待它变成"纯绝缘子股"</li>
 <li>苏州电瓷的利润有 13.58% 归少数股东，归母口径会打折扣</li>
-</ul><h3>五、大连电瓷和金利华电的定位</h3><p><strong>大连电瓷</strong>：如果你要"纯度最高的特高压绝缘子敞口"，选它。业绩已经兑现、毛利率最高、市占率最稳。但 14.7 倍 PE 已经反映了这些优点，向上空间需要"产能扩张"或"新品类放量"来打开。</p><p><strong>金利华电</strong>：不建议作为投资标的，只适合"事件驱动型交易"。它的玻璃绝缘子业务本身有需求（特高压中占比 14%-32%），但公司治理（三次跨界失败）、财务（亏损）、产能（利用率 32%-40%）都有严重问题。11/18 跌停 −19.98% 就是治理风险的直接体现。</p><h3>六、一句话总结</h3><p><strong>三家里，创元科技的风险收益比最好（PB 1.72 + 苏州电瓷被低估 + 产能扩张落地），大连电瓷的确定性最高但估值已反映，金利华电是纯博弈标的。</strong></p><p>如果只能选一个做中期配置，我选<strong>创元科技</strong>——不是因为它的绝缘子业务比大连好，而是因为<strong>市场给它的价格里，"苏州电瓷"这块资产几乎没被定价</strong>。</p><hr/></div><h2 class="turn">第 14 轮</h2><div class="msg user"><div class="who">用户</div><p><strong>金利华电11月18号跌什么</strong></p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2026 年 11 月 18 日前后的行情与公告。</p><h3>结论：11 月 18 日跌停 −19.98%，直接原因是 11 月 17 日晚公告<strong>终止收购中科西光航天 82.5% 股权</strong>，这是公司五年内第三次跨界并购失败</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
+</ul><h3>五、大连电瓷和金利华电的定位</h3><p><strong>大连电瓷</strong>：如果你要"纯度最高的特高压绝缘子敞口"，选它。业绩已经兑现、毛利率最高、市占率最稳。但 14.7 倍 PE 已经反映了这些优点，向上空间需要"产能扩张"或"新品类放量"来打开。</p><p><strong>金利华电</strong>：不建议作为投资标的，只适合"事件驱动型交易"。它的玻璃绝缘子业务本身有需求（特高压中占比 14%-32%），但公司治理（三次跨界失败）、财务（亏损）、产能（利用率 32%-40%）都有严重问题。11/18 跌停 −19.98% 就是治理风险的直接体现。</p><h3>六、一句话总结</h3><p><strong>三家里，创元科技的风险收益比最好（PB 1.72 + 苏州电瓷被低估 + 产能扩张落地），大连电瓷的确定性最高但估值已反映，金利华电是纯博弈标的。</strong></p><p>如果只能选一个做中期配置，我选<strong>创元科技</strong>——不是因为它的绝缘子业务比大连好，而是因为<strong>市场给它的价格里，"苏州电瓷"这块资产几乎没被定价</strong>。</p><hr/></div><h2 class="turn" id="t14">第 14 轮</h2><div class="msg user"><div class="who">用户</div><p><strong>金利华电11月18号跌什么</strong></p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2026 年 11 月 18 日前后的行情与公告。</p><h3>结论：11 月 18 日跌停 −19.98%，直接原因是 11 月 17 日晚公告<strong>终止收购中科西光航天 82.5% 股权</strong>，这是公司五年内第三次跨界并购失败</h3><h4>一、当天盘口</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>日期</th>
@@ -1841,7 +1898,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li>深层原因：五年三次跨界全败，市场不再相信"第二曲线"</li>
 <li>基本面：主业产能利用率 32%-40%、库存 +73.70%、PE 为负</li>
 <li>后续：11/18-11/20 三日跌 33%，从高点回撤 46.9%</li>
-</ul><p><strong>这类标的的风险在于</strong>：它的股价不是由"绝缘子业务"定价的，而是由"下一个并购故事"定价的。故事在，股价在；故事破，股价崩。11 月 18 日就是"故事破了"的那一天。</p><hr/></div><h2 class="turn">第 15 轮</h2><div class="msg user"><div class="who">用户</div><p>他的玻璃绝缘子特高压不用么？为什么这波特高压上涨他不涨？还有他的产能利用率为什么上不去</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>三个问题我逐个拆。</p><h3>一、玻璃绝缘子在特高压里用不用？用，但占比不高</h3><p><strong>结论：用，但只在部分标段，且份额远低于瓷绝缘子。</strong></p><p>国网特高压招标中，绝缘子分为三类：<strong>瓷绝缘子（悬式瓷）、玻璃绝缘子、复合绝缘子</strong>。三者的占比（按金额）：</p><div class="table-wrap"><table>
+</ul><p><strong>这类标的的风险在于</strong>：它的股价不是由"绝缘子业务"定价的，而是由"下一个并购故事"定价的。故事在，股价在；故事破，股价崩。11 月 18 日就是"故事破了"的那一天。</p><hr/></div><h2 class="turn" id="t15">第 15 轮</h2><div class="msg user"><div class="who">用户</div><p>他的玻璃绝缘子特高压不用么？为什么这波特高压上涨他不涨？还有他的产能利用率为什么上不去</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>三个问题我逐个拆。</p><h3>一、玻璃绝缘子在特高压里用不用？用，但占比不高</h3><p><strong>结论：用，但只在部分标段，且份额远低于瓷绝缘子。</strong></p><p>国网特高压招标中，绝缘子分为三类：<strong>瓷绝缘子（悬式瓷）、玻璃绝缘子、复合绝缘子</strong>。三者的占比（按金额）：</p><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>批次</th>
@@ -1934,7 +1991,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td>继续增加</td>
 </tr>
 </tbody>
-</table></div><p><strong>这是典型的"扩产踩空"</strong>：在需求高点扩产，扩产后需求回落，产能闲置、库存积压。</p><h4>原因四：跨界并购分散了管理层精力</h4><p>2021 年至今三次跨界（军工电子、氢能、商业航天），管理层的注意力全在"找第二曲线"上，主业投入不足。研发、销售、客户关系都受到影响。</p><h3>四、三个问题的统一答案</h3><p><strong>玻璃绝缘子在特高压里用，但占比只有 14%-32%，且在被瓷绝缘子挤压。</strong></p><p><strong>金利华电不涨，是因为它的股价由"并购故事"定价，而不是"绝缘子业务"；而且它停牌错过了板块行情，复牌又踩中自己的利空。</strong></p><p><strong>产能利用率暴跌，是因为"行业份额下降（32%→14%）+ 自身份额低（5%-10%）+ 扩产踩空（400→700 万片）+ 管理层分心（三次跨界）"四重叠加。</strong></p><h3>五、一个值得注意的细节</h3><p>2025 年 11 月 7 日它中标 5068.46 万元（占 2024 年营收 18.58%），这是它近年最大的单笔订单。但即使拿到这个订单，2026 年产能利用率还是只有 32%-40%——<strong>说明单笔 5000 万的订单，对它的产能来说只是"杯水车薪"</strong>。</p><p>这也解释了为什么特高压招标放量（2026 年 553 亿 vs 2025 年 221 亿）对它没用：<strong>它的体量太小，行业 beta 传导不到它身上。</strong></p><hr/></div><h2 class="turn">第 16 轮</h2><div class="msg user"><div class="who">用户</div><p>创元科技呢，能拿到订单么？大连电瓷和国网有什么关系么，为什么他能拿到订单，讲一下历史的源源</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>分两块回答：创元科技（苏州电瓷）的订单能力，以及大连电瓷与国网的关系与历史沿革。</p><h3>一、创元科技能拿到订单吗？能，而且拿得不少</h3><h4>苏州电瓷的订单记录</h4><div class="table-wrap"><table>
+</table></div><p><strong>这是典型的"扩产踩空"</strong>：在需求高点扩产，扩产后需求回落，产能闲置、库存积压。</p><h4>原因四：跨界并购分散了管理层精力</h4><p>2021 年至今三次跨界（军工电子、氢能、商业航天），管理层的注意力全在"找第二曲线"上，主业投入不足。研发、销售、客户关系都受到影响。</p><h3>四、三个问题的统一答案</h3><p><strong>玻璃绝缘子在特高压里用，但占比只有 14%-32%，且在被瓷绝缘子挤压。</strong></p><p><strong>金利华电不涨，是因为它的股价由"并购故事"定价，而不是"绝缘子业务"；而且它停牌错过了板块行情，复牌又踩中自己的利空。</strong></p><p><strong>产能利用率暴跌，是因为"行业份额下降（32%→14%）+ 自身份额低（5%-10%）+ 扩产踩空（400→700 万片）+ 管理层分心（三次跨界）"四重叠加。</strong></p><h3>五、一个值得注意的细节</h3><p>2025 年 11 月 7 日它中标 5068.46 万元（占 2024 年营收 18.58%），这是它近年最大的单笔订单。但即使拿到这个订单，2026 年产能利用率还是只有 32%-40%——<strong>说明单笔 5000 万的订单，对它的产能来说只是"杯水车薪"</strong>。</p><p>这也解释了为什么特高压招标放量（2026 年 553 亿 vs 2025 年 221 亿）对它没用：<strong>它的体量太小，行业 beta 传导不到它身上。</strong></p><hr/></div><h2 class="turn" id="t16">第 16 轮</h2><div class="msg user"><div class="who">用户</div><p>创元科技呢，能拿到订单么？大连电瓷和国网有什么关系么，为什么他能拿到订单，讲一下历史的源源</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>分两块回答：创元科技（苏州电瓷）的订单能力，以及大连电瓷与国网的关系与历史沿革。</p><h3>一、创元科技能拿到订单吗？能，而且拿得不少</h3><h4>苏州电瓷的订单记录</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>时间</th>
@@ -2119,7 +2176,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td><strong>约 35%</strong></td>
 </tr>
 </tbody>
-</table></div><p><strong>这个变化很重要</strong>：国网占比从 53% 降到 35%，说明公司在主动降低对单一大客户的依赖，转向海外（沙特、中东）和南网、工业客户。</p><p>但代价是：国网的订单是"确定性最高、毛利率最稳"的，海外订单虽然毛利率更高，但波动大、回款慢。</p><h3>五、一句话总结</h3><p><strong>创元科技（苏州电瓷）能拿到订单，2025 年增速（+35%）比大连还快，吨价（1.86 万）比大连高 39%，问题是集团业务太杂、估值被稀释。</strong></p><p><strong>大连电瓷和国网没有股权关系，能拿订单靠的是"110 年工艺 + 首台套业绩 + 最大产能"三重壁垒，不是"关系"。</strong></p><p><strong>它的历史沿革可以概括为：1915 年建厂 → 2007 年首条特高压 → 2011 年上市 → 2019 年易主 → 2023-2025 年三基地扩张。110 年的核心资产是"工艺积累"，这也是它在双寡头格局中能守住 40%-50% 份额的根本原因。</strong></p><hr/></div><h2 class="turn">第 17 轮</h2><div class="msg user"><div class="who">用户</div><p>大连电瓷2017-2018发生了什么，为什么股价先暴涨后暴跌</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2016-2019 年的行情与公告。</p><h3>结论：这是一次典型的"股权转让概念 + 高杠杆收购 + 质押爆仓 + 证监会立案"的完整崩塌链条。股价从 2017 年 2 月的 54.56 元跌到 2018 年 10 月的 3.32 元，复权跌幅 87.8%</h3><h4>一、先看价格轨迹</h4><div class="table-wrap"><table>
+</table></div><p><strong>这个变化很重要</strong>：国网占比从 53% 降到 35%，说明公司在主动降低对单一大客户的依赖，转向海外（沙特、中东）和南网、工业客户。</p><p>但代价是：国网的订单是"确定性最高、毛利率最稳"的，海外订单虽然毛利率更高，但波动大、回款慢。</p><h3>五、一句话总结</h3><p><strong>创元科技（苏州电瓷）能拿到订单，2025 年增速（+35%）比大连还快，吨价（1.86 万）比大连高 39%，问题是集团业务太杂、估值被稀释。</strong></p><p><strong>大连电瓷和国网没有股权关系，能拿订单靠的是"110 年工艺 + 首台套业绩 + 最大产能"三重壁垒，不是"关系"。</strong></p><p><strong>它的历史沿革可以概括为：1915 年建厂 → 2007 年首条特高压 → 2011 年上市 → 2019 年易主 → 2023-2025 年三基地扩张。110 年的核心资产是"工艺积累"，这也是它在双寡头格局中能守住 40%-50% 份额的根本原因。</strong></p><hr/></div><h2 class="turn" id="t17">第 17 轮</h2><div class="msg user"><div class="who">用户</div><p>大连电瓷2017-2018发生了什么，为什么股价先暴涨后暴跌</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2016-2019 年的行情与公告。</p><h3>结论：这是一次典型的"股权转让概念 + 高杠杆收购 + 质押爆仓 + 证监会立案"的完整崩塌链条。股价从 2017 年 2 月的 54.56 元跌到 2018 年 10 月的 3.32 元，复权跌幅 87.8%</h3><h4>一、先看价格轨迹</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>时点</th>
@@ -2262,7 +2319,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td>正常</td>
 </tr>
 </tbody>
-</table></div><p><strong>现在和 2017 年最大的区别是"业绩是真的"</strong>——2026 年前三季净利 2.82 亿、同比 +144%，是靠订单和毛利率做出来的，不是靠"故事"。</p><p><strong>但有一个相似点需要注意</strong>：实控人应坚的质押率仍在 41%-71% 的高位。虽然目前股价 12.88 元远高于其成本（约 10.1 元），但如果股价大幅下跌，质押风险仍会重演。</p><hr/></div><h2 class="turn">第 18 轮</h2><div class="msg user"><div class="who">用户</div><p>质押爆仓后，杭州锐奇是怎样拿到控股权的，为什么质押率这么高</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2018-2019 年的司法拍卖与控制权变更细节。</p><h3>一、杭州锐奇取得控股权的完整过程</h3><h4>时间线</h4><div class="table-wrap"><table>
+</table></div><p><strong>现在和 2017 年最大的区别是"业绩是真的"</strong>——2026 年前三季净利 2.82 亿、同比 +144%，是靠订单和毛利率做出来的，不是靠"故事"。</p><p><strong>但有一个相似点需要注意</strong>：实控人应坚的质押率仍在 41%-71% 的高位。虽然目前股价 12.88 元远高于其成本（约 10.1 元），但如果股价大幅下跌，质押风险仍会重演。</p><hr/></div><h2 class="turn" id="t18">第 18 轮</h2><div class="msg user"><div class="who">用户</div><p>质押爆仓后，杭州锐奇是怎样拿到控股权的，为什么质押率这么高</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 2018-2019 年的司法拍卖与控制权变更细节。</p><h3>一、杭州锐奇取得控股权的完整过程</h3><h4>时间线</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>时间</th>
@@ -2460,7 +2517,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td><strong>约 5.4%</strong></td>
 </tr>
 </tbody>
-</table></div><p><strong>注意：2025 年底收盘 8.74 元时，应坚基本打平（成本 10.1 元）。</strong> 也就是说，他熬了 7 年，2025 年底还是亏损的，直到 2026 年这波上涨才转正。</p><p><strong>年化 5.4% 的收益，还不如买国债。</strong> 这就是"高杠杆收购"的代价——利息吃掉了大部分收益。</p><h3>五、一句话总结</h3><p><strong>杭州锐奇通过"司法拍卖"取得控股权（8.65 元/股，溢价 32%），但因为收购资金是借的，从第一天起就必须高质押。</strong></p><p><strong>质押率高的原因：收购借款 + 股价下跌补仓 + 不愿减持保控制权。</strong></p><p><strong>应坚的真实收益：投入 6.71 亿 + 利息 0.8-1.0 亿 = 7.51 亿，当前市值 13.2 亿，浮盈 5.7 亿，年化 5.4%——这个回报率，说明"高杠杆买壳"并不是一笔好生意。</strong></p><hr/></div><h2 class="turn">第 19 轮</h2><div class="msg user"><div class="who">用户</div><p>他质押给了谁，可以查到么</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>可以查到。我梳理了历年公告中的质权人信息。</p><h3>一、质押对象一览（按公告时间）</h3><h4>控股股东杭州锐奇的质押</h4><div class="table-wrap"><table>
+</table></div><p><strong>注意：2025 年底收盘 8.74 元时，应坚基本打平（成本 10.1 元）。</strong> 也就是说，他熬了 7 年，2025 年底还是亏损的，直到 2026 年这波上涨才转正。</p><p><strong>年化 5.4% 的收益，还不如买国债。</strong> 这就是"高杠杆收购"的代价——利息吃掉了大部分收益。</p><h3>五、一句话总结</h3><p><strong>杭州锐奇通过"司法拍卖"取得控股权（8.65 元/股，溢价 32%），但因为收购资金是借的，从第一天起就必须高质押。</strong></p><p><strong>质押率高的原因：收购借款 + 股价下跌补仓 + 不愿减持保控制权。</strong></p><p><strong>应坚的真实收益：投入 6.71 亿 + 利息 0.8-1.0 亿 = 7.51 亿，当前市值 13.2 亿，浮盈 5.7 亿，年化 5.4%——这个回报率，说明"高杠杆买壳"并不是一笔好生意。</strong></p><hr/></div><h2 class="turn" id="t19">第 19 轮</h2><div class="msg user"><div class="who">用户</div><p>他质押给了谁，可以查到么</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>可以查到。我梳理了历年公告中的质权人信息。</p><h3>一、质押对象一览（按公告时间）</h3><h4>控股股东杭州锐奇的质押</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>公告时间</th>
@@ -2577,7 +2634,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li><strong>具体的融资金额</strong>（公告只披露股数，不披露金额）</li>
 <li><strong>具体的利率</strong>（只能按行业惯例估算 8%-12%）</li>
 <li><strong>平仓线的具体价格</strong>（部分公告会提示"预警线"，但不披露具体数值）</li>
-</ul><h3>五、一个值得注意的信号</h3><p><strong>2026 年 4 月 17 日的质押，起始日是 2026 年 4 月 14 日</strong>——这个时间点正好是 2026 年一季报披露前后（4 月 22 日）。</p><p><strong>质押在财报前完成，通常意味着"需要资金"</strong>。结合应坚 2026 年 4 月减持 7.41 万股（李军、陈灵敏也各减持 7 万股左右），可以看出大股东和高管在 2026 年 4 月有集中的资金需求。</p><h3>六、一句话总结</h3><p><strong>质权人主要是信托公司（华能贵诚信托、山东省国际信托）和一家合伙企业（杭州领见），全部走信托/合伙通道，成本 8%-12%，平仓线 140%-150%。</strong></p><p><strong>选择信托而不是银行，说明资金需求急、或不符合银行条件——这本身就是高杠杆的信号。</strong></p><p><strong>公开信息能查到"质押给谁、质押多少股"，但查不到"借了多少钱、利率多少"——只能按行业惯例估算。</strong></p><hr/></div><h2 class="turn">第 20 轮</h2><div class="msg user"><div class="who">用户</div><p>应坚这个人是谁，查一下他的历史资料</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下应坚的履历、持股架构与资本运作记录。</p><h3>一、基本信息</h3><div class="table-wrap"><table>
+</ul><h3>五、一个值得注意的信号</h3><p><strong>2026 年 4 月 17 日的质押，起始日是 2026 年 4 月 14 日</strong>——这个时间点正好是 2026 年一季报披露前后（4 月 22 日）。</p><p><strong>质押在财报前完成，通常意味着"需要资金"</strong>。结合应坚 2026 年 4 月减持 7.41 万股（李军、陈灵敏也各减持 7 万股左右），可以看出大股东和高管在 2026 年 4 月有集中的资金需求。</p><h3>六、一句话总结</h3><p><strong>质权人主要是信托公司（华能贵诚信托、山东省国际信托）和一家合伙企业（杭州领见），全部走信托/合伙通道，成本 8%-12%，平仓线 140%-150%。</strong></p><p><strong>选择信托而不是银行，说明资金需求急、或不符合银行条件——这本身就是高杠杆的信号。</strong></p><p><strong>公开信息能查到"质押给谁、质押多少股"，但查不到"借了多少钱、利率多少"——只能按行业惯例估算。</strong></p><hr/></div><h2 class="turn" id="t20">第 20 轮</h2><div class="msg user"><div class="who">用户</div><p>应坚这个人是谁，查一下他的历史资料</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下应坚的履历、持股架构与资本运作记录。</p><h3>一、基本信息</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>项目</th>
@@ -2738,7 +2795,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td><strong>约 7.51 亿元</strong></td>
 </tr>
 </tbody>
-</table></div><p><strong>对应约 1.02 亿股，每股成本约 10.1 元。</strong></p><p><strong>2025 年底收盘 8.74 元时，基本打平；现价 12.88 元，浮盈约 27%；7 年年化约 5.4%。</strong></p><h3>六、这个人的三个特点</h3><p><strong>1× 资本运作能力 &gt; 产业经营能力</strong></p><p>从履历看，他的核心能力是"找钱、买壳、运作"，而不是"做产品、扩产能"。这也解释了为什么公司"不扩产"——他更习惯用资本手段（并购、定增、回购）而不是产业手段（新建产线）解决问题。</p><p><strong>2× 风险偏好高，但懂得控制</strong></p><p>2018 年敢用 8.12 亿（其中大部分是借的）溢价 32% 买壳，说明风险偏好高。但他同时保留了杭州国资 18.48% 的股权作为"背书"，说明他懂得分散风险。</p><p><strong>3× 对控制权极度在意</strong></p><p>质押率长期在 41%-80% 的高位，但从未大规模减持到失去控制权。2022 年减持 875 万股（约 4.3%）、2025 年减持 161 万股（约 0.4%），都是"小额、分批"，目的很明确：<strong>套现但不丢控制权</strong>。</p><h3>七、一句话总结</h3><p><strong>应坚，1961 年生，工程管理出身，2019 年通过司法拍卖入主大连电瓷，与女儿应莹庭（1988 年生，副董事长兼总经理）共同控制 16.87% 的股份。</strong></p><p><strong>他的核心能力是资本运作：8.65 元买壳、4.72 元定增摊薄、9.37-9.99 元高位减持、8.63 元低位再减持。7 年下来总投入 7.51 亿，当前市值 13.2 亿，浮盈 5.7 亿，年化 5.4%。</strong></p><p><strong>这个回报率说明：高杠杆买壳、长期质押、靠分红还息——这条路走得通，但并不轻松。</strong></p><hr/></div><h2 class="turn">第 21 轮</h2><div class="msg user"><div class="who">用户</div><p>股权激励方案通过了么</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>通过了。我梳理一下完整的审批与实施时间线。</p><h3>结论：已通过，且已完成授予登记，2026 年 7 月 25 日全部落地</h3><h3>一、完整时间线</h3><div class="table-wrap"><table>
+</table></div><p><strong>对应约 1.02 亿股，每股成本约 10.1 元。</strong></p><p><strong>2025 年底收盘 8.74 元时，基本打平；现价 12.88 元，浮盈约 27%；7 年年化约 5.4%。</strong></p><h3>六、这个人的三个特点</h3><p><strong>1× 资本运作能力 &gt; 产业经营能力</strong></p><p>从履历看，他的核心能力是"找钱、买壳、运作"，而不是"做产品、扩产能"。这也解释了为什么公司"不扩产"——他更习惯用资本手段（并购、定增、回购）而不是产业手段（新建产线）解决问题。</p><p><strong>2× 风险偏好高，但懂得控制</strong></p><p>2018 年敢用 8.12 亿（其中大部分是借的）溢价 32% 买壳，说明风险偏好高。但他同时保留了杭州国资 18.48% 的股权作为"背书"，说明他懂得分散风险。</p><p><strong>3× 对控制权极度在意</strong></p><p>质押率长期在 41%-80% 的高位，但从未大规模减持到失去控制权。2022 年减持 875 万股（约 4.3%）、2025 年减持 161 万股（约 0.4%），都是"小额、分批"，目的很明确：<strong>套现但不丢控制权</strong>。</p><h3>七、一句话总结</h3><p><strong>应坚，1961 年生，工程管理出身，2019 年通过司法拍卖入主大连电瓷，与女儿应莹庭（1988 年生，副董事长兼总经理）共同控制 16.87% 的股份。</strong></p><p><strong>他的核心能力是资本运作：8.65 元买壳、4.72 元定增摊薄、9.37-9.99 元高位减持、8.63 元低位再减持。7 年下来总投入 7.51 亿，当前市值 13.2 亿，浮盈 5.7 亿，年化 5.4%。</strong></p><p><strong>这个回报率说明：高杠杆买壳、长期质押、靠分红还息——这条路走得通，但并不轻松。</strong></p><hr/></div><h2 class="turn" id="t21">第 21 轮</h2><div class="msg user"><div class="who">用户</div><p>股权激励方案通过了么</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>通过了。我梳理一下完整的审批与实施时间线。</p><h3>结论：已通过，且已完成授予登记，2026 年 7 月 25 日全部落地</h3><h3>一、完整时间线</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>时间</th>
@@ -2904,7 +2961,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td><strong>57%</strong></td>
 </tr>
 </tbody>
-</table></div><p><strong>考核目标只有市场预期的 57%。</strong></p><p>更关键的是：<strong>2026 年前三季度净利已达 2.82 亿元，已经超过全年目标 2.40 亿的 17.5%。</strong> 也就是说，2026 年的考核目标已经"提前完成"，激励对象躺着就能解锁第一期。</p><h3>六、这意味着什么</h3><p><strong>1× 激励的"约束力"很弱</strong></p><p>目标定在 2.40 亿（2026）、2.70 亿（2027）、3.00 亿（2028），年增速只有 12.5%、11.1%。而公司 2026 年前三季净利增速是 +144%。<strong>这个目标等于"只要不出现重大经营事故，就能拿到"。</strong></p><p><strong>2× 但对管理层是"确定性收益"</strong></p><p>授予价 7.51 元，现价 12.88 元，<strong>浮盈 71.5%</strong>。427.94 万股 ×（12.88 − 7.51）= <strong>约 2297 万元</strong>的账面收益，分三年解锁。</p><p><strong>3× 中小股东的反对是有道理的</strong></p><p>65.12% 的中小股东反对，核心诉求是"授予价格太低、考核目标太松"。但从治理结构看，大股东持股 23.33%，加上其他机构，通过是必然的。</p><h3>七、一句话总结</h3><p><strong>通过了，而且已经全部落地：6/24 董事会 → 7/13 股东会 → 7/20 授予 → 7/25 登记完成。</strong></p><p><strong>但表决结果暴露了治理分歧：全体股东 97.19% 同意，中小股东 65.12% 反对。</strong></p><p><strong>核心争议是"考核目标只有市场预期的 57%，且 2026 年目标已被前三季业绩超额完成 17.5%"——这个激励方案，约束力很弱、福利性很强。</strong></p><hr/></div><h2 class="turn">第 22 轮</h2><div class="msg user"><div class="who">用户</div><p>股权激励的股份分配明细</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下授予日名单的具体分配。</p><h3>一、总体分配结构</h3><div class="table-wrap"><table>
+</table></div><p><strong>考核目标只有市场预期的 57%。</strong></p><p>更关键的是：<strong>2026 年前三季度净利已达 2.82 亿元，已经超过全年目标 2.40 亿的 17.5%。</strong> 也就是说，2026 年的考核目标已经"提前完成"，激励对象躺着就能解锁第一期。</p><h3>六、这意味着什么</h3><p><strong>1× 激励的"约束力"很弱</strong></p><p>目标定在 2.40 亿（2026）、2.70 亿（2027）、3.00 亿（2028），年增速只有 12.5%、11.1%。而公司 2026 年前三季净利增速是 +144%。<strong>这个目标等于"只要不出现重大经营事故，就能拿到"。</strong></p><p><strong>2× 但对管理层是"确定性收益"</strong></p><p>授予价 7.51 元，现价 12.88 元，<strong>浮盈 71.5%</strong>。427.94 万股 ×（12.88 − 7.51）= <strong>约 2297 万元</strong>的账面收益，分三年解锁。</p><p><strong>3× 中小股东的反对是有道理的</strong></p><p>65.12% 的中小股东反对，核心诉求是"授予价格太低、考核目标太松"。但从治理结构看，大股东持股 23.33%，加上其他机构，通过是必然的。</p><h3>七、一句话总结</h3><p><strong>通过了，而且已经全部落地：6/24 董事会 → 7/13 股东会 → 7/20 授予 → 7/25 登记完成。</strong></p><p><strong>但表决结果暴露了治理分歧：全体股东 97.19% 同意，中小股东 65.12% 反对。</strong></p><p><strong>核心争议是"考核目标只有市场预期的 57%，且 2026 年目标已被前三季业绩超额完成 17.5%"——这个激励方案，约束力很弱、福利性很强。</strong></p><hr/></div><h2 class="turn" id="t22">第 22 轮</h2><div class="msg user"><div class="who">用户</div><p>股权激励的股份分配明细</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下授予日名单的具体分配。</p><h3>一、总体分配结构</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>类别</th>
@@ -3078,7 +3135,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td><strong>2,884.32 万元</strong></td>
 </tr>
 </tbody>
-</table></div><p><strong>注：这是公告按授予日股价 12.84 元预估的。实际按 7/20 授予日收盘价重算，费用约 2,280.9 万元</strong>（因为授予日股价低于公告时的假设价）。</p><h3>七、一句话总结</h3><p><strong>27 人分 427.94 万股：李军 48 万股（11.22%）、陈灵敏 48 万股（11.22%）、25 名中层及核心人员合计 331.94 万股（77.57%，人均 13.28 万股）。</strong></p><p><strong>两位高管拿走 22.43%，25 人名单不披露，授予价 7.51 元折价 41%，考核目标只有市场预期的 57%——这个方案的设计，更像是"给管理层的确定性红包"，而不是"绑定长期增长的激励"。</strong></p><hr/></div><h2 class="turn">第 23 轮</h2><div class="msg user"><div class="who">用户</div><p>这个方案上市公司会亏多少，感觉和3个亿的利润相比占比也不大吧</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>你的判断是对的，占比确实不大。我把账算清楚。</p><h3>一、股份支付费用的会计处理</h3><p>股权激励的费用不叫"亏"，叫<strong>股份支付费用</strong>，计入管理费用（或研发费用/销售费用，按受益对象分摊），<strong>减少当期利润，但不影响现金流</strong>。</p><div class="table-wrap"><table>
+</table></div><p><strong>注：这是公告按授予日股价 12.84 元预估的。实际按 7/20 授予日收盘价重算，费用约 2,280.9 万元</strong>（因为授予日股价低于公告时的假设价）。</p><h3>七、一句话总结</h3><p><strong>27 人分 427.94 万股：李军 48 万股（11.22%）、陈灵敏 48 万股（11.22%）、25 名中层及核心人员合计 331.94 万股（77.57%，人均 13.28 万股）。</strong></p><p><strong>两位高管拿走 22.43%，25 人名单不披露，授予价 7.51 元折价 41%，考核目标只有市场预期的 57%——这个方案的设计，更像是"给管理层的确定性红包"，而不是"绑定长期增长的激励"。</strong></p><hr/></div><h2 class="turn" id="t23">第 23 轮</h2><div class="msg user"><div class="who">用户</div><p>这个方案上市公司会亏多少，感觉和3个亿的利润相比占比也不大吧</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>你的判断是对的，占比确实不大。我把账算清楚。</p><h3>一、股份支付费用的会计处理</h3><p>股权激励的费用不叫"亏"，叫<strong>股份支付费用</strong>，计入管理费用（或研发费用/销售费用，按受益对象分摊），<strong>减少当期利润，但不影响现金流</strong>。</p><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>项目</th>
@@ -3188,7 +3245,7 @@ a{color:var(--accent2);word-break:break-all;}
 </table></div><p><strong>即使按最保守的 2.40 亿算，占比也只有 9.5%，不到一成。</strong></p><h3>五、你的判断是对的，但有两个补充</h3><p><strong>1× 费用虽小，"稀释"是实在的</strong></p><p>427.94 万股占总股本 0.97%，解锁后 EPS 会被稀释约 1%。按 2026 年 EPS 0.8768 元算，稀释后约 0.868 元——<strong>影响不到 1 分钱</strong>。</p><p><strong>2× 真正的问题不是"费用多少"，而是"考核目标太低"</strong></p><ul>
 <li>股份支付费用 2,280.9 万元，占净利 1%-9%，确实不大</li>
 <li>但考核目标（2026 年 2.40 亿）只有市场预期（3.85 亿）的 62%，<strong>这才是方案的核心问题</strong></li>
-</ul><p><strong>换句话说：这个方案对报表的影响很小（费用低），但对治理的影响不小（目标松）。</strong></p><h3>六、一句话总结</h3><p><strong>股份支付费用约 2,280.9 万元（重算后），分 4 年摊销，单年占净利 1%-2%，累计占 2026 年预期净利的 5.9%。</strong></p><p><strong>和 3 亿利润相比，占比 7.6%，确实"不大"。你的判断是对的。</strong></p><p><strong>但方案的问题不在"费用"，在"考核目标只有市场预期的 57%"——这是"给得便宜"，不是"给得多"。</strong></p><hr/></div><h2 class="turn">第 24 轮</h2><div class="msg user"><div class="who">用户</div><p>但是李军54了， 陈灵敏56了， 他们能干几年撒</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>这是个很实际的问题，直接关系到激励能不能"拿满"。我查一下方案里的退休/离职条款。</p><h3>一、方案的"退休条款"是怎么写的</h3><p>方案对"退休"分两种情况：</p><div class="table-wrap"><table>
+</ul><p><strong>换句话说：这个方案对报表的影响很小（费用低），但对治理的影响不小（目标松）。</strong></p><h3>六、一句话总结</h3><p><strong>股份支付费用约 2,280.9 万元（重算后），分 4 年摊销，单年占净利 1%-2%，累计占 2026 年预期净利的 5.9%。</strong></p><p><strong>和 3 亿利润相比，占比 7.6%，确实"不大"。你的判断是对的。</strong></p><p><strong>但方案的问题不在"费用"，在"考核目标只有市场预期的 57%"——这是"给得便宜"，不是"给得多"。</strong></p><hr/></div><h2 class="turn" id="t24">第 24 轮</h2><div class="msg user"><div class="who">用户</div><p>但是李军54了， 陈灵敏56了， 他们能干几年撒</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>这是个很实际的问题，直接关系到激励能不能"拿满"。我查一下方案里的退休/离职条款。</p><h3>一、方案的"退休条款"是怎么写的</h3><p>方案对"退休"分两种情况：</p><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>情形</th>
@@ -3318,7 +3375,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td>2026/4/25 实施完毕</td>
 </tr>
 </tbody>
-</table></div><p><strong>"先减持 7 万股（按当时股价约 14 元，套现约 100 万元），再以 7.51 元拿 48 万股激励"</strong>——这个操作在合规上没问题，但说明两人对"短期现金"有需求，可能与他们临近退休、需要资金安排有关。</p><h3>七、一句话总结</h3><p><strong>李军 54 岁，还有 6 年才到法定退休年龄（60 岁），大概率能干满三年解锁期，拿满 257.8 万元。</strong></p><p><strong>陈灵敏 56 岁，已超过女性法定退休年龄（55 岁），2027-2028 年能否继续任职是风险点。如果 2027 年退休不返聘，只能拿 40%（约 103.1 万元），剩下 60% 作废。</strong></p><p><strong>方案里"退休不返聘则未解锁部分按授予价回购"的条款，本质是防止"拿完激励就走人"，但对陈灵敏这样的超龄高管，实际约束力有限——她本来就可能干不到 2028 年。</strong></p><hr/></div><h2 class="turn">第 25 轮</h2><div class="msg user"><div class="who">用户</div><p>还有个问题，应坚成本价8.63元，质押了这么久，算上利息成本，感觉他也没赚多少钱啊</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>你的直觉是对的。我把这笔账完整算一遍。</p><h3>一、先纠正一个口径</h3><p><strong>8.63 元不是应坚的"成本价"，而是他 2025 年 6 月减持的价格。</strong> 他的真实持股成本要复杂得多：</p><div class="table-wrap"><table>
+</table></div><p><strong>"先减持 7 万股（按当时股价约 14 元，套现约 100 万元），再以 7.51 元拿 48 万股激励"</strong>——这个操作在合规上没问题，但说明两人对"短期现金"有需求，可能与他们临近退休、需要资金安排有关。</p><h3>七、一句话总结</h3><p><strong>李军 54 岁，还有 6 年才到法定退休年龄（60 岁），大概率能干满三年解锁期，拿满 257.8 万元。</strong></p><p><strong>陈灵敏 56 岁，已超过女性法定退休年龄（55 岁），2027-2028 年能否继续任职是风险点。如果 2027 年退休不返聘，只能拿 40%（约 103.1 万元），剩下 60% 作废。</strong></p><p><strong>方案里"退休不返聘则未解锁部分按授予价回购"的条款，本质是防止"拿完激励就走人"，但对陈灵敏这样的超龄高管，实际约束力有限——她本来就可能干不到 2028 年。</strong></p><hr/></div><h2 class="turn" id="t25">第 25 轮</h2><div class="msg user"><div class="who">用户</div><p>还有个问题，应坚成本价8.63元，质押了这么久，算上利息成本，感觉他也没赚多少钱啊</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>你的直觉是对的。我把这笔账完整算一遍。</p><h3>一、先纠正一个口径</h3><p><strong>8.63 元不是应坚的"成本价"，而是他 2025 年 6 月减持的价格。</strong> 他的真实持股成本要复杂得多：</p><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>项目</th>
@@ -3459,7 +3516,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li>董事长薪酬：112.42 万元/年 × 7 年 ≈ <strong>787 万元</strong></li>
 <li>女儿应莹庭薪酬：131.10 万元/年 × 7 年 ≈ <strong>918 万元</strong></li>
 <li>分红（按 16.87% 持股）：2025 年约 359 万元，历年累计约 <strong>1000-1500 万元</strong></li>
-</ul><p><strong>加上这些，"家族总收益"约 2700-3200 万元，年化提升到 7%-8%。</strong></p><p><strong>2× 他还有"控制权溢价"</strong></p><p>控制一家上市公司，本身有价值（融资平台、壳价值、社会地位）。这部分无法量化，但对他而言是实实在在的收益。</p><p><strong>3× 最大的风险是"质押爆仓"</strong></p><p>如果股价跌到 8 元以下（接近他的成本线），质押物价值不足，可能被强制平仓，失去控制权。<strong>这是"高杠杆"的代价——赚的时候放大收益，亏的时候放大风险。</strong></p><h3>七、一句话总结</h3><p><strong>应坚的真实成本约 8.6-9.6 元/股（含利息），现价 12.88 元，账面浮盈 34%-50%，7 年年化 4.7%-6.3%。</strong></p><p><strong>扣除质押借款后，净收益只有 0.1-1.1 亿元，年化 0.2%-1.7%。</strong></p><p><strong>加上薪酬和分红（家族合计约 2700-3200 万元），年化提升到 7%-8%。</strong></p><p><strong>你的感觉是对的：质押了 7 年、付了 1.5-2.5 亿利息，最后净赚不多。这就是"高杠杆买壳"的真实回报——看起来市值涨了很多，实际上大部分被利息吃掉了。</strong></p><hr/></div><h2 class="turn">第 26 轮</h2><div class="msg user"><div class="who">用户</div><ul>
+</ul><p><strong>加上这些，"家族总收益"约 2700-3200 万元，年化提升到 7%-8%。</strong></p><p><strong>2× 他还有"控制权溢价"</strong></p><p>控制一家上市公司，本身有价值（融资平台、壳价值、社会地位）。这部分无法量化，但对他而言是实实在在的收益。</p><p><strong>3× 最大的风险是"质押爆仓"</strong></p><p>如果股价跌到 8 元以下（接近他的成本线），质押物价值不足，可能被强制平仓，失去控制权。<strong>这是"高杠杆"的代价——赚的时候放大收益，亏的时候放大风险。</strong></p><h3>七、一句话总结</h3><p><strong>应坚的真实成本约 8.6-9.6 元/股（含利息），现价 12.88 元，账面浮盈 34%-50%，7 年年化 4.7%-6.3%。</strong></p><p><strong>扣除质押借款后，净收益只有 0.1-1.1 亿元，年化 0.2%-1.7%。</strong></p><p><strong>加上薪酬和分红（家族合计约 2700-3200 万元），年化提升到 7%-8%。</strong></p><p><strong>你的感觉是对的：质押了 7 年、付了 1.5-2.5 亿利息，最后净赚不多。这就是"高杠杆买壳"的真实回报——看起来市值涨了很多，实际上大部分被利息吃掉了。</strong></p><hr/></div><h2 class="turn" id="t26">第 26 轮</h2><div class="msg user"><div class="who">用户</div><ul>
 <li>不分红：... ****你这里不对吧，分红了，他可以才可以还钱解质押，和上市公司没啥关系，扩产是上市公司层面的钱，上市公司目前资产负债率又不高，找银行借钱不就行了</li>
 </ul></div><div class="msg bot"><div class="who">Wind Alice</div><p>你说得对，我上一轮有两处判断错了，我纠正。</p><h3>一、关于分红：我说"左口袋到右口袋"是错的</h3><p><strong>我之前的错误表述</strong>：分红是"左口袋到右口袋"，意义不大。</p><p><strong>正确理解</strong>：</p><ol>
 <li>
@@ -3515,7 +3572,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td><strong>不扩产是因为"周期判断 + IRR 低 + 订单只覆盖 1 年 + 管理层偏好轻资产"，是主动选择</strong></td>
 </tr>
 </tbody>
-</table></div><h3>五、一句话总结</h3><p><strong>你纠正得对，我错了两次：</strong></p><p><strong>第一，分红不是"左口袋到右口袋"，而是大股东还质押利息的合法渠道——应坚个人持股超 1 年免税，锐奇合伙企业穿透 20% 缴税，比减持套现更优。</strong></p><p><strong>第二，扩产是上市公司层面的出资，与控股股东钱包无关。公司资产负债率 35.17%、净现金 5.1 亿、银行授信 13.7 亿未用，完全有能力扩产。</strong></p><p><strong>不扩产的真实原因是：周期时点判断（峰值在 2029-2030）、IRR 只有 8%-10%、在手订单仅覆盖 1 年、管理层偏好轻资产——这是主动的战略选择，不是被动的资金约束。</strong></p><hr/></div><h2 class="turn">第 27 轮</h2><div class="msg user"><div class="who">用户</div><p>2026/11 券商首次深度报告，哪些券商覆盖，公司做了哪些活动，梳理一下</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我梳理 2026 年 11 月以来券商覆盖与投资者关系活动。</p><h3>一、券商覆盖情况：只有 1 家"深度"，其余是周报点名</h3><h4>唯一的深度报告</h4><div class="table-wrap"><table>
+</table></div><h3>五、一句话总结</h3><p><strong>你纠正得对，我错了两次：</strong></p><p><strong>第一，分红不是"左口袋到右口袋"，而是大股东还质押利息的合法渠道——应坚个人持股超 1 年免税，锐奇合伙企业穿透 20% 缴税，比减持套现更优。</strong></p><p><strong>第二，扩产是上市公司层面的出资，与控股股东钱包无关。公司资产负债率 35.17%、净现金 5.1 亿、银行授信 13.7 亿未用，完全有能力扩产。</strong></p><p><strong>不扩产的真实原因是：周期时点判断（峰值在 2029-2030）、IRR 只有 8%-10%、在手订单仅覆盖 1 年、管理层偏好轻资产——这是主动的战略选择，不是被动的资金约束。</strong></p><hr/></div><h2 class="turn" id="t27">第 27 轮</h2><div class="msg user"><div class="who">用户</div><p>2026/11 券商首次深度报告，哪些券商覆盖，公司做了哪些活动，梳理一下</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我梳理 2026 年 11 月以来券商覆盖与投资者关系活动。</p><h3>一、券商覆盖情况：只有 1 家"深度"，其余是周报点名</h3><h4>唯一的深度报告</h4><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>项目</th>
@@ -3681,7 +3738,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td>卖方不愿给明确价格锚，说明对估值有分歧</td>
 </tr>
 </tbody>
-</table></div><h3>四、一句话总结</h3><p><strong>2026 年 11 月以来，只有 1 家券商出了深度报告（11/10，维持"买入"，但未给目标价），中泰（11/8）、西部（11/22）、华福（12/14）都只是周报点名。第三方深度只有市值风云 11/27 一篇。</strong></p><p><strong>公司 2026 年做了 6 次投资者关系活动，最重要的是 10/19-22 世界投资者周调研和 10/20 记录表，核心信息是"份额 40%、三大基地满产、在手订单充足、复合绝缘子 2027-2028 年做到 3-4 亿"。</strong></p><p><strong>覆盖少、无目标价，本质是"市值小 + 流动性差 + 行业窄"的结果——这也解释了为什么它的估值（14.7 倍）长期低于同业（24.8 倍）：不是基本面差，是"没人讲这个故事"。</strong></p><hr/></div><h2 class="turn">第 28 轮</h2><div class="msg user"><div class="who">用户</div><p>国家电网有限公司2026年特高压项目第六次设备招标采购发布招标公告 这次招标总金额多少，预计什么时候结束</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下第六批招标的公告细节。</p><h3>一、招标基本信息</h3><div class="table-wrap"><table>
+</table></div><h3>四、一句话总结</h3><p><strong>2026 年 11 月以来，只有 1 家券商出了深度报告（11/10，维持"买入"，但未给目标价），中泰（11/8）、西部（11/22）、华福（12/14）都只是周报点名。第三方深度只有市值风云 11/27 一篇。</strong></p><p><strong>公司 2026 年做了 6 次投资者关系活动，最重要的是 10/19-22 世界投资者周调研和 10/20 记录表，核心信息是"份额 40%、三大基地满产、在手订单充足、复合绝缘子 2027-2028 年做到 3-4 亿"。</strong></p><p><strong>覆盖少、无目标价，本质是"市值小 + 流动性差 + 行业窄"的结果——这也解释了为什么它的估值（14.7 倍）长期低于同业（24.8 倍）：不是基本面差，是"没人讲这个故事"。</strong></p><hr/></div><h2 class="turn" id="t28">第 28 轮</h2><div class="msg user"><div class="who">用户</div><p>国家电网有限公司2026年特高压项目第六次设备招标采购发布招标公告 这次招标总金额多少，预计什么时候结束</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下第六批招标的公告细节。</p><h3>一、招标基本信息</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>项目</th>
@@ -3884,7 +3941,7 @@ a{color:var(--accent2);word-break:break-all;}
 <td>—</td>
 </tr>
 </tbody>
-</table></div><p><strong>对 002606 的直接影响为零</strong>——它参与的是"材料招标"（第五批材料 10/29 已公示），不是"设备招标"。第六批设备招标对它是"间接利好"（说明特高压建设在加速），但不构成订单。</p><h3>七、一句话总结</h3><p><strong>第六批招标：24 标段 166 包，机构测算超 250 亿元，2026-11-27 公告，2026-12-21 10:00 开标。</strong></p><p><strong>时间节点：12 月下旬公示中标候选人，2027 年 1 月上旬定标。</strong></p><p><strong>这批不含绝缘子，所以对大连电瓷没有直接订单影响；主要受益方是许继（换流阀）、平高（GIS）、中国西电（换流变 + GIS）。</strong></p><p><strong>全年看，2026 年特高压设备招标超 580 亿元，同比 +160%，创历史新高——这是"十五五"开局的标志性数字。</strong></p><hr/></div><h2 class="turn">第 29 轮</h2><div class="msg user"><div class="who">用户</div><p>600312这几天开始提前涨了，是不是招标结果出来的时候就可以卖了？查一下今年的历史开标时间和股价的前后10个交易日的走势，做个Excel</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>数据齐了，我开始计算并生成 Excel。</p><p>Excel 已生成。核心结论如下。</p><h3>一、2026 年 4 次已发生事件的窗口表现（600312.SH）</h3><div class="table-wrap"><table>
+</table></div><p><strong>对 002606 的直接影响为零</strong>——它参与的是"材料招标"（第五批材料 10/29 已公示），不是"设备招标"。第六批设备招标对它是"间接利好"（说明特高压建设在加速），但不构成订单。</p><h3>七、一句话总结</h3><p><strong>第六批招标：24 标段 166 包，机构测算超 250 亿元，2026-11-27 公告，2026-12-21 10:00 开标。</strong></p><p><strong>时间节点：12 月下旬公示中标候选人，2027 年 1 月上旬定标。</strong></p><p><strong>这批不含绝缘子，所以对大连电瓷没有直接订单影响；主要受益方是许继（换流阀）、平高（GIS）、中国西电（换流变 + GIS）。</strong></p><p><strong>全年看，2026 年特高压设备招标超 580 亿元，同比 +160%，创历史新高——这是"十五五"开局的标志性数字。</strong></p><hr/></div><h2 class="turn" id="t29">第 29 轮</h2><div class="msg user"><div class="who">用户</div><p>600312这几天开始提前涨了，是不是招标结果出来的时候就可以卖了？查一下今年的历史开标时间和股价的前后10个交易日的走势，做个Excel</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>数据齐了，我开始计算并生成 Excel。</p><p>Excel 已生成。核心结论如下。</p><h3>一、2026 年 4 次已发生事件的窗口表现（600312.SH）</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>事件日</th>
@@ -3992,7 +4049,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li><strong>明细走势</strong>：每次事件 T−11 至 T+11 共 23 个交易日的逐日收盘价与相对涨幅，附 4 条累计涨幅曲线图</li>
 <li><strong>统计结论</strong>：均值、胜率、最大回撤，以及解读</li>
 <li><strong>说明</strong>：T 日定义、数据来源、未纳入样本的原因（第一、四批公告日未能确证）</li>
-</ul><p><strong>一句话总结</strong>：历史 4 次看，"结果出来就卖"会错过平均 3%-5% 的延续，但这次的抢跑幅度（+12.4%）已明显高于历史均值，<strong>赔率在下降</strong>。如果一定要给一个操作参考：<strong>别在开标当天做决定，看开标后 3 个交易日的量能是否衰竭</strong>——前 4 次里，后 5 日收益全部为正，但后 10 日就开始分化了。</p><hr/></div><h2 class="turn">第 30 轮</h2><div class="msg user"><div class="who">用户</div><p>这次开标，许继电气和600312谁会更受益一些</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我从"订单结构"和"业绩弹性"两个维度比较一下这两家。</p><h3>一、先看第六批的钱花在哪：直流占 54%，是许继的主场</h3><div class="table-wrap"><table>
+</ul><p><strong>一句话总结</strong>：历史 4 次看，"结果出来就卖"会错过平均 3%-5% 的延续，但这次的抢跑幅度（+12.4%）已明显高于历史均值，<strong>赔率在下降</strong>。如果一定要给一个操作参考：<strong>别在开标当天做决定，看开标后 3 个交易日的量能是否衰竭</strong>——前 4 次里，后 5 日收益全部为正，但后 10 日就开始分化了。</p><hr/></div><h2 class="turn" id="t30">第 30 轮</h2><div class="msg user"><div class="who">用户</div><p>这次开标，许继电气和600312谁会更受益一些</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我从"订单结构"和"业绩弹性"两个维度比较一下这两家。</p><h3>一、先看第六批的钱花在哪：直流占 54%，是许继的主场</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>标段</th>
@@ -4198,7 +4255,7 @@ a{color:var(--accent2);word-break:break-all;}
 </ul><h3>六、结论：平高电气更受益</h3><p><strong>如果只能选一个，选平高电气（600312）。</strong> 理由按重要性排序：</p><p><strong>1× 受益金额接近（18 亿 vs 20 亿），但确定性差很多</strong></p><p>平高在 GIS 上是 36% 份额的寡头，许继在换流阀上是 26% 份额的四强之一。同样的行业景气，寡头的份额更稳。</p><p><strong>2× 盈利质量差距是决定性的</strong></p><p>平高毛利率 29.9%、净利 +25%；许继毛利率 19.5%、净利 −33%。<strong>中标金额再大，如果毛利率被价格战吃掉，对股东没有意义。</strong></p><p><strong>3× 项目覆盖度：平高 8 个 vs 许继 2 个</strong></p><p>"二直四交"里，许继只吃 2 条直流，平高吃全部 8 个项目。订单分散度决定业绩稳定性。</p><p><strong>4× 但许继有一个"期权价值"</strong></p><p>2026 年利润被砸了 33%，基数低。如果 2027 年换流阀价格企稳、毛利率修复到 23%，利润弹性会很大——这就是为什么它 2027E PE 只有 18.5 倍，比平高便宜。<strong>这是一个"高赔率、低胜率"的修复故事</strong>，适合愿意赌毛利率反转的人。</p><p><strong>一句话总结：</strong></p><blockquote>
 <p><strong>金额上许继略多（20 亿 vs 18 亿），质量上平高完胜（毛利率 29.9% vs 19.5%、净利 +25% vs −33%）。这次开标，平高是"确定性受益"，许继是"弹性博弈"。</strong></p>
 <p>如果你要的是"跟着招标拿业绩"，选平高；如果你要的是"赌 2027 年利润修复"，选许继——但后者需要先看到换流阀中标价格止跌的信号，而这个信号在 12 月 21 日开标后才会浮现（看许继的换流阀中标单价，同比是否还在跌）。</p>
-</blockquote><hr/></div><h2 class="turn">第 31 轮</h2><div class="msg user"><div class="who">用户</div><p>还有个中国西电，为啥最近别人都涨就他不涨</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 601179 最近的走势、业绩和消息面。</p><h3>一、先纠正一个前提：它不是"不涨"，是"涨得最早、最猛，然后回吐得最多"</h3><div class="table-wrap"><table>
+</blockquote><hr/></div><h2 class="turn" id="t31">第 31 轮</h2><div class="msg user"><div class="who">用户</div><p>还有个中国西电，为啥最近别人都涨就他不涨</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>我查一下 601179 最近的走势、业绩和消息面。</p><h3>一、先纠正一个前提：它不是"不涨"，是"涨得最早、最猛，然后回吐得最多"</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>时点</th>
@@ -4390,7 +4447,7 @@ a{color:var(--accent2);word-break:break-all;}
 <li>如果你是<strong>长线持有</strong>，10.83 元对应 29 倍 2027E，不算便宜但也不算泡沫，可以等 2026 年报验证现金流</li>
 <li>如果你是<strong>短线交易</strong>，它 12/14 单日 +3.14%，可能是补涨开始，但需要成交量配合——如果 12/21 开标后放量突破 11.2 元（11 月高点），才算趋势反转</li>
 <li><strong>不要指望它像平高那样"业绩+估值双击"</strong>，因为它的估值起点太高了</li>
-</ul><p><strong>一句话</strong>：<strong>平高赚的是"预期差"的钱，西电要赚的是"估值消化完 + 现金流改善"的钱。前者现在就在发生，后者要等到 2027 年一季报。</strong></p><hr/></div><h2 class="turn">第 32 轮</h2><div class="msg user"><div class="who">用户</div><p>把我今天和你的所有聊天记录，整理成一个文档，要求原文不遗漏，导出来给我</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>明白，我把今天这 31 轮对话完整导出成一份文档。我先确认转换环境。</p><p>（本轮为导出请求，输出即为本文档本身。）</p><hr/><h3>附：当日讨论标的一览</h3><div class="table-wrap"><table>
+</ul><p><strong>一句话</strong>：<strong>平高赚的是"预期差"的钱，西电要赚的是"估值消化完 + 现金流改善"的钱。前者现在就在发生，后者要等到 2027 年一季报。</strong></p><hr/></div><h2 class="turn" id="t32">第 32 轮</h2><div class="msg user"><div class="who">用户</div><p>把我今天和你的所有聊天记录，整理成一个文档，要求原文不遗漏，导出来给我</p></div><div class="msg bot"><div class="who">Wind Alice</div><p>明白，我把今天这 31 轮对话完整导出成一份文档。我先确认转换环境。</p><p>（本轮为导出请求，输出即为本文档本身。）</p><hr/><h3>附：当日讨论标的一览</h3><div class="table-wrap"><table>
 <thead>
 <tr>
 <th>代码</th>
@@ -4444,5 +4501,23 @@ a{color:var(--accent2);word-break:break-all;}
 </tr>
 </tbody>
 </table></div><hr/><p><em>本文档由 Wind Alice 整理，共 32 轮问答，按时间顺序完整收录，未作删减或改写。</em></p></div></div></div></div>
+
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('#toc a'));
+  if(!links.length||!('IntersectionObserver' in window))return;
+  var byId={};links.forEach(function(a){byId[a.getAttribute('data-t')]=a;});
+  var obs=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      links.forEach(function(a){a.classList.remove('active');});
+      var a=byId[e.target.id];
+      if(a){a.classList.add('active');a.scrollIntoView({block:'nearest'});}
+    });
+  },{rootMargin:'-8% 0px -82% 0px',threshold:0});
+  links.forEach(function(a){var t=document.getElementById(a.getAttribute('data-t'));if(t)obs.observe(t);});
+})();
+</script>
+
 </body>
 </html>
