@@ -48,23 +48,26 @@
     margin:0;
   }
   .meta span{display:inline-block;margin-right:14px;}
+  html{scroll-behavior:smooth;}
+  section.turn{scroll-margin-top:18px;}
   .toc{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:12px;
-    padding:16px 20px;
-    margin-bottom:clamp(20px,3vw,32px);
-    font-size:15px;
+    position:fixed;top:16px;left:16px;width:236px;max-height:calc(100vh - 32px);overflow-y:auto;
+    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 9px 12px;
+    box-shadow:0 4px 18px rgba(16,32,64,.10);z-index:60;font-size:.8rem;line-height:1.4;
   }
-  .toc h2{
-    font-size:15px;
-    margin:0 0 8px;
-    color:var(--muted);
-    font-weight:600;
-    letter-spacing:.04em;
-  }
-  .toc ol{margin:0;padding-left:22px;}
-  .toc li{margin:4px 0;}
+  .toc::-webkit-scrollbar{width:6px;}
+  .toc::-webkit-scrollbar-thumb{background:#c9d5e8;border-radius:3px;}
+  .toc-h{font-size:.92rem;font-weight:700;color:#1F3864;padding:2px 8px 4px;}
+  .toc-tip{font-size:.72rem;color:#93a0b3;padding:0 8px 9px;border-bottom:1px solid var(--line);margin-bottom:6px;}
+  .toc a{display:block;padding:6px 8px;margin:1px 0;border-radius:6px;color:#44546e;text-decoration:none;
+    word-break:break-all;transition:background .12s,color .12s;}
+  .toc a:hover{background:#eef4ff;color:#2f6fed;}
+  .toc a.active{background:#2f6fed;color:#fff;font-weight:600;}
+  .toc .num{display:inline-block;min-width:23px;color:#9aa8bb;font-variant-numeric:tabular-nums;font-weight:600;}
+  .toc a.active .num{color:#dbe7ff;}
+  @media (min-width:1180px){ body{padding-left:268px;} .wrap{max-width:900px;margin:0 auto;} }
+  @media (max-width:1179px){ .toc{position:static;width:auto;max-height:none;margin:0 0 20px;
+    box-shadow:none;padding:10px 12px;} .toc a{display:inline-block;margin:2px 4px 2px 0;padding:4px 9px;} }
   .turn{
     margin-bottom:clamp(22px,3.6vw,40px);
   }
@@ -170,13 +173,12 @@
   </p>
 </header>
 
-<nav class="toc">
-  <h2>目录</h2>
-  <ol>
-    <li>第 1 轮：今年股价为什么涨得这么好（含标的确认过程）</li>
-    <li>第 2 轮：毛利率为什么这么高，没有竞争对手吗</li>
-    <li>第 3 轮：把全部聊天记录整理成文档并导出</li>
-  </ol>
+<nav class="toc" id="toc">
+<div class="toc-h">对话目录 · 3 轮</div>
+<div class="toc-tip">点击跳转对应轮次</div>
+<a href="#t1" data-t="t1"><span class="num">1</span>今年股价为什么涨得这么好（含标的确认过程）</a>
+<a href="#t2" data-t="t2"><span class="num">2</span>毛利率为什么这么高，没有竞争对手吗</a>
+<a href="#t3" data-t="t3"><span class="num">3</span>把全部聊天记录整理成文档并导出</a>
 </nav>
 
 <div class="note">
@@ -184,7 +186,7 @@
 </div>
 
 <!-- ===================== 第 1 轮 ===================== -->
-<section class="turn">
+<section class="turn" id="t1">
   <p class="turn-label">第 1 轮 · 2026年12月15日 21:53</p>
 
   <div class="msg user">
@@ -251,7 +253,7 @@
 </section>
 
 <!-- ===================== 第 2 轮 ===================== -->
-<section class="turn">
+<section class="turn" id="t2">
   <p class="turn-label">第 2 轮 · 2026年12月15日 21:56</p>
 
   <div class="msg user">
@@ -319,7 +321,7 @@
 </section>
 
 <!-- ===================== 第 3 轮 ===================== -->
-<section class="turn">
+<section class="turn" id="t3">
   <p class="turn-label">第 3 轮 · 2026年12月16日 13:24</p>
 
   <div class="msg user">
@@ -340,6 +342,22 @@
 
 
 </div>
-<div style="max-width:920px;margin:34px auto 0;padding:14px 18px;background:#eef4ff;border:1px solid #d5e3fb;border-radius:10px;font-size:13px;text-align:center;"><a href="index.html#/product" style="color:#1F3864;font-weight:600;text-decoration:none;">← 返回研究资料库 · 个股研究数据库</a></div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('#toc a'));
+  if(!links.length||!('IntersectionObserver' in window))return;
+  var byId={};links.forEach(function(a){byId[a.getAttribute('data-t')]=a;});
+  var obs=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      links.forEach(function(a){a.classList.remove('active');});
+      var a=byId[e.target.id];
+      if(a){a.classList.add('active');a.scrollIntoView({block:'nearest'});}
+    });
+  },{rootMargin:'-8% 0px -82% 0px',threshold:0});
+  links.forEach(function(a){var t=document.getElementById(a.getAttribute('data-t'));if(t)obs.observe(t);});
+})();
+</script>
+
 </body>
 </html>
