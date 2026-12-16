@@ -57,68 +57,62 @@ a{color:var(--accent2);word-break:break-all;}
 
 /* ── 左侧轮次目录 ── */
 html{scroll-behavior:smooth;}
-section.turn,h2.turn{scroll-margin-top:18px;}
-.toc{position:fixed;top:16px;left:16px;width:300px;max-height:calc(100vh - 32px);overflow-y:auto;
-background:#fff;border:1px solid #d9e2f0;border-radius:14px;padding:0 0 10px;
-box-shadow:0 8px 28px rgba(16,32,64,.16);z-index:60;font-size:.82rem;line-height:1.45;}
-.toc::-webkit-scrollbar{width:7px;}
-.toc::-webkit-scrollbar-thumb{background:#c9d5e8;border-radius:4px;}
-.toc-hd{background:linear-gradient(135deg,#1F3864,#2f6fed);padding:14px 14px 12px;border-radius:13px 13px 0 0;}
-.toc-h{font-size:1rem;font-weight:700;color:#fff;letter-spacing:.02em;display:flex;align-items:center;gap:8px;}
-.toc-badge{font-size:.72rem;font-weight:600;background:rgba(255,255,255,.22);color:#fff;
-padding:2px 9px;border-radius:20px;font-variant-numeric:tabular-nums;}
-.toc-tip{font-size:.72rem;color:rgba(255,255,255,.82);margin-top:5px;}
-.toc a{display:flex;align-items:flex-start;gap:9px;padding:8px 10px;margin:2px 6px;border-radius:8px;
-color:#44546e;text-decoration:none;transition:background .12s,color .12s,border-color .12s;
-border-left:3px solid transparent;}
-.toc a:hover{background:#eef4ff;color:#2f6fed;}
-.toc a.active{background:#eaf1ff;color:#1F3864;font-weight:600;border-left-color:#2f6fed;}
-.toc .num{flex:0 0 26px;height:26px;display:inline-flex;align-items:center;justify-content:center;
-background:#eef2f8;color:#6b7a90;border-radius:7px;font-size:.76rem;font-weight:700;font-variant-numeric:tabular-nums;}
-.toc a.active .num{background:#2f6fed;color:#fff;}
-.toc .ttl{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.4;}
-@media (min-width:1180px){ body{padding-left:332px;} .wrap{max-width:920px;margin:0 auto;} }
+h2.turn{scroll-margin-top:18px;}
+.toc{position:fixed;top:16px;left:16px;width:400px;max-height:calc(100vh - 32px);overflow-y:auto;
+background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 9px 12px;
+box-shadow:0 4px 18px rgba(16,32,64,.10);z-index:60;font-size:.8rem;line-height:1.4;}
+.toc::-webkit-scrollbar{width:6px;}
+.toc::-webkit-scrollbar-thumb{background:#c9d5e8;border-radius:3px;}
+.toc-h{font-size:.92rem;font-weight:700;color:var(--accent);padding:2px 8px 4px;}
+.toc-tip{font-size:.72rem;color:#93a0b3;padding:0 8px 9px;border-bottom:1px solid var(--line);margin-bottom:6px;}
+.toc a{display:block;padding:6px 8px;margin:1px 0;border-radius:6px;color:#44546e;text-decoration:none;
+word-break:break-all;transition:background .12s,color .12s;}
+.toc a:hover{background:#eef4ff;color:var(--accent2);}
+.toc a.active{background:var(--accent2);color:#fff;font-weight:600;}
+.toc .num{display:inline-block;min-width:23px;color:#9aa8bb;font-variant-numeric:tabular-nums;font-weight:600;}
+.toc a.active .num{color:#dbe7ff;}
+@media (min-width:1180px){ body{padding-left:432px;} .wrap{max-width:900px;margin:0 auto;} }
 @media (max-width:1179px){ .toc{position:static;width:auto;max-height:none;margin:0 0 20px;
-box-shadow:none;padding:0 0 8px;border-radius:12px;} .toc-hd{border-radius:11px 11px 0 0;}
-.toc a{display:flex;margin:2px 6px;padding:7px 9px;} }
+box-shadow:none;padding:10px 12px;} .toc a{display:inline-block;margin:2px 4px 2px 0;padding:4px 9px;} }
 
 </style>
 </head>
 <body>
 <nav class="toc" id="toc">
-<div class="toc-hd"><div class="toc-h">对话目录 <span class="toc-badge">32 轮</span></div><div class="toc-tip">点击跳转对应轮次 · 滚动自动跟随</div></div>
-<a href="#t1" data-t="t1"><span class="ttl"><span class="num">1</span>002606 参考目前的券商预测，还有多少的上涨空间</span></a>
-<a href="#t2" data-t="t2"><span class="ttl"><span class="num">2</span>002606 20260116为什么高开并大涨，随后…</span></a>
-<a href="#t3" data-t="t3"><span class="ttl"><span class="num">3</span>4🈷23号呢</span></a>
-<a href="#t4" data-t="t4"><span class="ttl"><span class="num">4</span>6月3号为什么跌</span></a>
-<a href="#t5" data-t="t5"><span class="ttl"><span class="num">5</span>7月10号</span></a>
-<a href="#t6" data-t="t6"><span class="ttl"><span class="num">6</span>7月23号</span></a>
-<a href="#t7" data-t="t7"><span class="ttl"><span class="num">7</span>10月23号</span></a>
-<a href="#t8" data-t="t8"><span class="ttl"><span class="num">8</span>这几个季度的财报来看 2026年整体还是不错的啊，2…</span></a>
-<a href="#t9" data-t="t9"><span class="ttl"><span class="num">9</span>按照目前披露额中标节奏，收入回得来么</span></a>
-<a href="#t10" data-t="t10"><span class="ttl"><span class="num">10</span>感觉市场还有有点低估了，乐观给个20倍的PE可以么</span></a>
-<a href="#t11" data-t="t11"><span class="ttl"><span class="num">11</span>他现在产能是怎么样的， 清晰的统计一下，海外的产能扩…</span></a>
-<a href="#t12" data-t="t12"><span class="ttl"><span class="num">12</span>这种就很烦，扩产了，后面特高压的建设下来了，产能又闲…</span></a>
-<a href="#t13" data-t="t13"><span class="ttl"><span class="num">13</span>对比下你说那那三家公司，看看别的公司有没有什么机会</span></a>
-<a href="#t14" data-t="t14"><span class="ttl"><span class="num">14</span>金利华电11月18号跌什么</span></a>
-<a href="#t15" data-t="t15"><span class="ttl"><span class="num">15</span>他的玻璃绝缘子特高压不用么？为什么这波特高压上涨他不…</span></a>
-<a href="#t16" data-t="t16"><span class="ttl"><span class="num">16</span>创元科技呢，能拿到订单么？大连电瓷和国网有什么关系么…</span></a>
-<a href="#t17" data-t="t17"><span class="ttl"><span class="num">17</span>大连电瓷2017-2018发生了什么，为什么股价先暴…</span></a>
-<a href="#t18" data-t="t18"><span class="ttl"><span class="num">18</span>质押爆仓后，杭州锐奇是怎样拿到控股权的，为什么质押率…</span></a>
-<a href="#t19" data-t="t19"><span class="ttl"><span class="num">19</span>他质押给了谁，可以查到么</span></a>
-<a href="#t20" data-t="t20"><span class="ttl"><span class="num">20</span>应坚这个人是谁，查一下他的历史资料</span></a>
-<a href="#t21" data-t="t21"><span class="ttl"><span class="num">21</span>股权激励方案通过了么</span></a>
-<a href="#t22" data-t="t22"><span class="ttl"><span class="num">22</span>股权激励的股份分配明细</span></a>
-<a href="#t23" data-t="t23"><span class="ttl"><span class="num">23</span>这个方案上市公司会亏多少，感觉和3个亿的利润相比占比…</span></a>
-<a href="#t24" data-t="t24"><span class="ttl"><span class="num">24</span>但是李军54了， 陈灵敏56了， 他们能干几年撒</span></a>
-<a href="#t25" data-t="t25"><span class="ttl"><span class="num">25</span>还有个问题，应坚成本价8.63元，质押了这么久，算上…</span></a>
-<a href="#t26" data-t="t26"><span class="ttl"><span class="num">26</span>不分红：... ****你这里不对吧，分红了，他可以…</span></a>
-<a href="#t27" data-t="t27"><span class="ttl"><span class="num">27</span>2026/11 券商首次深度报告，哪些券商覆盖，公司…</span></a>
-<a href="#t28" data-t="t28"><span class="ttl"><span class="num">28</span>国家电网有限公司2026年特高压项目第六次设备招标采…</span></a>
-<a href="#t29" data-t="t29"><span class="ttl"><span class="num">29</span>600312这几天开始提前涨了，是不是招标结果出来的…</span></a>
-<a href="#t30" data-t="t30"><span class="ttl"><span class="num">30</span>这次开标，许继电气和600312谁会更受益一些</span></a>
-<a href="#t31" data-t="t31"><span class="ttl"><span class="num">31</span>还有个中国西电，为啥最近别人都涨就他不涨</span></a>
-<a href="#t32" data-t="t32"><span class="ttl"><span class="num">32</span>把我今天和你的所有聊天记录，整理成一个文档，要求原文…</span></a>
+<div class="toc-h">对话目录 · 32 轮</div>
+<div class="toc-tip">点击跳转对应轮次</div>
+<a href="#t1" data-t="t1"><span class="num">1</span>002606 参考目前的券商预测，还有多少的上涨空间</a>
+<a href="#t2" data-t="t2"><span class="num">2</span>002606 20260116为什么高开并大涨，随后…</a>
+<a href="#t3" data-t="t3"><span class="num">3</span>4🈷23号呢</a>
+<a href="#t4" data-t="t4"><span class="num">4</span>6月3号为什么跌</a>
+<a href="#t5" data-t="t5"><span class="num">5</span>7月10号</a>
+<a href="#t6" data-t="t6"><span class="num">6</span>7月23号</a>
+<a href="#t7" data-t="t7"><span class="num">7</span>10月23号</a>
+<a href="#t8" data-t="t8"><span class="num">8</span>这几个季度的财报来看 2026年整体还是不错的啊，2…</a>
+<a href="#t9" data-t="t9"><span class="num">9</span>按照目前披露额中标节奏，收入回得来么</a>
+<a href="#t10" data-t="t10"><span class="num">10</span>感觉市场还有有点低估了，乐观给个20倍的PE可以么</a>
+<a href="#t11" data-t="t11"><span class="num">11</span>他现在产能是怎么样的， 清晰的统计一下，海外的产能扩…</a>
+<a href="#t12" data-t="t12"><span class="num">12</span>这种就很烦，扩产了，后面特高压的建设下来了，产能又闲…</a>
+<a href="#t13" data-t="t13"><span class="num">13</span>对比下你说那那三家公司，看看别的公司有没有什么机会</a>
+<a href="#t14" data-t="t14"><span class="num">14</span>金利华电11月18号跌什么</a>
+<a href="#t15" data-t="t15"><span class="num">15</span>他的玻璃绝缘子特高压不用么？为什么这波特高压上涨他不…</a>
+<a href="#t16" data-t="t16"><span class="num">16</span>创元科技呢，能拿到订单么？大连电瓷和国网有什么关系么…</a>
+<a href="#t17" data-t="t17"><span class="num">17</span>大连电瓷2017-2018发生了什么，为什么股价先暴…</a>
+<a href="#t18" data-t="t18"><span class="num">18</span>质押爆仓后，杭州锐奇是怎样拿到控股权的，为什么质押率…</a>
+<a href="#t19" data-t="t19"><span class="num">19</span>他质押给了谁，可以查到么</a>
+<a href="#t20" data-t="t20"><span class="num">20</span>应坚这个人是谁，查一下他的历史资料</a>
+<a href="#t21" data-t="t21"><span class="num">21</span>股权激励方案通过了么</a>
+<a href="#t22" data-t="t22"><span class="num">22</span>股权激励的股份分配明细</a>
+<a href="#t23" data-t="t23"><span class="num">23</span>这个方案上市公司会亏多少，感觉和3个亿的利润相比占比…</a>
+<a href="#t24" data-t="t24"><span class="num">24</span>但是李军54了， 陈灵敏56了， 他们能干几年撒</a>
+<a href="#t25" data-t="t25"><span class="num">25</span>还有个问题，应坚成本价8.63元，质押了这么久，算上…</a>
+<a href="#t26" data-t="t26"><span class="num">26</span>不分红：... ****你这里不对吧，分红了，他可以…</a>
+<a href="#t27" data-t="t27"><span class="num">27</span>2026/11 券商首次深度报告，哪些券商覆盖，公司…</a>
+<a href="#t28" data-t="t28"><span class="num">28</span>国家电网有限公司2026年特高压项目第六次设备招标采…</a>
+<a href="#t29" data-t="t29"><span class="num">29</span>600312这几天开始提前涨了，是不是招标结果出来的…</a>
+<a href="#t30" data-t="t30"><span class="num">30</span>这次开标，许继电气和600312谁会更受益一些</a>
+<a href="#t31" data-t="t31"><span class="num">31</span>还有个中国西电，为啥最近别人都涨就他不涨</a>
+<a href="#t32" data-t="t32"><span class="num">32</span>把我今天和你的所有聊天记录，整理成一个文档，要求原文…</a>
 </nav>
 <div style="max-width:920px;margin:14px auto 0;padding:0 16px;"><a href="_index_with_nav.html#/product" style="display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#2f6bd8;text-decoration:none;background:#fff;border:1px solid #dde3ed;border-radius:20px;padding:6px 14px;">← 返回研究总览 · 研究资料库</a></div>
 <div class="wrap"><header class="top"><h1>大连电瓷（002606）及电网设备板块研讨纪要</h1><div class="meta"><b>对话日期</b>：2026 年 12 月 14 日（周一）<br><b>对话轮次</b>：32 轮问答<br><b>记录方式</b>：按时间顺序完整收录，原文未删减、未改写</div></header><div class="note">本文档收录当日关于大连电瓷（002606.SZ）及电网设备板块的全部问答，涵盖历次行情归因、财务与产能分析、股权结构与激励方案、特高压招标窗口回测，以及平高电气、许继电气、中国西电、创元科技、金利华电的横向对比。所有行情与财务数据截至 2026-12-14。</div><div id="root"><div class="content"><p><strong>对话日期</strong>：2026 年 12 月 14 日（周一）<br/>
