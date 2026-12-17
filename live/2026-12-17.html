@@ -52,7 +52,7 @@ footer{text-align:center;font-size:11.5px;color:var(--muted);margin-top:26px}
 <div class="wrap">
   <header>
     <h1>⏱ 当日快讯</h1>
-    <div class="sub">知识星球「调研纪要」· 2026-12-17 · 共 224 条 · 数据截至 13:40 · 08:00–24:00 每小时更新</div>
+    <div class="sub">知识星球「调研纪要」· 2026-12-17 · 共 235 条 · 数据截至 14:40 · 08:00–24:00 每小时更新</div>
     <a class="back" href="../index.html">← 返回研究总览</a>
   </header>
   <div class="toolbar">
@@ -60,6 +60,84 @@ footer{text-align:center;font-size:11.5px;color:var(--muted);margin-top:26px}
     <input id="q" type="search" placeholder="🔍 页内筛选（标题 / 正文 / 作者）" autocomplete="off">
   </div>
   <div class="list">
+<article class="item"><div class="time">13:58</div><div class="body"><div class="title">🍁🍁🍁机器人的一些变化</div><div class="fulltext">🍁美湖：拿到ys行星减速器订单 预计份额1/3，单机价值量1-3w
+🍁美好医疗： oai链灵巧手液冷管供应商 单机价值量1000
+🍁德尔股份：t手部的第一个部件通过验证，后续还有5个件，合计价值量5000
+🍁h200可能要放开一部分，整体利好下游应用</div><div class="meta"><span>大雪</span><a href="https://wx.zsxq.com/dweb2/index/topic/14425852824155452" target="_blank" rel="noopener">星球原文 ↗</a></div></div></article>
+<article class="item"><div class="time">13:58</div><div class="body"><div class="title">人形机器人模型催化不断，行业拐点来临1217</div><div class="fulltext">🌸近期模型催化较多，板块持续表现超额。我们更新市场关注问题如下，核心认为模型不影响原有数据采集需求，增加无标注视频数据训练的可能性，人形机器人落地的物理安全和后真机检验是极为重要的！
+
+💎问题一：Skydive对机器人行业有哪些赋能？
+2026年12月14日OAI推出Skydive功能，主要展示用户可以通过动嘴或打字实现对模型调度，从而实时操作鼠标和键盘，是人机交互类产品，优化”截屏-推理-点击-再截屏“为”实时视频流和麦克风音频流“，操作电脑速度提升10倍以上。研究者将模型部署到MuJoCo仿真和真机双臂上测试，发现Skydive同样可以大幅提速，以往基模跑一次机器人任务20分钟，Skydive把单次决策压缩到0.2秒，接近人类落地速度。
+
+💎问题二：JEPA模型关注较高，是否取代CAE？对机器人数据采集有啥影响？
+JEPA是世界模型的一种（低成本状态预测和规划，与CAE、数字孪生等高精度模型等不冲突），强调通过简单的无标注视频学习，拥有粗略的预测能力，精细操作仍不具备。
+
+JEPA并不消除真机需求，而是在本来需要的千万小时真机数据基础上增加无标注视频数据融合训练可能性，两者互相促进逻辑，要知道机器人训练需要的数据量本就是无边界的，越多越好。且物理摩擦、力控精细操作仍需要大量真机数据采集。
+
+💎问题三：当前问题还有哪些？
+1）物理世界摩擦、重力、接触力等传感数据尚未很好涉及；2）Sim2Real Gap；3）更优的基模测试标准，更丰富的评测场景。我们认为虽仍待提升，但模型进步速度100倍增长，未来可期！
+
+🌸投资建议：
+1）T链条核心：恒立液压、新泉股份、艾芬达、兆丰股份、德尔股份、金沃股份等；
+2）本体：宇树、杭州柯林等；
+3）传感器：福莱新材、安培龙、柯力传感、汉威科技、柯力传感等；
+4）O链条：兆威机电、双环传动、长盈精密、领益制造、天创股份、鸣志电器等；
+5）低位：东方电热、嵘泰股份、道恩股份、唯万密封、岱美股份、东华测试等。</div><div class="meta"><span>大雪</span><a href="https://wx.zsxq.com/dweb2/index/topic/22258185152485241" target="_blank" rel="noopener">星球原文 ↗</a></div></div></article>
+<article class="item"><div class="time">13:57</div><div class="body"><div class="title">【申万计算机】大模型20261217：Skydive体验背后的工程链路和量价测算</div><div class="fulltext">[礼物]12 月 14 日，OpenAI 在 Mac 版 ChatGPT 里上线 Skydive，底层还是两个月前发布的 GPT-6.1 Terra。同一个模型，单步响应最高提速 26 倍，OSWorld 2.1 单任务耗时从 11 分钟降到约 2 分钟，准确率与旧版相近。
+
+【提速的背后原因推测】
+#从截图回合制到连续音视频流
+[礼物]旧版 Computer Use 每一步都要截图、上传、推理、执行、再截图。Skydive 把桌面和麦克风变成持续推给模型的实时流，语音不转文字，直接以音频 token 输入。
+
+#安装包逆向推断：客户端类似超低延迟视频会议软件
+[礼物]传输层：屏幕和声音类似于视频通话模式连续传给云端（“WebRTC长连接”取代“截图+HTTP短连接”）
+[礼物]动作协议：模型直接输出 click 512 388这类3-5个token的文本行，服务端校验后转成 JSON。按每秒50个token估算，单次点击的生成耗时从两百多毫秒降到几十毫秒。
+[礼物]输入层：多屏拼帧，鼠标所在主屏渲染为高清，副屏压缩拼入同一帧。
+
+【额度消耗加快】
+[礼物]反应速度：最快档峰值每分钟约300次点击。
+[礼物]额度消耗：最快档的额度消耗约为默认档的9倍，Pro 500每周从25小时降到2.7小时。
+[礼物]监听计费：麦克风开启即时未说话，也在扣时长。
+[礼物]端到端上限：单步快26倍，整项任务快约5.5倍，剩下的时间花在等网页和软件响应上。
+
+【skydive推理开销测算】
+[礼物]skydive成本基本来自于输入，输出/缓存可忽略不计；
+[礼物]按输入每秒帧数x每帧token数测算，1080p全屏每帧约2000token，每秒3-5帧算（fast档模式下），每小时小输入约2000-4000万token；
+[礼物]按GPT 6.1 terra快速模式API价格$2/mtk，每小时约$40-70；
+[礼物]用户实际花费按订阅额度折合：默认档$4.6/h，fast档$43/h。
+
+详情欢迎联系！</div><div class="meta"><span>大雪</span><a href="https://wx.zsxq.com/dweb2/index/topic/55521812825428844" target="_blank" rel="noopener">星球原文 ↗</a></div></div></article>
+<article class="item"><div class="time">13:57</div><div class="body"><div class="title">【开源通信】超节点新品密集发布，液冷成长逻辑再强化</div><div class="fulltext">国产超节点新品密集发布，单柜功率提升驱动液冷需求增长
+超节点液冷下沉到部件级，金刚石等导热材料接力散热海光深算四号采用金刚石均热层和金刚石复合材料散热片，加快多芯粒封装内的热量扩散。2026年4月，金刚石铜散热模组已随C8000 V3.0浸没液冷整机柜在郑州超算集群部署，曙光数创12月9日披露，该项目批量应用金刚石铜复合材料后，芯片温度降低5℃以上，算力提升10%，公司预计芯片级热管理方案将于2026年底小批量出货，2027年量产出货。华为Atlas 950 SuperPoD由16个计算柜与4个灵衢互联柜组成，单柜44OU，计算柜与灵衢互联柜均采用液冷，计算柜最大功耗100kW。随着超节点由单柜向多柜扩展，跨柜数据交换由灵衢互联柜承担，液冷覆盖范围也随之由计算刀片延伸至互联设备。随着单芯片功耗持续提升，局部热流密度随之增加，对芯片至冷板之间的传热效率提出更高要求。我们认为，超节点互联规模扩大有望带动液冷配套价值量提升，而单芯片功耗向千瓦级跃升，亦将加速金刚石、TIM、VC等高性能导热材料及部件的产业化进程。
+2027年产业逻辑逐步兑现，产业新技术变化众多展望2027年，随着英伟达Rubin与谷歌TPU规模出货，或将进一步加速液冷全链条公司订单及业绩兑现。除了主流的液冷产业链（冷板、CDU、转接头、manifold等），我们判断，液冷的价值分布正在由主设备向零部件下沉。芯片功耗进入千瓦级之后，热量必须经由导热界面材料传导至均热板或冷板，界面热阻而非整机散热能力，正在成为决定散热效率的边际变量。泵、均热板（VC）、导热界面材料（TIM）、金刚石这四个环节的共同特征是：单机价值量不高、单价低，但认证周期长、切换成本高，客户对可靠性的敏感度高于对价格的敏感度。市场按小零件给估值，而这些小零件在热流链路上承担的是不可替代的功能，定价机制与壁垒由此出现错配。
+【全球液冷全产业链全自研龙头】推荐标的：英维克；
+【液冷优质企业】受益标的：申菱环境、领益智造、银轮股份、远东股份、博杰股份、依米康、同飞股份、高澜股份、科创新源、网宿科技等；
+【电子泵二小龙】受益标的：飞龙股份、大元泵业；其他受益标的：南方泵业、利欧股份等；
+【VC、TIM、金刚石等新技术】受益标的：中石科技、鸿富诚、飞荣达、鸿富瀚、德邦科技、思泉新材、惠丰钻石、四方达、力量钻石、沃尔德、黄河旋风等。</div><div class="meta"><span>大雪</span><a href="https://wx.zsxq.com/dweb2/index/topic/82258185152451152" target="_blank" rel="noopener">星球原文 ↗</a></div></div></article>
+<article class="item"><div class="time">13:57</div><div class="body"><div class="title">【招商化工】Peek材料大涨，继续看好国恩股份，公司1000吨在建，未来一体化规划：树脂 → 预浸带 → 高端复材结构件，面向机器人、航空航天、医疗、新能源汽车...</div><div class="fulltext">【招商化工】Peek材料大涨，继续看好国恩股份，公司1000吨在建，未来一体化规划：树脂 → 预浸带 → 高端复材结构件，面向机器人、航空航天、医疗、新能源汽车、3D 打印改性料等 
+
+公司其他多种新材料明年将会陆续投产，估值提升空间大</div><div class="meta"><span>大雪</span><a href="https://wx.zsxq.com/dweb2/index/topic/82258185152451412" target="_blank" rel="noopener">星球原文 ↗</a></div></div></article>
+<article class="item"><div class="time">13:56</div><div class="body"><div class="title">【华创机械】田中精机：周二精准提示，昨天工厂调研很惊艳，再重申一下我们的观点-20261217</div><div class="fulltext">1、从T的技术路线来看，V4很大概率用空心杯电机方案，T也有很大概率自制电机，公司不仅卡位最核心的工艺绕线设备，还可以做电机的全自动化产线，#标的完美卡位且非常稀缺；
+
+2、公司技术水平，#引进全球电机设备龙头日特电机事业部长给公司技术和客户支持（日特是T的电机设备供应商），这两天我也和产业链多家公司和专家交流、昨天去公司现场调研，结论：#公司的技术工艺国内第一梯队；
+
+3、客户进展，TP、HLYY、舍弗勒、尼德科等Tier1合作，同时#T目前已经拿到RFQ询价，后续催化不断；
+
+4、主业安全垫，#今年业绩拐点扭亏，27年主业实现1e净利润，目标市值看到200e，坚定推荐！
+
+☎️ 欢迎联系华创机械 范益民/朱珠 或对口销售</div><div class="meta"><span>大雪</span><a href="https://wx.zsxq.com/dweb2/index/topic/22258185152454881" target="_blank" rel="noopener">星球原文 ↗</a></div></div></article>
+<article class="item"><div class="time">13:56</div><div class="body"><div class="title">科翔股份</div><div class="fulltext">NV这边催的非常急，12月让紧急加单交付，27Q1供货指引，12月很超预期，明年1-2季度要先爬到万片，按这个量简单估算：
+
+26Q4主业按Q3估算 大概4-4.5亿利润，2027全年主业预估大概20-22亿。
+
+TC基板有机会额外带来7-10亿利润弹性，这块要看NV机柜的出货量，这块也是NV机柜的卡点之一，散热问题非常迫切。</div><div class="meta"><span>大雪</span><a href="https://wx.zsxq.com/dweb2/index/topic/55521812825424244" target="_blank" rel="noopener">星球原文 ↗</a></div></div></article>
+<article class="item"><div class="time">13:56</div><div class="body"><div class="title">【科翔股份】陶瓷基板业务超预期，当前出货超千片，27上半年有望到万片。Q4业绩环比高增长，重点推荐</div><div class="fulltext"><span style="color:var(--muted)">（无正文）</span></div><div class="meta"><span>大雪</span><a href="https://wx.zsxq.com/dweb2/index/topic/45548184145245158" target="_blank" rel="noopener">星球原文 ↗</a></div></div></article>
+<article class="item"><div class="time">13:56</div><div class="body"><div class="title">【西部北交所】鼎佳精密：MIM子公司利润增长近九成，关注机器人灵巧手应用潜力</div><div class="fulltext">🌹 #MIM业务放量，飞博特半年利润接近去年全年。 公司MIM产品由控股子公司昆山飞博特生产，主要用于消费电子精密结构件。2026年上半年，飞博特实现营收2126.8万元，同比增长61.2%，实现净利润579.7万元，同比增长89.3%，相当于2025年全年净利润的91.1%。
+🌹 灵巧手里的微型齿轮和连接件，是MIM值得关注的应用方向。 MIM即金属注射成型，将金属粉末与粘结剂混合后注入模具，再经脱脂、烧结成形，适合批量生产体积小、形状复杂的精密金属件。相比CNC切削加工，MIM材料利用率更高，批量生产时更具成本优势。相比传统粉末压制，#MIM更容易做出薄壁和复杂的三维结构。根据东睦股份2025年报，#MIM可应用于驱动手指运动的微型齿轮，以及连接手指各段的结构件。
+🌹 从智能穿戴、医疗到机器人关节，精密成型技术拓展新场景。 2025年，飞博特凭借密炼配方和成型工艺，开发了智能穿戴、医疗领域新客户，高毛利产品占比提升。2026年上半年，飞博特已启动扩产。公司正积极拓展智能机器人赛道，公司牵头的“#苏州市高性能机器人关节精密成型技术创新联合体”入选2026年苏州市创新联合体拟指导性立项名单，围绕金属粉末制备、机器人关节超精密成型开展联合研究。
+☎️西部北交所：曹森元/李艾莼</div><div class="meta"><span>大雪</span><a href="https://wx.zsxq.com/dweb2/index/topic/55521812825425444" target="_blank" rel="noopener">星球原文 ↗</a></div></div></article>
+<article class="item"><div class="time">13:56</div><div class="body"><div class="title">【中信电子】字节火山引擎大会看端侧AI发展趋势20261217</div><div class="fulltext"><span style="color:var(--muted)">（无正文）</span></div><div class="meta"><span>大雪</span><span>📷 1 图</span><a href="https://wx.zsxq.com/dweb2/index/topic/45548184145245228" target="_blank" rel="noopener">星球原文 ↗</a></div><img class="thumb" loading="lazy" src="../2026-12/图片/2026-12-17/45548184145245228_01.jpg" onerror="this.style.display='none'" alt=""></div></article>
+<article class="item"><div class="time">13:56</div><div class="body"><div class="title">JEPA 的提出者之一、2018 年图灵奖得主 Yann LeCun 都在 X 上转发了关于基因细胞学的jepa的应用，作者在帖中预告会开源。</div><div class="fulltext">机器人用 JEPA 理解物理世界，现在有人把这套思路用到了单细胞测序。Cell-JEPA 的巧妙之处是：给 AI 一份不完整的基因表达数据，不光让它补数字，还让它学会认出「这是什么细胞」。</div><div class="meta"><span>大雪</span><span>📷 1 图</span><a href="https://wx.zsxq.com/dweb2/index/topic/82258185152452422" target="_blank" rel="noopener">星球原文 ↗</a></div><img class="thumb" loading="lazy" src="../2026-12/图片/2026-12-17/82258185152452422_01.jpg" onerror="this.style.display='none'" alt=""></div></article>
 <article class="item"><div class="time">13:29</div><div class="body"><div class="title">📰高盛中国午评</div><div class="fulltext">指数行情
 上证综指：-0.12%，科创 50：-0.44%
 上证 50：-0.16%，创业板指：+0.20%
