@@ -510,7 +510,7 @@ a { color:inherit; }
 
           <a class="ncard" href="zsxq-search.html"><div class="ic">🔍</div><div class="t">情报检索</div><div class="s">全文库 · 关键词秒查</div></a>
 
-          <a class="ncard" href="#/stock/weekly"><div class="ic">📈</div><div class="t">每周复盘</div><div class="s">16 期 · 指数周涨跌</div></a>
+          <a class="ncard" href="#/stock/weekly"><div class="ic">📈</div><div class="t">每周复盘</div><div class="s">19 期 · 指数周涨跌</div></a>
 
           <!-- 2026-09-22 用户要求：原「产品管理」卡片与左侧目录重复，取消；
 
@@ -764,6 +764,16 @@ function router(){
 window.addEventListener('hashchange', router);
 
 window.addEventListener('load', router);
+
+// 周报入口与区块标题共用列表条目数，新增周报时自动更新。
+function syncWeeklyCount(){
+  var count = document.querySelectorAll('#sec-weekly .w-item').length;
+  var titleCount = document.querySelector('#sec-weekly h3 span');
+  var cardCount = document.querySelector('.ncard[href="#/stock/weekly"] .s');
+  if (titleCount) titleCount.textContent = '共 ' + count + ' 期';
+  if (cardCount) cardCount.textContent = count + ' 期 · 指数周涨跌';
+}
+syncWeeklyCount();
 
 
 
