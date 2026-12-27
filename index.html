@@ -809,127 +809,63 @@ function filterDaily(v){
 
 
 
-// ── 日报：运行时全量同步（服务器推送后自动补齐，含历史缺口） ──
-
+// ── 日报：读取预生成索引（不再扫描 GitHub 仓库树） ──
 (function(){
+  var wrap = document.getElementById('dailyList');
+  if (!wrap) return;
 
-  var TREE = 'https://api.github.com/repos/a250212214-eng/research-overview/git/trees/main?recursive=1';
-
-  async function syncDailyFull(){
-
-    var wrap = document.getElementById('dailyList'); if (!wrap) return;
-
-    var map = {};
-
-    try {
-
-      var r = await fetch(TREE, {headers: {'Accept': 'application/vnd.github+json'}});
-
-      if (!r.ok) return;
-
-      var j = await r.json();
-
-      (j.tree || []).forEach(function(t) {
-
-        var mm = /^(\d{4}-\d{2})\/(\d{4}-\d{2}-\d{2})\.html$/.exec(t.path || '');
-
-        if (mm) map[mm[2]] = mm[1] + '/' + mm[2] + '.html';
-
-      });
-
-    } catch (e) { return; }
-
-    if (!Object.keys(map).length) return;
-
-    // 合并页面上已有的静态条目（本地快照可能含线上已无的项，保留）
-
-    wrap.querySelectorAll('.d-item').forEach(function(a) {
-
-      var dt = a.querySelector('.d-date'); if (!dt) return;
-
-      var d = dt.textContent.trim();
-
-      if (/^\d{4}-\d{2}-\d{2}$/.test(d) && !map[d]) {
-
-        map[d] = a.getAttribute('href') || (d.slice(0, 7) + '/' + d + '.html');
-
-      }
-
+  function renderDailyIndex(data) {
+    if (!data || !Array.isArray(data.items)) return;
+    var valid = data.items.filter(function(item) {
+      return item && /^\d{4}-\d{2}-\d{2}$/.test(item.date || '')
+        && /^\d{4}-\d{2}\/\d{4}-\d{2}-\d{2}\.html$/.test(item.path || '')
+        && item.path.slice(-14, -4) === item.date;
     });
+    if (!valid.length) return;
 
-    var dates = Object.keys(map).sort().reverse();
-
-    var before = Array.prototype.map.call(
-
-      wrap.querySelectorAll('.d-item .d-date'),
-
-      function(x){ return x.textContent.trim(); }
-
-    ).join(',');
-
-    if (before === dates.join(',')) return;   // 已一致，不动 DOM
-
+    valid.sort(function(a,b){ return b.date.localeCompare(a.date); });
     var groups = {}, order = [];
-
-    dates.forEach(function(d) {
-
-      var mk = d.slice(0, 7);
-
-      if (!groups[mk]) { groups[mk] = []; order.push(mk); }
-
-      groups[mk].push(d);
-
+    valid.forEach(function(item) {
+      var month = item.date.slice(0,7);
+      if (!groups[month]) { groups[month] = []; order.push(month); }
+      groups[month].push(item);
     });
 
     var html = '';
-
-    order.forEach(function(mk) {
-
-      html += '<div class="month-group"><div class="month-title">📁 ' + mk
-
-            + ' <span class="month-count">' + groups[mk].length + ' 期</span></div><div class="d-list">';
-
-      groups[mk].forEach(function(d) {
-
-        html += '<a class="d-item" href="' + map[d] + '" target="_blank">'
-
-             + '<span class="d-date">' + d + '</span>'
-
-             + '<span class="d-title">调研纪要日报</span>'
-
-             + '<span class="d-tag">在线</span></a>';
-
+    order.forEach(function(month) {
+      html += '<div class="month-group"><div class="month-title">📁 ' + month
+        + ' <span class="month-count">' + groups[month].length + ' 期</span></div><div class="d-list">';
+      groups[month].forEach(function(item) {
+        html += '<a class="d-item" href="' + item.path + '" target="_blank" rel="noopener">'
+          + '<span class="d-date">' + item.date + '</span>'
+          + '<span class="d-title">调研纪要日报</span>'
+          + '<span class="d-tag">在线</span></a>';
       });
-
       html += '</div></div>';
-
     });
-
     wrap.innerHTML = html;
 
-    var n = dates.length;
-
+    var count = valid.length;
     var h3 = document.querySelector('#sec-daily h3');
-
-    if (h3) h3.innerHTML = h3.innerHTML.replace(/共\s*\d+\s*期/, '共 ' + n + ' 期');
-
-    document.querySelectorAll('.stat').forEach(function(s) {
-
-      var k = s.querySelector('.k'), v = s.querySelector('.v');
-
-      if (k && v && k.textContent.indexOf('每日日报') >= 0) v.textContent = n;
-
+    if (h3) h3.innerHTML = h3.innerHTML.replace(/共\s*\d+\s*期/, '共 ' + count + ' 期');
+    document.querySelectorAll('.stat').forEach(function(stat) {
+      var key = stat.querySelector('.k'), value = stat.querySelector('.v');
+      if (key && value && key.textContent.indexOf('每日日报') >= 0) value.textContent = count;
     });
-
-    var nc = document.querySelector('.ncard[href="#/stock/daily"] .s');
-
-    if (nc) nc.textContent = n + ' 期 · 调研纪要';
-
+    var card = document.querySelector('.ncard[href="#/stock/daily"] .s');
+    if (card) card.textContent = count + ' 期 · 调研纪要';
   }
 
-  syncDailyFull();
-
-})();
+  fetch('data/daily-index.json?v=' + Date.now(), {cache:'no-store'})
+    .then(function(response) {
+      if (!response.ok) throw new Error('daily index HTTP ' + response.status);
+      return response.json();
+    })
+    .then(renderDailyIndex)
+    .catch(function(error) {
+      console.warn('每日索引加载失败，继续使用页面内置历史列表。', error);
+    });
+})();;
 
 
 
