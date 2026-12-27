@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '**/20??-??-??.html'
+      - '.github/workflows/update-daily-index.yml'
   workflow_dispatch:
 
 permissions:
