@@ -424,13 +424,13 @@ a { color:inherit; }
 
     <div class="side-hd">目录</div>
 
-    <a class="nav-item on" data-cat="stock" href="#/stock">股票研究<span class="nb">9</span></a>
+    <a class="nav-item on" data-cat="stock" href="#/stock">股票研究<span class="nb"></span></a>
 
-    <a class="nav-item" data-cat="product" href="#/product">研究资料库<span class="nb">2</span></a>
+    <a class="nav-item" data-cat="product" href="#/product">研究资料库<span class="nb"></span></a>
 
-    <a class="nav-item" data-cat="team" href="#/team">部门管理<span class="nb">11</span></a>
+    <a class="nav-item" data-cat="team" href="#/team">部门管理<span class="nb"></span></a>
 
-    <div class="side-ft">基准日 <b>2026-12-07</b><br>知识星球「调研纪要」<br>通达信 064 板块</div>
+    <div class="side-ft">研究归档<br>北京时间 · UTC+8</div>
 
   </aside>
 
@@ -454,35 +454,20 @@ a { color:inherit; }
 
     <div class="meta">
 
-      <span>基准日 <b>2026-12-07 21:58</b></span>
-
-      <span>来源 <b>知识星球「调研纪要」</b> + <b>通达信 064 板块</b></span>
-
-      <span class="pill">外部浏览版</span>
-
-    </div>
-
-    <div class="tip">💡 <b>说明：</b>本页为研究总览的外部浏览版，已内嵌自选股行情快照等核心数据；
-
-      报告文件已随本页同步部署到同一仓库，点击即可<b>在线打开</b>完整报告。</div>
-
-  </div>
-
-
-
+      <span>最近检查 <b id="checked">等待检查</b> · 北京时间</span></div></div>
+  <div class="box" style="font-size:14px;line-height:1.8">
+  <button id="retry" style="float:right;padding:4px 10px;cursor:pointer">重新检查</button>
+  <strong id="healthText" role="status">正在核对归档，如长时间未响应请刷新页面</strong>
+  <details><summary style="cursor:pointer;color:var(--blue)">查看各栏目更新状态</summary>
+  <table style="width:100%;text-align:left;font-size:13px"><thead><tr><th>栏目</th><th>最新归档或更新时间</th><th>检查结果</th></tr></thead><tbody id="healthRows"></tbody></table>
+  <p>每 5 分钟检查发布结果，仓库目录最长缓存 15 分钟。日报按昨日检查，速读、韭研、上证报和慧博按工作日估算，节假日可能延后。快讯按归档日期检查。历史栏目、外部链接和手动资料不参与时效告警。</p></details></div>
   <div class="stats">
-
-    <div class="stat"><div class="k">每日日报</div><div class="v">150</div></div>
-
-    <div class="stat"><div class="k">研究积累条目</div><div class="v gold">12,788</div></div>
-
-    <div class="stat"><div class="k">覆盖交易日</div><div class="v">44</div></div>
-
-    <div class="stat"><div class="k">自选股（064）</div><div class="v">32</div></div>
-
-    <div class="stat"><div class="k">今日上涨 / 下跌</div><div class="v"><span class="up">28</span> / <span class="down">4</span></div></div>
-
-    <div class="stat"><div class="k">合计总市值</div><div class="v" style="font-size:19px">1.60万亿</div></div>
+<div class="stat"><div class="k">每日日报</div><div class="v" data-total="daily">—</div></div>
+<div class="stat"><div class="k">每日10分钟</div><div class="v" data-total="brief">—</div></div>
+<div class="stat"><div class="k">每周复盘</div><div class="v" data-total="weekly">—</div></div>
+<div class="stat"><div class="k">韭研公社</div><div class="v" data-total="jiuyan">—</div></div>
+<div class="stat"><div class="k">上证报</div><div class="v" data-total="cnstock">—</div></div>
+<div class="stat"><div class="k">慧博研报</div><div class="v" data-total="hibor">—</div></div>
 
   </div>
 
@@ -490,7 +475,7 @@ a { color:inherit; }
 
       <div class="box">
 
-        <h3>🧭 股票研究 <span style="font-weight:400;font-size:12px;color:var(--muted)">9 个模块 · 点击进入</span></h3>
+        <h3>🧭 股票研究 <span style="font-weight:400;font-size:12px;color:var(--muted)">点击进入</span></h3>
 
         <div class="nav-grid">
 
@@ -498,13 +483,13 @@ a { color:inherit; }
 
           <a class="ncard" href="https://jing0413.github.io/" target="_blank" rel="noopener"><div class="ic">💰</div><div class="t">国家队ETF日报</div><div class="s">第三方页面 · 外部链接</div></a>
 
-          <a class="ncard" href="#/stock/daily"><div class="ic">📰</div><div class="t">每日日报</div><div class="s">150 期 · 调研纪要</div></a>
+          <a class="ncard" href="#/stock/daily"><div class="ic">📰</div><div class="t">每日日报</div><div class="s">调研纪要</div></a>
 
-          <a class="ncard" href="2026-12/10min/index.html"><div class="ic">📖</div><div class="t">每日10分钟</div><div class="s">重点速读 · 每日5条信息 + 2个分析</div></a>
+          <a class="ncard" href="#/stock/brief"><div class="ic">📖</div><div class="t">每日10分钟</div><div class="s">重点速读 · 每日5条信息 + 2个分析</div></a>
 
-          <a class="ncard" href="jiuyan.html"><div class="ic">📮</div><div class="t">每日韭研公社</div><div class="s">69 期 · 公社内容精选</div></a>
+          <a class="ncard" href="jiuyan.html"><div class="ic">📮</div><div class="t">每日韭研公社</div><div class="s">公社内容精选</div></a>
 
-          <a class="ncard" href="cnstock.html"><div class="ic">🗞</div><div class="t">每日上证报</div><div class="s">42 期 · 新闻版面汇总</div></a>
+          <a class="ncard" href="cnstock.html"><div class="ic">🗞</div><div class="t">每日上证报</div><div class="s">新闻版面汇总</div></a>
 
           <a class="ncard" href="hibor.html"><div class="ic">📊</div><div class="t">慧博研报监控</div><div class="s">每日 08:30 · 拐点 / 超预期</div></a>
 
@@ -512,7 +497,7 @@ a { color:inherit; }
 
           <a class="ncard" href="zsxq-search.html"><div class="ic">🔍</div><div class="t">情报检索</div><div class="s">全文库 · 关键词秒查</div></a>
 
-          <a class="ncard" href="#/stock/weekly"><div class="ic">📈</div><div class="t">每周复盘</div><div class="s">19 期 · 指数周涨跌</div></a>
+          <a class="ncard" href="#/stock/weekly"><div class="ic">📈</div><div class="t">每周复盘</div><div class="s">指数周涨跌</div></a>
 
           <!-- 2026-09-22 用户要求：原「产品管理」卡片与左侧目录重复，取消；
 
@@ -534,9 +519,9 @@ a { color:inherit; }
 
       <div class="box">
 
-      <h3>📰 每日日报 <span style="font-weight:400;font-size:12px;color:var(--muted)">共 150 期 · 按月归档</span></h3>
+      <h3>📰 每日日报 <span style="font-weight:400;font-size:12px;color:var(--muted)">共 按月归档</span></h3>
 
-      <div class="search"><input id="dailySearch" placeholder="🔍 按日期筛选，如 2026-08-25 …" oninput="filterDaily(this.value)"></div>
+      <p id="dailyNotice" role="status" style="color:#a44108">正在核对日报索引，当前为内置归档</p><div class="search"><input id="dailySearch" placeholder="🔍 按日期筛选，如 2026-08-25 …" oninput="filterDaily(this.value)"></div>
 
       <div id="dailyList"><div class="month-group"><div class="month-title">📁 2026-12 <span class="month-count">26 期</span></div><div class="d-list"><a class="d-item" href="2026-12/2026-12-26.html" target="_blank" rel="noopener"><span class="d-date">2026-12-26</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-25.html" target="_blank" rel="noopener"><span class="d-date">2026-12-25</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-24.html" target="_blank" rel="noopener"><span class="d-date">2026-12-24</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-23.html" target="_blank" rel="noopener"><span class="d-date">2026-12-23</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-22.html" target="_blank" rel="noopener"><span class="d-date">2026-12-22</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-21.html" target="_blank" rel="noopener"><span class="d-date">2026-12-21</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-20.html" target="_blank" rel="noopener"><span class="d-date">2026-12-20</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-19.html" target="_blank" rel="noopener"><span class="d-date">2026-12-19</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-18.html" target="_blank" rel="noopener"><span class="d-date">2026-12-18</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-17.html" target="_blank" rel="noopener"><span class="d-date">2026-12-17</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-16.html" target="_blank" rel="noopener"><span class="d-date">2026-12-16</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-15.html" target="_blank" rel="noopener"><span class="d-date">2026-12-15</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-14.html" target="_blank" rel="noopener"><span class="d-date">2026-12-14</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-13.html" target="_blank" rel="noopener"><span class="d-date">2026-12-13</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-12.html" target="_blank" rel="noopener"><span class="d-date">2026-12-12</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-11.html" target="_blank" rel="noopener"><span class="d-date">2026-12-11</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-10.html" target="_blank" rel="noopener"><span class="d-date">2026-12-10</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-09.html" target="_blank" rel="noopener"><span class="d-date">2026-12-09</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-08.html" target="_blank" rel="noopener"><span class="d-date">2026-12-08</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-07.html" target="_blank" rel="noopener"><span class="d-date">2026-12-07</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-06.html" target="_blank" rel="noopener"><span class="d-date">2026-12-06</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-05.html" target="_blank" rel="noopener"><span class="d-date">2026-12-05</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-04.html" target="_blank" rel="noopener"><span class="d-date">2026-12-04</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-03.html" target="_blank" rel="noopener"><span class="d-date">2026-12-03</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-02.html" target="_blank" rel="noopener"><span class="d-date">2026-12-02</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-12/2026-12-01.html" target="_blank" rel="noopener"><span class="d-date">2026-12-01</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a></div></div><div class="month-group"><div class="month-title">📁 2026-11 <span class="month-count">30 期</span></div><div class="d-list"><a class="d-item" href="2026-11/2026-11-30.html" target="_blank" rel="noopener"><span class="d-date">2026-11-30</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-29.html" target="_blank" rel="noopener"><span class="d-date">2026-11-29</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-28.html" target="_blank" rel="noopener"><span class="d-date">2026-11-28</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-27.html" target="_blank" rel="noopener"><span class="d-date">2026-11-27</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-26.html" target="_blank"><span class="d-date">2026-11-26</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-25.html" target="_blank"><span class="d-date">2026-11-25</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-24.html" target="_blank"><span class="d-date">2026-11-24</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-23.html" target="_blank"><span class="d-date">2026-11-23</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-22.html" target="_blank"><span class="d-date">2026-11-22</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-21.html" target="_blank"><span class="d-date">2026-11-21</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-20.html" target="_blank"><span class="d-date">2026-11-20</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-19.html" target="_blank"><span class="d-date">2026-11-19</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-18.html" target="_blank"><span class="d-date">2026-11-18</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-17.html" target="_blank"><span class="d-date">2026-11-17</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-16.html" target="_blank"><span class="d-date">2026-11-16</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-15.html" target="_blank"><span class="d-date">2026-11-15</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-14.html" target="_blank"><span class="d-date">2026-11-14</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-13.html" target="_blank"><span class="d-date">2026-11-13</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-12.html" target="_blank"><span class="d-date">2026-11-12</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-11.html" target="_blank"><span class="d-date">2026-11-11</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-10.html" target="_blank"><span class="d-date">2026-11-10</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-09.html" target="_blank"><span class="d-date">2026-11-09</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-08.html" target="_blank"><span class="d-date">2026-11-08</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-07.html" target="_blank"><span class="d-date">2026-11-07</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-06.html" target="_blank"><span class="d-date">2026-11-06</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-05.html" target="_blank"><span class="d-date">2026-11-05</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-04.html" target="_blank"><span class="d-date">2026-11-04</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-03.html" target="_blank"><span class="d-date">2026-11-03</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-02.html" target="_blank"><span class="d-date">2026-11-02</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-11/2026-11-01.html" target="_blank"><span class="d-date">2026-11-01</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a></div></div><div class="month-group"><div class="month-title">📁 2026-10 <span class="month-count">31 期</span></div><div class="d-list"><a class="d-item" href="2026-10/2026-10-31.html" target="_blank"><span class="d-date">2026-10-31</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-30.html" target="_blank"><span class="d-date">2026-10-30</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-29.html" target="_blank"><span class="d-date">2026-10-29</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-28.html" target="_blank"><span class="d-date">2026-10-28</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-27.html" target="_blank"><span class="d-date">2026-10-27</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-26.html" target="_blank"><span class="d-date">2026-10-26</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-25.html" target="_blank"><span class="d-date">2026-10-25</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-24.html" target="_blank"><span class="d-date">2026-10-24</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-23.html" target="_blank"><span class="d-date">2026-10-23</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-22.html" target="_blank"><span class="d-date">2026-10-22</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-21.html" target="_blank"><span class="d-date">2026-10-21</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-20.html" target="_blank"><span class="d-date">2026-10-20</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-19.html" target="_blank"><span class="d-date">2026-10-19</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-18.html" target="_blank"><span class="d-date">2026-10-18</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-17.html" target="_blank"><span class="d-date">2026-10-17</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-16.html" target="_blank"><span class="d-date">2026-10-16</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-15.html" target="_blank"><span class="d-date">2026-10-15</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-14.html" target="_blank"><span class="d-date">2026-10-14</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-13.html" target="_blank"><span class="d-date">2026-10-13</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-12.html" target="_blank"><span class="d-date">2026-10-12</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-11.html" target="_blank"><span class="d-date">2026-10-11</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-10.html" target="_blank"><span class="d-date">2026-10-10</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-09.html" target="_blank"><span class="d-date">2026-10-09</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-08.html" target="_blank"><span class="d-date">2026-10-08</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-07.html" target="_blank"><span class="d-date">2026-10-07</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-06.html" target="_blank"><span class="d-date">2026-10-06</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-05.html" target="_blank"><span class="d-date">2026-10-05</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-04.html" target="_blank"><span class="d-date">2026-10-04</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-03.html" target="_blank"><span class="d-date">2026-10-03</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-02.html" target="_blank"><span class="d-date">2026-10-02</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-10/2026-10-01.html" target="_blank"><span class="d-date">2026-10-01</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a></div></div><div class="month-group"><div class="month-title">📁 2026-09 <span class="month-count">30 期</span></div><div class="d-list"><a class="d-item" href="2026-09/2026-09-30.html" target="_blank"><span class="d-date">2026-09-30</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-29.html" target="_blank"><span class="d-date">2026-09-29</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-28.html" target="_blank"><span class="d-date">2026-09-28</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-27.html" target="_blank"><span class="d-date">2026-09-27</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-26.html" target="_blank"><span class="d-date">2026-09-26</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-25.html" target="_blank"><span class="d-date">2026-09-25</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-24.html" target="_blank"><span class="d-date">2026-09-24</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-23.html" target="_blank"><span class="d-date">2026-09-23</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-22.html" target="_blank"><span class="d-date">2026-09-22</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-21.html" target="_blank"><span class="d-date">2026-09-21</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-20.html" target="_blank"><span class="d-date">2026-09-20</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-19.html" target="_blank"><span class="d-date">2026-09-19</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-18.html" target="_blank"><span class="d-date">2026-09-18</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-17.html" target="_blank"><span class="d-date">2026-09-17</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-16.html" target="_blank"><span class="d-date">2026-09-16</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-15.html" target="_blank"><span class="d-date">2026-09-15</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-14.html" target="_blank"><span class="d-date">2026-09-14</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-13.html" target="_blank"><span class="d-date">2026-09-13</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-12.html" target="_blank"><span class="d-date">2026-09-12</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-11.html" target="_blank"><span class="d-date">2026-09-11</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-10.html" target="_blank"><span class="d-date">2026-09-10</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-09.html" target="_blank"><span class="d-date">2026-09-09</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-08.html" target="_blank"><span class="d-date">2026-09-08</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-07.html" target="_blank"><span class="d-date">2026-09-07</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-06.html" target="_blank"><span class="d-date">2026-09-06</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-05.html" target="_blank"><span class="d-date">2026-09-05</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-04.html" target="_blank"><span class="d-date">2026-09-04</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-03.html" target="_blank"><span class="d-date">2026-09-03</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-02.html" target="_blank"><span class="d-date">2026-09-02</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-09/2026-09-01.html" target="_blank"><span class="d-date">2026-09-01</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a></div></div><div class="month-group"><div class="month-title">📁 2026-08 <span class="month-count">31 期</span></div><div class="d-list"><a class="d-item" href="2026-08/2026-08-31.html" target="_blank"><span class="d-date">2026-08-31</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-30.html" target="_blank"><span class="d-date">2026-08-30</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-29.html" target="_blank"><span class="d-date">2026-08-29</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-28.html" target="_blank"><span class="d-date">2026-08-28</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-27.html" target="_blank"><span class="d-date">2026-08-27</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-26.html" target="_blank"><span class="d-date">2026-08-26</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-25.html" target="_blank"><span class="d-date">2026-08-25</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-24.html" target="_blank"><span class="d-date">2026-08-24</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-23.html" target="_blank"><span class="d-date">2026-08-23</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-22.html" target="_blank"><span class="d-date">2026-08-22</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-21.html" target="_blank"><span class="d-date">2026-08-21</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-20.html" target="_blank"><span class="d-date">2026-08-20</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-19.html" target="_blank"><span class="d-date">2026-08-19</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-18.html" target="_blank"><span class="d-date">2026-08-18</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-17.html" target="_blank"><span class="d-date">2026-08-17</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-16.html" target="_blank"><span class="d-date">2026-08-16</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-15.html" target="_blank"><span class="d-date">2026-08-15</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-14.html" target="_blank"><span class="d-date">2026-08-14</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-13.html" target="_blank"><span class="d-date">2026-08-13</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-12.html" target="_blank"><span class="d-date">2026-08-12</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-11.html" target="_blank"><span class="d-date">2026-08-11</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-10.html" target="_blank"><span class="d-date">2026-08-10</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-09.html" target="_blank"><span class="d-date">2026-08-09</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-08.html" target="_blank"><span class="d-date">2026-08-08</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-07.html" target="_blank"><span class="d-date">2026-08-07</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-06.html" target="_blank"><span class="d-date">2026-08-06</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-05.html" target="_blank"><span class="d-date">2026-08-05</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-04.html" target="_blank"><span class="d-date">2026-08-04</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-03.html" target="_blank"><span class="d-date">2026-08-03</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-02.html" target="_blank"><span class="d-date">2026-08-02</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-08/2026-08-01.html" target="_blank"><span class="d-date">2026-08-01</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a></div></div><div class="month-group"><div class="month-title">📁 2026-07 <span class="month-count">2 期</span></div><div class="d-list"><a class="d-item" href="2026-07/2026-07-31.html" target="_blank"><span class="d-date">2026-07-31</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a><a class="d-item" href="2026-07/2026-07-29.html" target="_blank"><span class="d-date">2026-07-29</span><span class="d-title">调研纪要日报</span><span class="d-tag">在线</span></a></div></div></div>
 
@@ -550,11 +535,12 @@ a { color:inherit; }
 
 
 
+    <section class="sec" id="sec-brief"><div class="box"><h3>每日10分钟 <span></span></h3><p class="notice"></p><p class="empty">正在读取跨月归档…</p></div></section>
     <!-- 每周复盘 -->
 
     <section class="sec" id="sec-weekly">
       <div class="box">
-      <h3>📈 每周股市复盘 <span style="font-weight:400;font-size:12px;color:var(--muted)">共 19 期</span></h3>
+      <h3>📈 每周股市复盘 <span style="font-weight:400;font-size:12px;color:var(--muted)">按周归档</span></h3><p class="notice"></p>
       <a class="w-item" href="2026-12/weekly-20261225.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-12-25 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-12/weekly-20261218.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-12-18 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-12/weekly-20261211.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-12-11 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-11/weekly-20261127.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-11-27 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-11/weekly-20261120.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-11-20 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-11/weekly-20261113.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-11-13 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-11/weekly-20261106.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-11-06 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-10/weekly-20261030.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-10-30 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-10/weekly-20261023.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-10-23 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-10/weekly-20261016.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-10-16 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-10/weekly-20261009.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-10-09 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-09/weekly-20261002.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-10-02 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-09/weekly-20260924.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-09-24 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-09/weekly-20260918.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-09-18 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-09/weekly-20260912.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-09-12 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-09/weekly-20260905.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-09-05 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-08/weekly-20260829.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-08-29 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-08/weekly-20260823.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-08-23 周度涨幅复盘</span><span class="w-tag">在线</span></a><a class="w-item" href="2026-08/weekly-20260815.html" target="_blank"><span class="w-ic">📈</span><span class="w-title">2026-08-15 周度涨幅复盘</span><span class="w-tag">在线</span></a>
     </div>
   </section>
@@ -569,25 +555,7 @@ a { color:inherit; }
 
       <h3>📚 研究积累 <span style="font-weight:400;font-size:12px;color:var(--muted)">研报 / 纪要观点条目库</span></h3>
 
-      <div class="rc-stats">
-
-        <div><div class="v">12,788</div><div class="k">累计条目</div></div>
-
-        <div><div class="v">44</div><div class="k">覆盖日期</div></div>
-
-        <div><div class="v" style="color:var(--blue)">1,679</div><div class="k">电子/半导体 条数</div></div>
-
-      </div>
-
-      <div class="subnote">按行业分类统计（TOP 12）；<a href="research.html" target="_blank" style="color:var(--blue)">查看完整研究积累页面 →</a></div>
-
-      <div class="bar-row"><span class="bar-name">电子/半导体</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-val">1679</span></div><div class="bar-row"><span class="bar-name">电子</span><div class="bar-track"><div class="bar-fill" style="width:93%"></div></div><span class="bar-val">1560</span></div><div class="bar-row"><span class="bar-name">计算机</span><div class="bar-track"><div class="bar-fill" style="width:80%"></div></div><span class="bar-val">1336</span></div><div class="bar-row"><span class="bar-name">其他</span><div class="bar-track"><div class="bar-fill" style="width:65%"></div></div><span class="bar-val">1096</span></div><div class="bar-row"><span class="bar-name">计算机/AI</span><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div><span class="bar-val">744</span></div><div class="bar-row"><span class="bar-name">机械设备</span><div class="bar-track"><div class="bar-fill" style="width:38%"></div></div><span class="bar-val">645</span></div><div class="bar-row"><span class="bar-name">医药生物</span><div class="bar-track"><div class="bar-fill" style="width:34%"></div></div><span class="bar-val">573</span></div><div class="bar-row"><span class="bar-name">电力设备</span><div class="bar-track"><div class="bar-fill" style="width:34%"></div></div><span class="bar-val">568</span></div><div class="bar-row"><span class="bar-name">电新</span><div class="bar-track"><div class="bar-fill" style="width:18%"></div></div><span class="bar-val">306</span></div><div class="bar-row"><span class="bar-name">通信</span><div class="bar-track"><div class="bar-fill" style="width:18%"></div></div><span class="bar-val">300</span></div><div class="bar-row"><span class="bar-name">非银金融</span><div class="bar-track"><div class="bar-fill" style="width:17%"></div></div><span class="bar-val">291</span></div><div class="bar-row"><span class="bar-name">汽车</span><div class="bar-track"><div class="bar-fill" style="width:17%"></div></div><span class="bar-val">282</span></div>
-
-      <div class="tag-cloud"><span class="tag" style="font-size:17px;opacity:1.00">电子/半导体 · 1679</span><span class="tag" style="font-size:17px;opacity:0.97">电子 · 1560</span><span class="tag" style="font-size:16px;opacity:0.91">计算机 · 1336</span><span class="tag" style="font-size:15px;opacity:0.84">其他 · 1096</span><span class="tag" style="font-size:14px;opacity:0.75">计算机/AI · 744</span><span class="tag" style="font-size:13px;opacity:0.72">机械设备 · 645</span><span class="tag" style="font-size:13px;opacity:0.70">医药生物 · 573</span><span class="tag" style="font-size:13px;opacity:0.70">电力设备 · 568</span><span class="tag" style="font-size:12px;opacity:0.63">电新 · 306</span><span class="tag" style="font-size:12px;opacity:0.63">通信 · 300</span><span class="tag" style="font-size:12px;opacity:0.63">非银金融 · 291</span><span class="tag" style="font-size:12px;opacity:0.63">汽车 · 282</span></div>
-
-    </div>
-
-  </section>
+      <a href="research.html">打开研究积累历史资料</a></div></section>
 
 
 
@@ -677,7 +645,7 @@ a { color:inherit; }
 
       <div class="box">
 
-        <h3>👥 部门管理 · 部门成员 <span style="font-weight:400;font-size:12px;color:var(--muted)">11 人 · 外部链接</span></h3>
+        <h3>👥 部门管理 · 部门成员 <span style="font-weight:400;font-size:12px;color:var(--muted)">外部链接</span></h3>
 
         <div class="team-grid">
 
@@ -715,7 +683,7 @@ var TITLES = {
 
   'stock':'股票研究', 'daily':'每日日报', 
 
-  'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'team':'部门管理'
+  'brief':'每日10分钟', 'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'team':'部门管理'
 
 };
 
@@ -776,6 +744,10 @@ function syncWeeklyCount(){
   if (cardCount) cardCount.textContent = count + ' 期 · 指数周涨跌';
 }
 syncWeeklyCount();
+for(const [cat,selector] of Object.entries({stock:'.ncard',product:'.product-card',team:'.team-btn'})){
+ document.querySelector('[data-cat="'+cat+'"] .nb').textContent=document.querySelectorAll('#sec-'+cat+' '+selector).length;
+}
+document.querySelector('#sec-daily h3 span').textContent='共 '+document.querySelectorAll('#dailyList .d-item').length+' 期 · 按月归档';
 
 
 
@@ -806,76 +778,6 @@ function filterDaily(v){
   });
 
 }
-
-
-
-// ── 日报：读取预生成索引（不再扫描 GitHub 仓库树） ──
-(function(){
-  var wrap = document.getElementById('dailyList');
-  if (!wrap) return;
-
-  function renderDailyIndex(data) {
-    if (!data || !data.dates) throw new Error('Missing daily dates');
-    var valid = Object.keys(data.dates).map(function(date) {
-      return { date: date, path: data.dates[date] };
-    }).filter(function(item) {
-      return item && /^\d{4}-\d{2}-\d{2}$/.test(item.date || '')
-        && /^\d{4}-\d{2}\/\d{4}-\d{2}-\d{2}\.html$/.test(item.path || '')
-        && item.path.endsWith(item.date + '.html');
-    });
-    if (!valid.length || valid.length < wrap.querySelectorAll('.d-item').length)
-      throw new Error('Incomplete daily index');
-
-    valid.sort(function(a,b){ return b.date.localeCompare(a.date); });
-    var groups = {}, order = [];
-    valid.forEach(function(item) {
-      var month = item.date.slice(0,7);
-      if (!groups[month]) { groups[month] = []; order.push(month); }
-      groups[month].push(item);
-    });
-
-    var html = '';
-    order.forEach(function(month) {
-      html += '<div class="month-group"><div class="month-title">📁 ' + month
-        + ' <span class="month-count">' + groups[month].length + ' 期</span></div><div class="d-list">';
-      groups[month].forEach(function(item) {
-        html += '<a class="d-item" href="' + item.path + '" target="_blank" rel="noopener">'
-          + '<span class="d-date">' + item.date + '</span>'
-          + '<span class="d-title">调研纪要日报</span>'
-          + '<span class="d-tag">在线</span></a>';
-      });
-      html += '</div></div>';
-    });
-    wrap.innerHTML = html;
-    filterDaily(document.getElementById('dailySearch').value);
-
-    var count = valid.length;
-    var h3 = document.querySelector('#sec-daily h3');
-    if (h3) h3.innerHTML = h3.innerHTML.replace(/共\s*\d+\s*期/, '共 ' + count + ' 期');
-    document.querySelectorAll('.stat').forEach(function(stat) {
-      var key = stat.querySelector('.k'), value = stat.querySelector('.v');
-      if (key && value && key.textContent.indexOf('每日日报') >= 0) value.textContent = count;
-    });
-    var card = document.querySelector('.ncard[href="#/stock/daily"] .s');
-    if (card) card.textContent = count + ' 期 · 调研纪要';
-  }
-
-  function refreshDaily() {
-    fetch('daily-index.json?v=' + Date.now(), {cache:'no-store'})
-    .then(function(response) {
-      if (!response.ok) throw new Error('daily index HTTP ' + response.status);
-      return response.json();
-    })
-    .then(renderDailyIndex)
-    .catch(function(error) {
-      console.warn('每日索引加载失败，继续使用页面内置历史列表。', error);
-    });
-  }
-  refreshDaily();
-  window.addEventListener("pageshow", function(e) { if (e.persisted) refreshDaily(); });
-  document.addEventListener("visibilitychange", function() { if (!document.hidden) refreshDaily(); });
-  setInterval(function() { if (!document.hidden) refreshDaily(); }, 300000);
-})();;
 
 
 
@@ -935,7 +837,7 @@ document.querySelectorAll('#wt th').forEach(function(th){
 
 </script>
 
-</body>
+<script src="overview-health.js" onerror="document.getElementById('healthText').textContent='监控脚本加载失败，请刷新重试'"></script></body>
 
 </html>
 
