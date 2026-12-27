@@ -380,6 +380,14 @@ footer { margin-top:30px; text-align:center; font-size:12px; color:#7a8798; line
 
 a { color:inherit; }
 
+
+/* 首页改版：监控区移至底部，保留原监控逻辑 */
+.health-bottom{margin-top:28px;padding-top:20px;border-top:1px solid var(--border)}
+.health-label{font-size:11px;letter-spacing:1.5px;color:var(--muted);margin:0 0 10px 4px;text-transform:uppercase}
+.design-preview-link{margin-top:14px}
+.design-preview-link a{display:inline-flex;align-items:center;padding:9px 14px;border:1px solid var(--blue);border-radius:999px;color:var(--blue);text-decoration:none;font-size:13px;font-weight:700;background:rgba(47,107,216,.06)}
+.design-preview-link a:hover{background:var(--blue);color:white}
+@media(max-width:640px){.health-bottom{margin-top:20px}.design-preview-link a{width:100%;justify-content:center}}
 </style>
 
 </head>
@@ -426,13 +434,9 @@ a { color:inherit; }
 
     <div class="meta">
 
-      <span>最近检查 <b id="checked">等待检查</b> · 北京时间</span></div></div>
-  <div class="box" style="font-size:14px;line-height:1.8">
-  <button id="retry" style="float:right;padding:4px 10px;cursor:pointer">重新检查</button>
-  <strong id="healthText" role="status">正在核对归档，如长时间未响应请刷新页面</strong>
-  <details><summary style="cursor:pointer;color:var(--blue)">查看各栏目更新状态</summary>
-  <table style="width:100%;text-align:left;font-size:13px"><thead><tr><th>栏目</th><th>最新归档或更新时间</th><th>检查结果</th></tr></thead><tbody id="healthRows"></tbody></table>
-  <p>每 5 分钟检查发布结果，仓库目录最长缓存 15 分钟。日报按昨日检查，速读、韭研、上证报和慧博按工作日估算，节假日可能延后。快讯按归档日期检查。历史栏目、外部链接和手动资料不参与时效告警。</p></details></div>
+      <span>最近检查 <b id="checked">等待检查</b> · 北京时间</span></div>
+<div class="design-preview-link"><a href="design-preview.html">✦ 查看新版首页 · 3 套视觉方案</a></div></div>
+
   <div class="stats">
 <div class="stat"><div class="k">每日日报</div><div class="v" data-total="daily">—</div></div>
 <div class="stat"><div class="k">每日10分钟</div><div class="v" data-total="brief">—</div></div>
@@ -480,6 +484,14 @@ a { color:inherit; }
         </div>
 
       </div>
+
+
+      <div class="health-bottom"><div class="health-label">更新监控 · 页面底部</div>  <div class="box" style="font-size:14px;line-height:1.8">
+  <button id="retry" style="float:right;padding:4px 10px;cursor:pointer">重新检查</button>
+  <strong id="healthText" role="status">正在核对归档，如长时间未响应请刷新页面</strong>
+  <details><summary style="cursor:pointer;color:var(--blue)">查看各栏目更新状态</summary>
+  <table style="width:100%;text-align:left;font-size:13px"><thead><tr><th>栏目</th><th>最新归档或更新时间</th><th>检查结果</th></tr></thead><tbody id="healthRows"></tbody></table>
+  <p>每 5 分钟检查发布结果，仓库目录最长缓存 15 分钟。日报按昨日检查，速读、韭研、上证报和慧博按工作日估算，节假日可能延后。快讯按归档日期检查。历史栏目、外部链接和手动资料不参与时效告警。</p></details></div></div>
 
     </section>
 
