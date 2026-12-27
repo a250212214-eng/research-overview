@@ -1,0 +1,37 @@
+name: Published archive health
+on:
+  schedule:
+    - cron: '17 3,12 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/archive-health.yml'
+      - 'overview-health.js'
+      - 'index.html'
+permissions:
+  contents: read
+concurrency:
+  group: archive-health
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /overview-health.js
+            /index.html
+      - name: Check for old templates
+        run: grep -q 'overview-health.js' index.html
+      - name: Allow Pages to deploy
+        if: github.event_name == 'push'
+        run: sleep 180
+      - name: Check published files and freshness
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node overview-health.js
