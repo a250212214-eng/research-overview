@@ -1,0 +1,55 @@
+name: One-time text archive migration
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/one-time-text-archive.yml']
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - name: Remove only report photo blocks, thumbnails and their JPGs
+        shell: python
+        run: |
+          import re
+          def strip_photos(html):
+              html=re.sub(r'<div class="card-imgs">\s*(?:<img class="card-img" [^>]+>\s*)+<span class="card-imgs-n">\d+ 图</span></div>', '',html)
+              html=re.sub(r'<img class="thumb" [^>]*src="[^"]*(?:图片|%E5%9B%BE%E7%89%87)/[^"]+\.jpg"[^>]*>', '',html)
+              html=re.sub(r'<span>📷 \d+ 图</span>', '',html)
+              assert not re.search(r'<img\b[^>]*(?:图片/|%E5%9B%BE%E7%89%87/|class="(?:card-img|thumb)")',html,re.I)
+              return html
+          
+          from pathlib import Path
+          import json,subprocess
+          root=Path('.')
+          idx=json.loads(Path('daily-index.json').read_text())
+          reports=[Path(x) for x in idx['dates'].values()]
+          assert len(reports)==idx['count']>=150
+          assert set(reports)==set(root.glob('20??-??/20??-??-??.html'))
+          pics=list(root.glob('20??-??/图片/20??-??-??/*.jpg'))
+          assert len(pics)==3251,len(pics)
+          for f in pics:
+           assert not f.is_symlink() and re.fullmatch(r'\d+_\d+\.jpg',f.name),f
+           assert f.parent.name in idx['dates'] and f.parent.name[:7]==f.parts[0],f
+          changed=0
+          for f in reports+list(root.glob('live/20??-??-??.html'))+[Path('live.html')]:
+           assert not f.is_symlink() and f.is_file()
+           a=f.read_bytes().decode()
+           b=strip_photos(a)
+           assert b.count('href=')==a.count('href=') and len(b)>1000
+           if a!=b:
+            f.write_bytes(b.encode());changed+=1
+          print('Reports, changed HTML, JPGs:',len(reports),changed,len(pics))
+          assert changed>=100
+          for f in pics:f.unlink()
+          
+      - name: Commit validated archive
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u
+          git commit -qm 'Convert daily and live archives to text and remove report JPGs'
+          git push origin HEAD:main
