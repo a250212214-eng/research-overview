@@ -26,14 +26,14 @@ jobs:
             const repo = context.repo.repo;
             const root = await github.rest.repos.getContent({ owner, repo, path: '' });
             const monthDirs = root.data
-              .filter(x => x.type === 'dir' && /^\\d{4}-\\d{2}$/.test(x.name))
+              .filter(x => x.type === 'dir' && /^\d{4}-\d{2}$/.test(x.name))
               .map(x => x.name);
 
             const items = [];
             for (const month of monthDirs) {
               const response = await github.rest.repos.getContent({ owner, repo, path: month });
               for (const entry of response.data) {
-                const match = entry.type === 'file' && entry.name.match(/^(\\d{4}-\\d{2}-\\d{2})\\.html$/);
+                const match = entry.type === 'file' && entry.name.match(/^(\d{4}-\d{2}-\d{2})\.html$/);
                 if (match) items.push({ date: match[1], path: entry.path });
               }
             }
@@ -58,7 +58,7 @@ jobs:
               repo,
               path,
               message: 'chore: update daily report index',
-              content: Buffer.from(JSON.stringify(payload, null, 2) + '\\n').toString('base64'),
+              content: Buffer.from(JSON.stringify(payload, null, 2) + '\n').toString('base64'),
               ...(sha ? { sha } : {}),
               branch: context.ref.replace('refs/heads/', '')
             });
