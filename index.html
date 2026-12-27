@@ -274,20 +274,6 @@ body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Mi
 
 
 
-/* ── 自选股 ── */
-
-.toolbar { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; align-items:center; }
-
-.chip { padding:5px 14px; border-radius:20px; font-size:12px; cursor:pointer;
-
-        background:var(--panel2); border:1px solid var(--border); color:var(--muted); transition:all .15s; }
-
-.chip:hover { color:var(--text); border-color:var(--blue); }
-
-.chip.on { background:rgba(47,107,216,.13); border-color:var(--blue); color:#1c4fa1; }
-
-.tbl-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:10px; }
-
 table { width:100%; border-collapse:collapse; font-size:13px; }
 
 th { position:sticky; top:0; background:#eef2f8; color:#2f6bd8; padding:10px 8px; cursor:pointer;
@@ -301,20 +287,6 @@ td { padding:9px 8px; border-bottom:1px solid #e6ebf3; text-align:right; white-s
 td.l { text-align:left; } td.mono { font-family:Consolas,monospace; color:#2f6bd8; }
 
 .up { color:var(--up) !important; } .down { color:var(--down) !important; }
-
-.wexit { margin-top:16px; border:1px solid var(--border); border-radius:10px; background:var(--panel2); padding:10px 12px; }
-
-.wexit > summary { cursor:pointer; font-size:13px; font-weight:600; color:var(--text); list-style:none; }
-
-.wexit > summary::-webkit-details-marker { display:none; }
-
-.wexit > summary::before { content:"▸ "; color:var(--muted); }
-
-.wexit[open] > summary::before { content:"▾ "; }
-
-.wexit .tbl-wrap { margin-top:8px; background:var(--panel); }
-
-.wexit table { font-size:12px; }
 
 tr:hover td { background:rgba(47,107,216,.07); }
 
@@ -559,7 +531,7 @@ a { color:inherit; }
 
 
 
-    <!-- 研究资料库（2026-12-15 用户要求：原「产品管理」栏目改名；删除荐股周报/本周荐股监控，改为公众号监控库 + 个股研究数据库） -->
+    <!-- 研究资料库（2026-12-15 用户要求：原「产品管理」栏目改名；改为公众号监控库 + 个股研究数据库） -->
 
     <section class="sec" id="sec-product">
 
@@ -780,60 +752,6 @@ function filterDaily(v){
 }
 
 
-
-// ── 自选股：行业筛选 ──
-
-document.querySelectorAll('.chip').forEach(function(c){
-
-  c.addEventListener('click', function(){
-
-    document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));
-
-    c.classList.add('on');
-
-    var ind = c.dataset.ind;
-
-    document.querySelectorAll('#wtBody tr').forEach(function(r){
-
-      r.style.display = (!ind || r.dataset.ind === ind) ? '' : 'none';
-
-    });
-
-  });
-
-});
-
-
-
-// ── 自选股：表头排序 ──
-
-document.querySelectorAll('#wt th').forEach(function(th){
-
-  th.addEventListener('click', function(){
-
-    var k = th.dataset.k; if (!k) return;
-
-    var tbody = document.getElementById('wtBody');
-
-    var rows = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
-
-    var dir = th._dir = (th._dir === 1) ? -1 : 1;
-
-    function num(v){ var x = parseFloat(String(v).replace(/[+%,万亿]/g,'').replace('亿','e8')); return isNaN(x) ? -1e18 : x; }
-
-    rows.sort(function(a,b){
-
-      var va = a.children[th.cellIndex].dataset.v, vb = b.children[th.cellIndex].dataset.v;
-
-      return (num(va) - num(vb)) * dir;
-
-    });
-
-    rows.forEach(r=>tbody.appendChild(r));
-
-  });
-
-});
 
 </script>
 

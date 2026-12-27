@@ -49,7 +49,7 @@ async function inspect(){
   if(msg&&!archive)issues.push(name+' · '+msg);
  }
  const safe=async p=>{try{return await read(p)}catch{return ''}};
- const [all,json,...pages]=await Promise.all([inventory().catch(()=>null),...['daily-index.json','jiuyan.html','cnstock.html','hibor.html','gzh-monitor.html','watchlist.html','pick-monitor.html'].map(safe)]);
+ const [all,json,...pages]=await Promise.all([inventory().catch(()=>null),...['daily-index.json','jiuyan.html','cnstock.html','hibor.html','gzh-monitor.html'].map(safe)]);
  if(!all)record('仓库目录','—','核对失败，使用页面目录，部分统计不可用');
  const lists=all?{...all}:{};
  try{
@@ -81,10 +81,8 @@ async function inspect(){
   return [name,top.date,top.date<now[policy]?'更新偏晚，请核对':''];
  }));
  checks.forEach(x=>record(...x));
- ['公众号监控','自选股','荐股监控'].forEach((name,i)=>{
-  const stamp=pages[i+3].match(/更新于\s*(\d{4}-\d\d-\d\d \d\d:\d\d)/)?.[1];
-  record(name,stamp||'—',!stamp?'无法读取更新时间':i?'历史栏目，未启用提醒':stamp.slice(0,10)<now.live?'更新偏晚，请核对':'',i>0);
- });
+ const stamp=pages[3].match(/更新于\s*(\d{4}-\d\d-\d\d \d\d:\d\d)/)?.[1];
+ record('公众号监控',stamp||'—',!stamp?'无法读取更新时间':stamp.slice(0,10)<now.live?'更新偏晚，请核对':'');
  return {now,rows,issues,lists};
 }
 
