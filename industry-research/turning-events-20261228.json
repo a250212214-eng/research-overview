@@ -1,0 +1,501 @@
+[
+  {
+    "id": "EV-202612-001",
+    "industry_id": "SW2021-食品饮料-饮料乳品",
+    "industry_name": "饮料乳品",
+    "title": "原奶价格走出底部、乳品盈利修复",
+    "direction": "向上",
+    "event_types": [
+      "价格",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-13",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 4,
+    "distinct_institutions": 4,
+    "supporting_evidence_ids": [
+      "HB-20261213-74b292fb",
+      "HB-20261215-3da54558",
+      "HB-20261228-541b50a3",
+      "HB-20261228-e3befa32"
+    ],
+    "contrary_or_limiting_ids": [],
+    "conclusion": "多家机构摘要显示12月原奶均价约3.14—3.15元/公斤、同比约+4%，散奶及合同奶价上涨；乳企竞争费用趋缓是潜在利润修复条件。上游奶价回升不等于下游利润一定上涨。",
+    "confirmation_conditions": "核实连续月度奶价、牧场淘汰与产量、乳品销量、促销费率及毛销差。",
+    "invalidation_conditions": "原奶重新持续走弱，或乳企成本上升而销量/毛销差未改善。"
+  },
+  {
+    "id": "EV-202612-002",
+    "industry_id": "SW2021-农林牧渔-养殖业",
+    "industry_name": "养殖业",
+    "title": "能繁母猪去化向商品猪出栏传导",
+    "direction": "向上",
+    "event_types": [
+      "供给",
+      "价格"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-06",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 5,
+    "distinct_institutions": 5,
+    "supporting_evidence_ids": [
+      "HB-20261206-a3e04f3d",
+      "HB-20261222-954fa9e5",
+      "HB-20261228-03fd8929"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261223-f4ca775f",
+      "HB-20261222-98a0e2ce"
+    ],
+    "conclusion": "多家机构预计低价亏损促产能去化，10—12个月后或使2027年下半年出栏收缩。当前猪价仍低，MSY效率提升与冻品库存可能抵消减量。",
+    "confirmation_conditions": "按月追踪能繁存栏、仔猪量及MSY、商品猪出栏量、冻品库容率和猪价。",
+    "invalidation_conditions": "能繁存栏去化停滞，商品猪出栏不降或猪价持续低于成本。"
+  },
+  {
+    "id": "EV-202612-003",
+    "industry_id": "SW2021-电力设备-光伏设备",
+    "industry_name": "光伏设备",
+    "title": "光伏需求底部与供给约束是否共振",
+    "direction": "向上（待验证）",
+    "event_types": [
+      "需求",
+      "供给",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-01",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 6,
+    "distinct_institutions": 5,
+    "supporting_evidence_ids": [
+      "HB-20261201-e179246b",
+      "HB-20261209-529645fc",
+      "HB-20261228-1cb95494",
+      "HB-20261228-7208f580"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261219-911add44",
+      "HB-20261228-d80ffc6f"
+    ],
+    "conclusion": "来源预计国内新增装机2026年190GW、2027年210GW；行业反内卷及减产提供供给改善预期。但多晶硅库存高、现货成交冷，不能把政策预期视为实际出清。",
+    "confirmation_conditions": "核实停减产兑现、硅料库存及成交价、组件框采实际订单、装机与龙头季度毛利。",
+    "invalidation_conditions": "库存继续上升、订单不达预期、减产只停留在倡议。"
+  },
+  {
+    "id": "EV-202612-004",
+    "industry_id": "SW2021-电力设备-风电设备",
+    "industry_name": "风电设备",
+    "title": "陆风高价订单交付与海风订单回升",
+    "direction": "向上",
+    "event_types": [
+      "价格",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-12",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 5,
+    "distinct_institutions": 4,
+    "supporting_evidence_ids": [
+      "HB-20261212-bd7e551f",
+      "HB-20261213-cc51993b",
+      "HB-20261215-9d46c3ae",
+      "HB-20261226-2a31a305",
+      "HB-20261228-1cb95494"
+    ],
+    "contrary_or_limiting_ids": [],
+    "conclusion": "陆风中标价据摘要从2024年1400—1500元/kW回升至2026年约1600元/kW；海外中标30GW、同比+10.7%，高价订单交付与海风开工或改善盈利，仍受零件和运费影响。",
+    "confirmation_conditions": "连续核对中标均价、订单实际交付、海外项目落地和整机毛利率。",
+    "invalidation_conditions": "招标均价回落、项目延迟、材料成本抵消涨价订单。"
+  },
+  {
+    "id": "EV-202612-005",
+    "industry_id": "SW2021-电力设备-电网设备",
+    "industry_name": "电网设备",
+    "title": "特高压设备招标与交付周期改善",
+    "direction": "向上",
+    "event_types": [
+      "需求",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-04",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-23",
+    "evidence_count": 3,
+    "distinct_institutions": 3,
+    "supporting_evidence_ids": [
+      "HB-20261204-e951a3fc",
+      "HB-20261219-bc26841a",
+      "HB-20261223-e62bfc63"
+    ],
+    "contrary_or_limiting_ids": [],
+    "conclusion": "12月专题与年度策略指向特高压招标回暖；中泰摘要预计2026年设备招标超520亿元、同比+94%，2027年有交付大年预期。招标金额不等于确认收入。",
+    "confirmation_conditions": "核对电网正式招标公告、中标订单及交付周期、设备企业收入与毛利。",
+    "invalidation_conditions": "实际招标、交付或回款延迟，订单增速不能转化为利润。"
+  },
+  {
+    "id": "EV-202612-006",
+    "industry_id": "SW2021-建筑材料-玻璃玻纤",
+    "industry_name": "玻璃玻纤",
+    "title": "AI电子布供给偏紧和高端材料放量",
+    "direction": "向上",
+    "event_types": [
+      "价格",
+      "技术",
+      "供给"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-06",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 4,
+    "distinct_institutions": 3,
+    "supporting_evidence_ids": [
+      "HB-20261206-b4733cf3",
+      "HB-20261210-f5b6dea5",
+      "HB-20261220-228a0973",
+      "HB-20261228-bd66e09b"
+    ],
+    "contrary_or_limiting_ids": [],
+    "conclusion": "摘要反复报道电子布涨价、特种布放量；平安资料称普通7628厚布年内价格累计涨超两倍，TGV玻璃基板量产集中在未来。普通布与高端布不能用一个价格判断。",
+    "confirmation_conditions": "分规格跟踪普通/低介电电子布价格、产能利用率、客户认证和高端产品订单。",
+    "invalidation_conditions": "新增产能释放后价格、稼动率持续回落或高端认证延后。"
+  },
+  {
+    "id": "EV-202612-007",
+    "industry_id": "SW2021-机械设备-专用设备",
+    "industry_name": "专用设备",
+    "title": "数据中心液冷订单向收入利润兑现",
+    "direction": "向上（待验证）",
+    "event_types": [
+      "需求",
+      "技术",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-04",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 5,
+    "distinct_institutions": 5,
+    "supporting_evidence_ids": [
+      "HB-20261204-f6b7c6e1",
+      "HB-20261215-f3d034c6",
+      "HB-20261223-87065c5e",
+      "HB-20261228-4219cee6"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261217-bd46e8bc"
+    ],
+    "conclusion": "摘要称2026年送样、审厂、小批量订单和备货增加，2027年有望规模交付；华泰同时指出9M26设备板块营收+28%但归母净利约持平，需求信号与利润拐点须分开。",
+    "confirmation_conditions": "核实合同负债、验收交付、现金流、产能利用率及液冷产品盈利。",
+    "invalidation_conditions": "备货和应收膨胀但订单延期，毛利/现金流不改善。"
+  },
+  {
+    "id": "EV-202612-008",
+    "industry_id": "SW2021-有色金属-能源金属",
+    "industry_name": "能源金属",
+    "title": "湿法镍成本回落及矿端供给约束",
+    "direction": "向上（待验证）",
+    "event_types": [
+      "政策",
+      "供给",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "初步信号·待更多独立证据",
+    "first_signal_date": "2026-12-13",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-21",
+    "evidence_count": 2,
+    "distinct_institutions": 2,
+    "supporting_evidence_ids": [
+      "HB-20261213-8e071151",
+      "HB-20261220-5d068990"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261220-5d068990"
+    ],
+    "conclusion": "长江摘要报道印尼拟下调镍矿RKAB配额，硫磺成本回落；国金指出配额尚未落地、镍价偏弱。潜在经营改善并不等于镍价已确认上涨。",
+    "confirmation_conditions": "核实印尼正式配额执行、硫磺和镍价、湿法冶炼成本及行业库存。",
+    "invalidation_conditions": "配额未收紧、硫磺成本反弹或需求减弱。"
+  },
+  {
+    "id": "EV-202612-009",
+    "industry_id": "SW2021-有色金属-工业金属",
+    "industry_name": "工业金属",
+    "title": "铜供给扰动与去库对冲宏观走弱",
+    "direction": "向上（待验证）",
+    "event_types": [
+      "供给",
+      "价格"
+    ],
+    "status": "待人工确认",
+    "confidence": "初步信号·待更多独立证据",
+    "first_signal_date": "2026-12-08",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 3,
+    "distinct_institutions": 3,
+    "supporting_evidence_ids": [
+      "HB-20261208-46e2026e",
+      "HB-20261228-06c1a67a"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261228-38a5316d"
+    ],
+    "conclusion": "早期研究称精炼铜累库慢于预期可能提升铜价中枢；12月27日摘要提及智利铜矿停产延长、全球铜库存周降2.8万吨。制造业PMI回落与美元构成反向风险。",
+    "confirmation_conditions": "验证实际矿端停产时长和损失、全球显性库存在后续数周持续去化、现货升贴水与制造需求。",
+    "invalidation_conditions": "矿山快速复产、库存转为持续累积，或PMI/铜加工订单明显下行。"
+  },
+  {
+    "id": "EV-202612-010",
+    "industry_id": "SW2021-有色金属-工业金属",
+    "industry_name": "工业金属",
+    "title": "海外铝复产扩产，价格及利润承压",
+    "direction": "向下",
+    "event_types": [
+      "供给",
+      "价格"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-06",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-20",
+    "evidence_count": 4,
+    "distinct_institutions": 4,
+    "supporting_evidence_ids": [
+      "HB-20261206-813475dc",
+      "HB-20261217-b3d3ed02",
+      "HB-20261220-9ad32348"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261215-6b647a1e",
+      "HB-20261217-b3d3ed02"
+    ],
+    "conclusion": "多家摘要关注海外电解铝复产和新增产能，国内季节性累库风险；但国内新增与退出可能基本对冲，铝材出口和低海外库存提供反向证据。",
+    "confirmation_conditions": "核查境外产量及新增产能、国内社会库存、铝材出口、现货升贴水与吨铝利润。",
+    "invalidation_conditions": "境外复产延迟，库存持续去化或需求加速吸收新供给。"
+  },
+  {
+    "id": "EV-202612-011",
+    "industry_id": "SW2021-医药生物-化学制药",
+    "industry_name": "化学制药",
+    "title": "创新药出海交易与经营性盈利兑现",
+    "direction": "向上",
+    "event_types": [
+      "需求",
+      "盈利",
+      "技术"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-08",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-26",
+    "evidence_count": 3,
+    "distinct_institutions": 2,
+    "supporting_evidence_ids": [
+      "HB-20261208-cbbf8390",
+      "HB-20261213-8bc2d08f",
+      "HB-20261226-35088d36"
+    ],
+    "contrary_or_limiting_ids": [],
+    "conclusion": "粤开摘要称2025年license-out交易158笔，部分头部公司跨过盈亏平衡；国金持续跟踪创新药与CXO景气走强。交易总金额含远期里程碑，不等同当期收入或利润。",
+    "confirmation_conditions": "跟踪真实首付款、已完成交易、临床读出、商业化销售和扣除一次性贡献后的经营现金流。",
+    "invalidation_conditions": "交易延期或失败、临床数据不及预期、经营亏损及融资压力延续。"
+  },
+  {
+    "id": "EV-202612-012",
+    "industry_id": "SW2021-医药生物-医疗器械",
+    "industry_name": "医疗器械",
+    "title": "集采影响消化与国内招标/海外增长",
+    "direction": "向上（待验证）",
+    "event_types": [
+      "政策",
+      "需求",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-12",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 4,
+    "distinct_institutions": 2,
+    "supporting_evidence_ids": [
+      "HB-20261212-caaf8431",
+      "HB-20261222-69f06bd4",
+      "HB-20261223-6ac38a82",
+      "HB-20261228-b9073a1b"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261228-b9073a1b"
+    ],
+    "conclusion": "来源认为器械政策影响逐渐出清、出海延续；12月27日摘要明确IVD修复取决于收费价格调整是否影响出厂价。不同器械子赛道不可一概而论。",
+    "confirmation_conditions": "跟踪集采续约价格/出厂价、医院招标量及实际装机、海外收入与季度利润。",
+    "invalidation_conditions": "收费价格或集采压力重新增大、招标和出口未能修复。"
+  },
+  {
+    "id": "EV-202612-013",
+    "industry_id": "SW2021-建筑材料-水泥",
+    "industry_name": "水泥",
+    "title": "供给纪律改善，但需求仍弱",
+    "direction": "向上（待验证）",
+    "event_types": [
+      "供给",
+      "价格",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "初步信号·待更多独立证据",
+    "first_signal_date": "2026-12-13",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 3,
+    "distinct_institutions": 2,
+    "supporting_evidence_ids": [
+      "HB-20261213-5bb8e9d0",
+      "HB-20261228-bd66e09b"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261220-c78a7995"
+    ],
+    "conclusion": "广发认为错峰、自律及提涨支撑龙头盈利先于需求修复；招商摘要显示1—11月水泥产量同比-8.2%、11月-11.9%，供需仍双弱。",
+    "confirmation_conditions": "核对分区域出货、实际成交价、错峰执行、产能利用率和吨毛利。",
+    "invalidation_conditions": "错峰执行不足、提涨无法成交、需求降幅进一步扩大。"
+  },
+  {
+    "id": "EV-202612-014",
+    "industry_id": "SW2021-交通运输-航空机场",
+    "industry_name": "航空机场",
+    "title": "高客座率背后客运需求结构走弱",
+    "direction": "向下（需求）",
+    "event_types": [
+      "需求",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "初步信号·待更多独立证据",
+    "first_signal_date": "2026-12-02",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 3,
+    "distinct_institutions": 3,
+    "supporting_evidence_ids": [
+      "HB-20261202-5c785213"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261213-b8c31963",
+      "HB-20261228-3bcbbbca"
+    ],
+    "conclusion": "华西摘要指出1—10月客运量同比仅+1.5%、10月-3%，并称高客座率掩盖高铁分流及高收益客群减少；油价回落和春运改善可能缓冲。",
+    "confirmation_conditions": "每月观察客运量、商务票价、收益客公里、航油价格及航司毛利。",
+    "invalidation_conditions": "商务差旅和实际票价持续改善，客运增速重回上行。"
+  },
+  {
+    "id": "EV-202612-015",
+    "industry_id": "SW2021-石油石化-油气开采Ⅱ",
+    "industry_name": "油气开采Ⅱ",
+    "title": "原油库存与供给过剩压力",
+    "direction": "向下（价格）",
+    "event_types": [
+      "供给",
+      "价格"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-11",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-25",
+    "evidence_count": 4,
+    "distinct_institutions": 3,
+    "supporting_evidence_ids": [
+      "HB-20261211-612c5a89",
+      "HB-20261215-72c3d174",
+      "HB-20261225-a8d6e489"
+    ],
+    "contrary_or_limiting_ids": [
+      "HB-20261219-f06347b1"
+    ],
+    "conclusion": "12月多份摘要显示美国成品油库存高于预期、需求未同步走强，2027年供给过剩风险；但12月中旬也曾出现地缘扰动和去库推动油价反弹。",
+    "confirmation_conditions": "核对EIA/IEA后续库存、全球产量与消费增速、期限结构、油价中枢。",
+    "invalidation_conditions": "持续供给中断或终端消费超预期导致广泛、持续去库。"
+  },
+  {
+    "id": "EV-202612-016",
+    "industry_id": "SW2021-食品饮料-白酒Ⅱ",
+    "industry_name": "白酒Ⅱ",
+    "title": "白酒报表与渠道出清后筑底",
+    "direction": "向上（待验证）",
+    "event_types": [
+      "供给",
+      "需求",
+      "盈利"
+    ],
+    "status": "待人工确认",
+    "confidence": "多份机构摘要支持·待原始数据核验",
+    "first_signal_date": "2026-12-07",
+    "first_discovered_date": "2026-12-28",
+    "actual_turning_date": null,
+    "confirmation_date": null,
+    "last_evidence_date": "2026-12-28",
+    "evidence_count": 4,
+    "distinct_institutions": 3,
+    "supporting_evidence_ids": [
+      "HB-20261207-fb65052e",
+      "HB-20261215-3c1d0f37",
+      "HB-20261220-8ac71ccd",
+      "HB-20261228-e3befa32"
+    ],
+    "contrary_or_limiting_ids": [],
+    "conclusion": "多份报告描述渠道库存和报表压力渐出清、估值或领先基本面；高端与区域龙头的底部验证可能不同。没有全行业动销和批价复苏的直接证明。",
+    "confirmation_conditions": "按月核对渠道库存、核心单品批价、真实动销、回款及合同负债。",
+    "invalidation_conditions": "渠道再次累库、批价继续下行、终端动销未见企稳。"
+  }
+]

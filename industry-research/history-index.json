@@ -1,0 +1,263 @@
+{
+  "version": 2,
+  "as_of": "2026-12-28",
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-28",
+  "source": "研究总览 hibor/ 每日监控归档；WorkBuddy原始索引与研究总览索引同一blob。仅为监控召回，并非慧博全量报库。",
+  "taxonomy_source": "用户提供的申万行业分类一二级.xlsx（申万2021，最新收盘日具体日期未标明）",
+  "taxonomy_security_count": 5582,
+  "taxonomy_code_rows": 5583,
+  "classification_notes": "仅将来源已出现的证券代码与用户给定申万表交叉校验。原始简称带※表示监控补充；简称不一致待人工核实，港美等非A股不强制归入申万，股票归属和报告研究主题严格区分。",
+  "dedup_notes": "按机构、研报日期、标准化标题归并；12组合并经题名和摘要比对，其中一组期号一致但日期冲突；另两组年度展望日期不同，标注可能重复而不强合并。无底层研报ID，466为保守分组数，不是原文核验的独立研报总数。保留569次召回、不同摘要、关键词和方向、原文监控页面。",
+  "summary_notes": "六维观点由已归档摘要提取或对重点行业归纳，标注证据编号和来源，不将机构预测作为事实。标题/摘要主题候选允许多标签；仅提及或类比不等于主营行业或直接受益。缺失维度显示暂无可归因证据。全部事件待人工确认。",
+  "stats": {
+    "date_count": 28,
+    "new_history_rows": 541,
+    "raw_rows": 569,
+    "unique_report_groups": 466,
+    "merged_occurrences": 103,
+    "l2_matched_reports": 388,
+    "l1_only_reports": 14,
+    "unassigned_reports": 64,
+    "l2_archives": 131,
+    "l2_with_evidence": 94,
+    "l2_with_dimension_evidence": 82,
+    "l2_six_dimensions": 6,
+    "unique_securities": 434,
+    "verified_sw_securities": 370,
+    "security_name_conflicts": 6,
+    "non_a_share_codes": 57,
+    "unmatched_code_count": 1,
+    "unparsed_codes": [
+      "集益威 X26194"
+    ],
+    "source_date_conflicts": 4,
+    "possible_duplicate_groups": 2,
+    "events_pending": 16,
+    "events_confirmed": 0
+  },
+  "days": [
+    {
+      "date": "2026-12-01",
+      "count": 16,
+      "source": "hibor/2026-12-01.html",
+      "search_window": "检索区间 2026-11-30 ~ 2026-12-01 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "27a0b2f0f1758c008bc7abd8e570f0a8e6be4008"
+    },
+    {
+      "date": "2026-12-02",
+      "count": 13,
+      "source": "hibor/2026-12-02.html",
+      "search_window": "检索区间 2026-12-01 ~ 2026-12-02 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "1712feccf21d07fad57d8cb282917a44fca86faf"
+    },
+    {
+      "date": "2026-12-03",
+      "count": 12,
+      "source": "hibor/2026-12-03.html",
+      "search_window": "检索区间 2026-12-02 ~ 2026-12-03 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "4a47f59f666ae7f0ce0a462eea99876327f9ab9b"
+    },
+    {
+      "date": "2026-12-04",
+      "count": 11,
+      "source": "hibor/2026-12-04.html",
+      "search_window": "检索区间 2026-12-03 ~ 2026-12-04 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "00bd0a3686f636485efaa9661120956fcd99dd2c"
+    },
+    {
+      "date": "2026-12-05",
+      "count": 9,
+      "source": "hibor/2026-12-05.html",
+      "search_window": "检索区间 2026-12-04 ~ 2026-12-05 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "23290fa19b165df031e41c8b3d8b908bbd4691fe"
+    },
+    {
+      "date": "2026-12-06",
+      "count": 11,
+      "source": "hibor/2026-12-06.html",
+      "search_window": "检索区间 2026-12-05 ~ 2026-12-06 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "67aacf7b020688e8002c998c54b73edf59adda03"
+    },
+    {
+      "date": "2026-12-07",
+      "count": 11,
+      "source": "hibor/2026-12-07.html",
+      "search_window": "检索区间 2026-12-06 ~ 2026-12-07 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "73f15eddd1211be543db4cde8eade9a567dcd8a3"
+    },
+    {
+      "date": "2026-12-08",
+      "count": 12,
+      "source": "hibor/2026-12-08.html",
+      "search_window": "检索区间 2026-12-07 ~ 2026-12-08 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "df8664cebbde975649149344a4d7b13852ad9390"
+    },
+    {
+      "date": "2026-12-09",
+      "count": 25,
+      "source": "hibor/2026-12-09.html",
+      "search_window": "检索区间 2026-12-09(前后) ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "f1d56c52eeb2c4bc85c132e9c02b591ca014e947"
+    },
+    {
+      "date": "2026-12-10",
+      "count": 27,
+      "source": "hibor/2026-12-10.html",
+      "search_window": "检索区间 2026-12-09 ~ 2026-12-10 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "57343aeb4dae73a0d6b934ba18e73527e64c8194"
+    },
+    {
+      "date": "2026-12-11",
+      "count": 23,
+      "source": "hibor/2026-12-11.html",
+      "search_window": "检索区间 2026-12-10 ~ 2026-12-11 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "07dc11b7afca2c5026c703f4add97c41a5f980e2"
+    },
+    {
+      "date": "2026-12-12",
+      "count": 23,
+      "source": "hibor/2026-12-12.html",
+      "search_window": "检索区间 2026-12-11 ~ 2026-12-12 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "895ae016db307b15d853248e4af6d6ffc71c43a1"
+    },
+    {
+      "date": "2026-12-13",
+      "count": 17,
+      "source": "hibor/2026-12-13.html",
+      "search_window": "检索区间 2026-12-12 ~ 2026-12-13 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "82b1bbcb78b80d0427c496d8bbbceccf82efda7e"
+    },
+    {
+      "date": "2026-12-14",
+      "count": 21,
+      "source": "hibor/2026-12-14.html",
+      "search_window": "检索区间 2026-12-13 ~ 2026-12-14 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "14561dab3bb1f8bae65cafc9007763be4aef32a3"
+    },
+    {
+      "date": "2026-12-15",
+      "count": 28,
+      "source": "hibor/2026-12-15.html",
+      "search_window": "检索区间 2026-12-14 ~ 2026-12-15 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "ce7a1444103fd9a2e67f78bb5d33ab7d50f635ce"
+    },
+    {
+      "date": "2026-12-16",
+      "count": 26,
+      "source": "hibor/2026-12-16.html",
+      "search_window": "检索区间 2026-12-15 ~ 2026-12-16 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "3bb836ef7635ad1e32de39d41fbf7c61135bacc9"
+    },
+    {
+      "date": "2026-12-17",
+      "count": 36,
+      "source": "hibor/2026-12-17.html",
+      "search_window": "检索区间 2026-12-16 ~ 2026-12-17 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "2f3a328d6ca9e24e232f04dfea8d2e0ddcd5a3b5"
+    },
+    {
+      "date": "2026-12-18",
+      "count": 29,
+      "source": "hibor/2026-12-18.html",
+      "search_window": "检索区间 2026-12-17 ~ 2026-12-18 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "36a3a8aafb16d8fedbce2dda91979e704b53a673"
+    },
+    {
+      "date": "2026-12-19",
+      "count": 27,
+      "source": "hibor/2026-12-19.html",
+      "search_window": "检索区间 2026-12-18 ~ 2026-12-19 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "a007e4295199456190cad811fb0680bcfdaa435e"
+    },
+    {
+      "date": "2026-12-20",
+      "count": 51,
+      "source": "hibor/2026-12-20.html",
+      "search_window": "检索区间 2026-12-19 ~ 2026-12-20 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "5292980f7ea0ec944fcd3e43ee0140b5944528eb"
+    },
+    {
+      "date": "2026-12-21",
+      "count": 28,
+      "source": "hibor/2026-12-21.html",
+      "search_window": "检索区间 2026-12-20 ~ 2026-12-21 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "ac2eb1116b29278d9ec510c5fc96133aa1ff9262"
+    },
+    {
+      "date": "2026-12-22",
+      "count": 16,
+      "source": "hibor/2026-12-22.html",
+      "search_window": "检索区间 2026-12-21 ~ 2026-12-22 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "91d8082f0957368a83adb74f8881bdc391756341"
+    },
+    {
+      "date": "2026-12-23",
+      "count": 17,
+      "source": "hibor/2026-12-23.html",
+      "search_window": "检索区间 2026-12-22 ~ 2026-12-23 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "d0303ca8f0d780745a30a651c8b20dc22a9c78f5"
+    },
+    {
+      "date": "2026-12-24",
+      "count": 16,
+      "source": "hibor/2026-12-24.html",
+      "search_window": "检索区间 2026-12-23 ~ 2026-12-24 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "a20236b3998c053758c67fa662c198b6535d0141"
+    },
+    {
+      "date": "2026-12-25",
+      "count": 20,
+      "source": "hibor/2026-12-25.html",
+      "search_window": "检索区间 2026-12-24 ~ 2026-12-25 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "931ed28f9d9fb9f67f3764fd0e375eac09e2eb03"
+    },
+    {
+      "date": "2026-12-26",
+      "count": 13,
+      "source": "hibor/2026-12-26.html",
+      "search_window": "检索区间 2026-12-25 ~ 2026-12-26 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "08f5f6c11ce5ae0fca3c124f1bb22fa0a6f03d81"
+    },
+    {
+      "date": "2026-12-27",
+      "count": 3,
+      "source": "hibor/2026-12-27.html",
+      "search_window": "检索区间 2026-12-26 ~ 2026-12-27 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "d8b913c3484157abf597f75b1b4f1c6f1176d90a"
+    },
+    {
+      "date": "2026-12-28",
+      "count": 28,
+      "source": "hibor/2026-12-28.html",
+      "search_window": "检索区间 2026-12-27 ~ 2026-12-28 ｜ 数据源：慧博研报库 newyanbao_main ｜ 自动生成",
+      "blob_sha": "c5aa890fbfeea67decf9abbc533c79ebc0106684"
+    }
+  ],
+  "files": {
+    "reports": [
+      "evidence-20261201-28-01.json",
+      "evidence-20261201-28-02.json",
+      "evidence-20261201-28-03.json",
+      "evidence-20261201-28-04.json",
+      "evidence-20261201-28-05.json",
+      "evidence-20261201-28-06.json",
+      "evidence-20261201-28-07.json",
+      "evidence-20261201-28-08.json",
+      "evidence-20261201-28-09.json",
+      "evidence-20261201-28-10.json"
+    ],
+    "archives": [
+      "archives-20261228-01.json",
+      "archives-20261228-02.json",
+      "archives-20261228-03.json",
+      "archives-20261228-04.json",
+      "archives-20261228-05.json"
+    ],
+    "stocks": [
+      "stock-crosswalk-20261228-01.json",
+      "stock-crosswalk-20261228-02.json"
+    ],
+    "events": "turning-events-20261228.json"
+  }
+}
