@@ -25,8 +25,8 @@
  <div class="stat"><div class="num" id="l1n">—</div><small>一级行业</small></div>
  <div class="stat"><div class="num" id="l2n">—</div><small>二级行业档案</small></div>
  <div class="stat"><div class="num" id="stockn">—</div><small>申万分类证券数（已映射）</small></div>
- <div class="stat"><div class="num">0</div><small>人工确认拐点事件（初始）</small></div>
- <div class="stat"><div class="num">待导入</div><small>慧博历史证据归档</small></div>
+ <div class="stat"><div class="num" id="evn">—</div><small>已导入慧博研报记录</small></div>
+ <div class="stat"><div class="num" id="mappedn">—</div><small>已关联行业的候选记录</small></div>
 </div>
 <div class="layout">
  <section class="panel">
@@ -42,7 +42,7 @@
 <p class="note">分类依据：用户提供的《申万行业分类一二级.xlsx》，申万2021版。当前版本先建立完整的行业档案目录和标准字段，不把慧博研报条数直接当作景气度，也不把AI候选判断标记为人工确认拐点。下一步将按行业匹配慧博记录、核验股票关联，并逐步补齐研究结论。</p>
 </main>
 <script>
-let taxonomy=null, selected=null, filter='全部';
+let taxonomy=null, evidence=null, selected=null, filter='全部';
 const $=id=>document.getElementById(id);
 function renderFilters(){
  const names=['全部',...taxonomy.level1];
@@ -55,6 +55,14 @@ function renderList(){
  $('list').innerHTML=groups.length?groups.map(g=>'<div class="group"><div class="group-title"><span>'+g.l1+'</span><span class="count">'+g.items.length+' 个二级行业</span></div>'+g.items.map(x=>'<div class="item '+(selected===x.id?'active':'')+'" data-id="'+x.id+'"><span>'+x.level2+'</span><span class="count">'+(x.security_count||0)+' 只股票</span></div>').join('')+'</div>').join(''):'<div class="empty">没有匹配的行业。</div>';
  $('list').querySelectorAll('.item').forEach(el=>el.onclick=()=>{selected=el.dataset.id;renderList();renderDetail();});
 }
+function renderEvidence(industry){
+ if(!evidence)return '<p>慧博证据数据尚未加载。</p>';
+ const list=evidence.reports.filter(r=>r.industry_candidates.some(v=>v.id===industry.id));
+ if(!list.length)return '<p>当前已导入样本中没有匹配记录。无匹配不代表该行业没有研究信息，后续将继续回溯其余历史日期。</p>';
+ return '<p class="note">以下为AI按标题和摘要关键词匹配的申万二级行业候选，尚未人工确认。当前样本：'+evidence.monitor_date+'，共'+list.length+'条匹配记录。</p>'+
+ list.map(r=>'<div style="border-top:1px solid var(--line);padding:10px 0"><div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center"><span class="tag">'+r.direction+'</span><span class="count">'+r.monitor_date+'</span><span class="count">AI候选·待核验</span></div><strong>'+escapeHtml(r.title)+'</strong><p>'+escapeHtml(r.summary)+'</p><p class="count">相关标的：'+escapeHtml(r.securities_raw)+'</p><a href="'+r.source.replace(/"/g,'')+'" target="_blank" rel="noopener">查看慧博监控原始页面 →</a></div>').join('');
+}
+function escapeHtml(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function renderDetail(){
  const x=taxonomy.industries.find(z=>z.id===selected);if(!x)return;
  $('detail').innerHTML='<div class="detail-head"><div><div class="crumb">'+x.level1+' / 申万二级行业</div><h2 style="font-size:24px;margin:0">'+x.level2+'</h2></div><span class="tag">档案初始化 · 待研究</span></div>'+
@@ -66,10 +74,10 @@ function renderDetail(){
  '<div class="section"><h3>五、行业拐点事件</h3><p>当前没有人工确认的拐点事件。后续AI发现候选信号后，按独立事件持续记录。</p></div>'+
  '<div class="section"><h3>六、申万归属上市公司</h3><p>本二级行业在用户提供的申万2021分类文件中对应 '+(x.security_count||0)+' 只证券。首版先建立标准归属数量；完整证券清单及慧博受益关系将在后续导入与核验。</p></div>'+
  '<div class="section wide"><h3>七、持续跟踪与验证条件</h3><p>待补充：核心跟踪指标、下一步验证事项、逻辑强化条件、逻辑失效条件。</p></div>'+
- '<div class="section wide"><h3>八、慧博证据记录</h3><p>历史慧博研报尚未完成行业映射和重复项核验。导入后保留报告日期、机构、标题、摘要、原始页面及股票关联。</p></div>'+
+ '<div class="section wide"><h3>八、慧博证据记录</h3>'+renderEvidence(x)+'</div>'+
  '</div><div class="links"><a href="hibor.html">查看慧博监控 →</a><a href="industry-research/sw2021-taxonomy.json">查看申万分类数据 →</a></div>'+
  '<p class="note">档案ID：'+x.id+'。行业分类严格采用申万2021版；研究主题标签可在后续扩展，但不会替换申万分类。</p>';
 }
-fetch('industry-research/sw2021-taxonomy.json').then(r=>{if(!r.ok)throw new Error('分类文件加载失败');return r.json()}).then(data=>{taxonomy=data;$('l1n').textContent=data.level1_count;$('l2n').textContent=data.level2_count;$('stockn').textContent=data.mapped_security_rows.toLocaleString();renderFilters();renderList();}).catch(e=>{$('list').textContent=e.message;});
+Promise.all([fetch('industry-research/sw2021-taxonomy.json').then(r=>{if(!r.ok)throw new Error('分类文件加载失败');return r.json()}),fetch('industry-research/hibor-evidence-2026-12-28.json').then(r=>{if(!r.ok)throw new Error('慧博证据文件加载失败');return r.json()})]).then(([data,ev])=>{taxonomy=data;evidence=ev;$('l1n').textContent=data.level1_count;$('l2n').textContent=data.level2_count;$('stockn').textContent=data.mapped_security_rows.toLocaleString();$('evn').textContent=ev.record_count;$('mappedn').textContent=ev.reports.filter(r=>r.industry_candidates.length).length;renderFilters();renderList();}).catch(e=>{$('list').textContent=e.message;});
 $('q').addEventListener('input',renderList);
 </script></body></html>
