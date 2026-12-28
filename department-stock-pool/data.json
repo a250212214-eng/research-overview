@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28 20:05",
+  "updatedAt": "2026-12-28 21:32",
   "managers": [
     {
       "id": "fang-dan",
@@ -1255,9 +1255,9 @@
       "records": [
         {
           "date": "2026-12-28",
-          "sourceUpdated": "2026-12-28 16:14:11",
-          "title": "批次 #37 · 收盘后结果；Top5事件待核，双榜共振纪律暂缓（均非可执行买入）",
-          "sourceBatch": "37",
+          "sourceUpdated": "2026-12-28 20:03:04",
+          "title": "批次 #38 · 收盘后结果；Top5事件待核，双榜共振纪律暂缓（均非可执行买入）",
+          "sourceBatch": "38",
           "sourceMarketDate": "2026-12-28",
           "sourceIntraday": false,
           "items": [
