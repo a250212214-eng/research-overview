@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28 14:12",
+  "updatedAt": "2026-12-28 14:36",
   "managers": [
     {
       "id": "fang-dan",
@@ -1306,6 +1306,134 @@
                   {
                     "label": "20交易日前收盘",
                     "url": "https://finance.yahoo.com/quote/300017.SZ/history/"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wang-huajun",
+      "name": "王华俊",
+      "source": "https://research.zz-research.com/short/#p=gZRAY7jnMRPp6Cm1sbq7xEKsYi1M15IjWsxyM8HENOF/daily/2026-12-25/reselected",
+      "strategy": "短线研究 · 每日三只（复选/正式原单区分）",
+      "kind": "daily-three",
+      "records": [
+        {
+          "date": "2026-12-25",
+          "sourceUpdated": "2026-12-28 14:34",
+          "title": "12月25日分散重选3只 · 12月28日重选，单独模拟，不计入正式业绩",
+          "sourceVersion": "reselected",
+          "items": [
+            {
+              "code": "301529",
+              "name": "福赛科技",
+              "industry": "汽车",
+              "theme": "机器人轻量化",
+              "sourceGroup": "每日三只 · 分散重选",
+              "rank": 1,
+              "sourceState": "分散重选 · 单独模拟（非正式业绩）",
+              "signal": "首次回踩10日线",
+              "ma": 194.33,
+              "low": 193.1,
+              "reason": "机器人零件轻量化、结构件方向；10日线首次回踩确认，源站标注追高风险，后续需核实量产交付。 12月28日按12月25日收盘重选，仅模拟研究。",
+              "reasonType": "来源复选逻辑摘要",
+              "market": {
+                "date": "2026-12-25",
+                "close": "195.21",
+                "change": "-4.63%",
+                "marketCapYi": "231.18",
+                "ytd": "+141.30%",
+                "return20d": "+20.01%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": "2025-12-31",
+                "ytdNote": "来源2026年度截至12月25日前复权累计涨幅，以上年末为基准。",
+                "return20dBaseline": 162.66,
+                "return20dBaselineDate": "2026-11-27",
+                "sources": [
+                  {
+                    "label": "12月25日收盘及总市值",
+                    "url": "https://www.futunn.com/stock/301529-SZ?code=01725"
+                  },
+                  {
+                    "label": "2026年前复权年内涨幅及近期表现",
+                    "url": "https://www.yyqyx.com/s/301529.SZ"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "601360",
+              "name": "三六零",
+              "industry": "计算机",
+              "theme": "网络安全",
+              "sourceGroup": "每日三只 · 分散重选",
+              "rank": 2,
+              "sourceState": "分散重选 · 单独模拟（非正式业绩）",
+              "signal": "重筛回踩5日线",
+              "ma": 8.94,
+              "low": 8.9,
+              "reason": "网络安全与AI商业化主题，重筛确认回踩5日线；源站标注追高风险，相关业务增量尚待核实。 12月28日按12月25日收盘重选，仅模拟研究。",
+              "reasonType": "来源复选逻辑摘要",
+              "market": {
+                "date": "2026-12-25",
+                "close": "9.08",
+                "change": "+0.11%",
+                "marketCapYi": "635.56",
+                "ytd": "-17.44%",
+                "return20d": "+20.11%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": "2025-12-31",
+                "ytdNote": "来源2026年度截至12月25日前复权累计涨幅，以上年末为基准。",
+                "return20dBaseline": 7.56,
+                "return20dBaselineDate": "2026-11-27",
+                "sources": [
+                  {
+                    "label": "12月25日收盘及总市值",
+                    "url": "https://xueqiu.com/S/SH601360/time?page=9"
+                  },
+                  {
+                    "label": "2026年前复权年内涨幅及近期表现",
+                    "url": "https://www.yyqyx.com/s/601360.SH"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "601083",
+              "name": "锦江航运",
+              "industry": "交通运输",
+              "theme": "港口航运",
+              "sourceGroup": "每日三只 · 分散重选",
+              "rank": 3,
+              "sourceState": "分散重选 · 单独模拟（非正式业绩）",
+              "signal": "首次回踩5日线",
+              "ma": 15.46,
+              "low": 15.44,
+              "reason": "港口航运及指数调整相关资金需求线索，5日线首次回踩确认；源站注明线索待核，运价另行观察。 12月28日按12月25日收盘重选，仅模拟研究。",
+              "reasonType": "来源复选逻辑摘要",
+              "market": {
+                "date": "2026-12-25",
+                "close": "15.61",
+                "change": "-0.26%",
+                "marketCapYi": "202.01",
+                "ytd": "+50.28%",
+                "return20d": "+16.49%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": "2025-12-31",
+                "ytdNote": "来源2026年度截至12月25日前复权累计涨幅，以上年末为基准。",
+                "return20dBaseline": 13.4,
+                "return20dBaselineDate": "2026-11-27",
+                "sources": [
+                  {
+                    "label": "12月25日收盘及总市值",
+                    "url": "https://xueqiu.com/S/SH601083/notices"
+                  },
+                  {
+                    "label": "2026年前复权年内涨幅及近期表现",
+                    "url": "https://www.yyqyx.com/s/601083.SH"
                   }
                 ]
               }
