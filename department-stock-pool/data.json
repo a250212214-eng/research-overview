@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-28 13:35",
+  "managers": [
+    {
+      "id": "fang-dan",
+      "name": "方丹",
+      "source": "https://adoradan.github.io/profit-gap-dashboard/",
+      "strategy": "每日推荐 · 正式推荐（A+B）",
+      "kind": "recommendation",
+      "records": [
+        {
+          "date": "2026-12-28",
+          "sourceUpdated": "2026-12-28 07:15",
+          "title": "2026-12-28 每日荐股池（第13期）",
+          "items": [
+            {
+              "code": "300450",
+              "name": "先导智能",
+              "group": "模式A · 业绩底仓",
+              "theme": "②固态电池·整线/等静压设备",
+              "status": "🔵今日入选",
+              "price": "30.13"
+            },
+            {
+              "code": "002014",
+              "name": "永新股份",
+              "group": "模式A · 业绩底仓",
+              "theme": "③红利业绩·包装/成本改善",
+              "status": "🔵今日入选",
+              "price": "13.56"
+            },
+            {
+              "code": "601958",
+              "name": "金钼股份",
+              "group": "模式A · 业绩底仓",
+              "theme": "③低位涨价·钼资源缺口（机动席）",
+              "status": "🔵今日入选",
+              "price": "17.15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhan-xudong",
+      "name": "詹旭东",
+      "source": "https://www.zhanzhanzixi.xyz/vol_ma10",
+      "strategy": "单日放量＋回踩10日均线 · 放量倍数前5",
+      "kind": "volume-ma10",
+      "records": [
+        {
+          "date": "2026-12-25",
+          "sourceUpdated": "2026-12-25 15:48",
+          "matchedCount": 17,
+          "items": [
+            {
+              "name": "麦克奥迪",
+              "code": "300341",
+              "close": "12.43",
+              "change": "+12.39%",
+              "low": "11.16",
+              "ma10": "11.19",
+              "volumeMultiple": "9.90"
+            },
+            {
+              "name": "泰尔股份",
+              "code": "002347",
+              "close": "5.95",
+              "change": "-5.25%",
+              "low": "5.77",
+              "ma10": "5.84",
+              "volumeMultiple": "4.51"
+            },
+            {
+              "name": "当升科技",
+              "code": "300073",
+              "close": "33.62",
+              "change": "+4.96%",
+              "low": "32.06",
+              "ma10": "32.27",
+              "volumeMultiple": "4.03"
+            },
+            {
+              "name": "新开普",
+              "code": "300248",
+              "close": "8.06",
+              "change": "+3.07%",
+              "low": "7.67",
+              "ma10": "7.83",
+              "volumeMultiple": "3.50"
+            },
+            {
+              "name": "浩通科技",
+              "code": "301026",
+              "close": "15.29",
+              "change": "+2.34%",
+              "low": "14.92",
+              "ma10": "14.93",
+              "volumeMultiple": "2.89"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "sourceUpdated": "2026-12-24 15:52",
+          "matchedCount": 22,
+          "items": [
+            {
+              "name": "中力股份",
+              "code": "603194",
+              "close": "36.07",
+              "change": "+6.12%",
+              "low": "33.50",
+              "ma10": "33.86",
+              "volumeMultiple": "4.74"
+            },
+            {
+              "name": "银都股份",
+              "code": "603277",
+              "close": "10.73",
+              "change": "+0.85%",
+              "low": "10.19",
+              "ma10": "10.44",
+              "volumeMultiple": "4.06"
+            },
+            {
+              "name": "南模生物",
+              "code": "688265",
+              "close": "47.56",
+              "change": "+20.01%",
+              "low": "39.64",
+              "ma10": "40.37",
+              "volumeMultiple": "3.84"
+            },
+            {
+              "name": "众辰科技",
+              "code": "603275",
+              "close": "38.64",
+              "change": "+9.74%",
+              "low": "35.31",
+              "ma10": "35.74",
+              "volumeMultiple": "3.80"
+            },
+            {
+              "name": "广信股份",
+              "code": "603599",
+              "close": "10.07",
+              "change": "+1.00%",
+              "low": "9.83",
+              "ma10": "9.97",
+              "volumeMultiple": "3.55"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "sourceUpdated": "2026-12-23 15:48",
+          "matchedCount": 21,
+          "items": [
+            {
+              "name": "上工申贝",
+              "code": "600843",
+              "close": "6.77",
+              "change": "+4.96%",
+              "low": "6.41",
+              "ma10": "6.49",
+              "volumeMultiple": "7.63"
+            },
+            {
+              "name": "绿控传动",
+              "code": "301655",
+              "close": "21.38",
+              "change": "+19.98%",
+              "low": "17.71",
+              "ma10": "18.04",
+              "volumeMultiple": "5.32"
+            },
+            {
+              "name": "惠通科技",
+              "code": "301601",
+              "close": "13.96",
+              "change": "+4.49%",
+              "low": "13.03",
+              "ma10": "13.37",
+              "volumeMultiple": "5.23"
+            },
+            {
+              "name": "星德胜",
+              "code": "603344",
+              "close": "20.07",
+              "change": "+6.19%",
+              "low": "18.77",
+              "ma10": "18.81",
+              "volumeMultiple": "5.05"
+            },
+            {
+              "name": "恒银科技",
+              "code": "603106",
+              "close": "6.72",
+              "change": "+2.44%",
+              "low": "6.50",
+              "ma10": "6.58",
+              "volumeMultiple": "4.90"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "sourceUpdated": "2026-12-22 16:55",
+          "matchedCount": 27,
+          "items": [
+            {
+              "name": "新天地",
+              "code": "301277",
+              "close": "9.20",
+              "change": "+13.58%",
+              "low": "8.06",
+              "ma10": "8.11",
+              "volumeMultiple": "10.95"
+            },
+            {
+              "name": "至信股份",
+              "code": "603352",
+              "close": "22.87",
+              "change": "+10.00%",
+              "low": "20.73",
+              "ma10": "20.82",
+              "volumeMultiple": "10.00"
+            },
+            {
+              "name": "吉大正元",
+              "code": "003029",
+              "close": "24.50",
+              "change": "+3.51%",
+              "low": "23.06",
+              "ma10": "23.57",
+              "volumeMultiple": "5.72"
+            },
+            {
+              "name": "龙蟠科技",
+              "code": "603906",
+              "close": "14.45",
+              "change": "+5.32%",
+              "low": "13.68",
+              "ma10": "13.69",
+              "volumeMultiple": "5.30"
+            },
+            {
+              "name": "信立泰",
+              "code": "002294",
+              "close": "27.06",
+              "change": "+1.39%",
+              "low": "26.51",
+              "ma10": "26.68",
+              "volumeMultiple": "4.98"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

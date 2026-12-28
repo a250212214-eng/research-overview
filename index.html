@@ -391,6 +391,7 @@ a { color:inherit; }
 </style>
 
 <link rel="stylesheet" href="us-economy/report.css?v=1">
+<link rel="stylesheet" href="department-stock-pool/stock-pool.css?v=1">
 </head>
 
 <body>
@@ -643,6 +644,10 @@ a { color:inherit; }
     <!-- 部门管理 -->
 
     <section class="sec" id="sec-team">
+      <div class="box">
+        <h3>📋 部门研究工具</h3>
+        <div class="team-grid"><a class="team-btn" href="#/team/stock-pool" style="--c1:#214c85;--c2:#237d88;"><b>部门股票池汇总</b><span>按管理人聚合 · 每日同步 · 历史归档</span></a></div>
+      </div>
 
       <div class="box">
 
@@ -659,6 +664,19 @@ a { color:inherit; }
     </section>
 
 
+
+    <!-- 部门股票池汇总 -->
+    <section class="sec" id="sec-stock-pool">
+      <div class="box pool-overview">
+        <h3>📋 部门股票池汇总 <span style="font-weight:400;font-size:12px;color:var(--muted)">每日更新</span></h3>
+        <p class="pool-intro">集中查看各管理人公开发布的股票池；各来源日期可能不同，以各自标注的真实日期为准。</p>
+        <p id="pool-status" class="pool-status" role="status">正在读取股票池…</p>
+        <div id="pool-metrics" class="pool-metrics" aria-label="最新股票池统计"></div>
+        <button id="pool-retry" type="button" hidden>重新读取</button>
+      </div>
+      <div id="pool-managers"></div>
+      <p class="pool-footer">仅汇总管理人的公开研究名单，非实时行情，不构成买卖建议。</p>
+    </section>
 
   <footer>
 
@@ -684,7 +702,7 @@ var TITLES = {
 
   'stock':'股票研究', 'daily':'每日日报', 
 
-  'brief':'每日10分钟', 'us-economy':'美国经济每日简报', 'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'team':'部门管理'
+  'brief':'每日10分钟', 'us-economy':'美国经济每日简报', 'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'team':'部门管理', 'stock-pool':'部门股票池汇总'
 
 };
 
@@ -786,7 +804,8 @@ function filterDaily(v){
 </script>
 
 <script src="overview-health.js?v=20261228-monitor-fallback" onerror="document.getElementById('healthText').textContent='监控脚本加载失败，请刷新重试'"></script>
-<script src="us-economy/archive.js?v=1" defer></script></body>
+<script src="us-economy/archive.js?v=1" defer></script>
+<script src="department-stock-pool/stock-pool.js?v=1" defer></script></body>
 
 </html>
 

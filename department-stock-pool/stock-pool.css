@@ -1,0 +1,24 @@
+/* 部门股票池汇总，独立样式，不影响其他栏目 */
+#sec-stock-pool .pool-intro,#sec-stock-pool .pool-status,#sec-stock-pool .pool-footer{color:var(--muted,#607183);font-size:13px;line-height:1.7;margin:8px 0 12px}
+#sec-stock-pool .pool-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+#sec-stock-pool .pool-metric{background:#f3f7fa;border:1px solid #dbe6ed;border-radius:10px;padding:12px;color:#25415c}
+#sec-stock-pool .pool-metric strong{display:block;font-size:22px;font-variant-numeric:tabular-nums;line-height:1.3;color:#1c4fa1}
+#sec-stock-pool .pool-metric span{display:block;font-size:12px;margin-top:4px}
+#sec-stock-pool .pool-manager-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#sec-stock-pool .pool-manager-head h3{margin:0 0 4px;padding:0;border:0;font-size:18px;color:#214c85}
+#sec-stock-pool .pool-strategy{font-size:13px;color:var(--muted,#607183);margin:0}
+#sec-stock-pool .pool-source{font-size:12px;color:#1c4fa1;text-decoration:none;white-space:nowrap;border:1px solid #ccdae8;border-radius:6px;padding:5px 9px}
+#sec-stock-pool .pool-meta{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin:13px 0;color:#56677d;font-size:12px}
+#sec-stock-pool .pool-meta select{font:inherit;padding:5px 8px;border:1px solid #d1dbe7;border-radius:6px;color:#223c56;background:#fff}
+#sec-stock-pool .pool-report{margin-top:10px;font-size:13px}
+#sec-stock-pool .pool-table-wrap{overflow-x:auto;border-radius:9px;border:1px solid #e0e7ee}
+#sec-stock-pool table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+#sec-stock-pool th{background:#edf3f7;color:#385772;font-size:12px;font-weight:650;text-align:left;padding:9px 10px;white-space:nowrap}
+#sec-stock-pool td{border-top:1px solid #e4ebf1;padding:10px;color:#263b50;vertical-align:middle}
+#sec-stock-pool td:first-child{white-space:nowrap;font-weight:650}
+#sec-stock-pool .pool-code{display:block;font-size:11px;color:#718196;font-weight:400;margin-top:2px;font-variant-numeric:tabular-nums}
+#sec-stock-pool .pool-up{color:#b42318;font-weight:650}
+#sec-stock-pool .pool-down{color:#047857;font-weight:650}
+#sec-stock-pool .pool-empty{padding:14px;border-radius:8px;background:#f6f8fb;color:#586c82}
+#sec-stock-pool .pool-date-note{font-size:12px;color:#607183;line-height:1.65;margin-bottom:10px}
+@media(max-width:600px){#sec-stock-pool .pool-metric{padding:9px}#sec-stock-pool .pool-metric strong{font-size:18px}#sec-stock-pool .pool-metric span{font-size:10px}#sec-stock-pool .pool-manager-head h3{font-size:16px}}
