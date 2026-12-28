@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28 18:41",
+  "updatedAt": "2026-12-28 18:55",
   "managers": [
     {
       "id": "fang-dan",
@@ -1929,6 +1929,527 @@
                   {
                     "label": "12月25日市值及年内、20交易日涨幅",
                     "url": "https://www.yyqyx.com/s/603713.SH"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhang-kangwei",
+      "name": "张康伟",
+      "source": "https://zhangwei19971997.github.io/research-overview/trend.html",
+      "strategy": "江湖趋势榜 · MA6×MA18 金叉趋势",
+      "kind": "trend",
+      "records": [
+        {
+          "date": "2026-12-25",
+          "sourceUpdated": "2026-12-28 05:02",
+          "title": "2026-12-25 江湖趋势榜入选清单",
+          "matchedCount": 24,
+          "items": [
+            {
+              "code": "002903",
+              "name": "宇环数控",
+              "theme": "稀土与战略金属：供改整合叠加中美博弈反制",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-25；MA6 20.48，MA18 20.27，MA18日变化 +0.0222，BIAS6 +4.48%，BIAS18 +5.59%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "21.40",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600111",
+              "name": "北方稀土",
+              "theme": "稀土与战略金属：供改整合叠加中美博弈反制",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-25；MA6 34.51，MA18 34.16，MA18日变化 +0.0100，BIAS6 +4.36%，BIAS18 +5.41%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "36.01",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600392",
+              "name": "盛和资源",
+              "theme": "T链机器人：丝杠减速器缺口与设备先行",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-25；MA6 14.62，MA18 14.62，MA18日变化 +0.0078，BIAS6 +7.05%，BIAS18 +7.05%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "15.65",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "300207",
+              "name": "欣旺达",
+              "theme": "工信部产能调控：光伏锂电反内卷与底部反转",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-25；MA6 15.58，MA18 15.57，MA18日变化 +0.0022，BIAS6 +2.36%，BIAS18 +2.43%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "15.95",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600017",
+              "name": "日照港",
+              "theme": "煤炭：煤价创年内新高与保供政策边际影响",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-25；MA6 2.62，MA18 2.61，MA18日变化 +0.0011，BIAS6 +1.53%，BIAS18 +1.83%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "2.66",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "301550",
+              "name": "斯菱智驱",
+              "theme": "AI大模型密集迭代与全球算力景气、算力租赁",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-24；MA6 126.20，MA18 124.31，MA18日变化 +0.5172，BIAS6 +8.76%，BIAS18 +10.41%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "137.26",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "301261",
+              "name": "恒工精密",
+              "theme": "T链机器人：丝杠减速器缺口与设备先行",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-24；MA6 79.26，MA18 77.53，MA18日变化 +0.4311，BIAS6 +9.33%，BIAS18 +11.77%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "86.66",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603221",
+              "name": "爱丽家居",
+              "theme": "AI安全与后量子密码迁移",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-24；MA6 15.84，MA18 15.10，MA18日变化 +0.1989，BIAS6 +18.49%，BIAS18 +24.29%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "18.77",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002474",
+              "name": "榕基软件",
+              "theme": "T链机器人：丝杠减速器缺口与设备先行",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-24；MA6 5.76，MA18 5.68，MA18日变化 +0.0517，BIAS6 +9.58%，BIAS18 +11.04%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "6.31",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "300773",
+              "name": "拉卡拉",
+              "theme": "银企直联遭AI攻击引爆AI安全、密码与金融IT",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-24；MA6 13.65，MA18 13.55，MA18日变化 +0.0367，BIAS6 +0.84%，BIAS18 +1.63%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "13.77",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "601919",
+              "name": "中远海控",
+              "theme": "航运油运集运：地缘溢价、长协涨价与高股息",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-24；MA6 18.08，MA18 17.82，MA18日变化 +0.0317，BIAS6 +1.38%，BIAS18 +2.87%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "18.33",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "601857",
+              "name": "中国石油",
+              "theme": "物理AI：模型泛化与本体量产共振",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-24；MA6 12.52，MA18 12.40，MA18日变化 +0.0061，BIAS6 +1.09%，BIAS18 +2.06%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "12.66",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002889",
+              "name": "东方嘉盛",
+              "theme": "AI安全与后量子密码迁移",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-23；MA6 15.99，MA18 15.21，MA18日变化 +0.2633，BIAS6 +14.63%，BIAS18 +20.51%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "18.33",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600926",
+              "name": "杭州银行",
+              "theme": "航运油运集运：地缘溢价、长协涨价与高股息",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-23；MA6 17.92，MA18 17.83，MA18日变化 +0.0311，BIAS6 +1.05%，BIAS18 +1.55%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "18.11",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002292",
+              "name": "奥飞娱乐",
+              "theme": "T链机器人：丝杠减速器缺口与设备先行",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-23；MA6 7.85，MA18 7.53，MA18日变化 +0.0300，BIAS6 +4.48%，BIAS18 +8.88%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "8.20",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "688293",
+              "name": "奥浦迈",
+              "theme": "创新药与医药：全球兑现和业绩修复",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-22；MA6 72.19，MA18 67.19，MA18日变化 +0.4594，BIAS6 +7.24%，BIAS18 +15.22%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "77.42",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603259",
+              "name": "药明康德",
+              "theme": "创新药与医药：全球兑现和业绩修复",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-22；MA6 155.54，MA18 152.02，MA18日变化 +0.1950，BIAS6 -0.67%，BIAS18 +1.63%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "154.50",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002389",
+              "name": "航天彩虹",
+              "theme": "美古冲突风险升温与军工军贸主题",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-22；MA6 16.77，MA18 15.90，MA18日变化 +0.0694，BIAS6 +3.38%，BIAS18 +9.04%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "17.34",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "000768",
+              "name": "中航西飞",
+              "theme": "其他",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-22；MA6 20.45，MA18 19.90，MA18日变化 +0.0167，BIAS6 +0.71%，BIAS18 +3.45%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "20.59",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "601088",
+              "name": "中国神华",
+              "theme": "煤炭：煤价创年内新高与保供政策边际影响",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-21；MA6 51.20，MA18 50.30，MA18日变化 +0.0922，BIAS6 +0.84%，BIAS18 +2.65%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "51.63",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600588",
+              "name": "用友网络",
+              "theme": "银企直联遭AI攻击引爆AI安全、密码与金融IT",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-21；MA6 9.31，MA18 8.78，MA18日变化 +0.0850，BIAS6 +5.48%，BIAS18 +11.90%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "9.82",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600000",
+              "name": "浦发银行",
+              "theme": "A股策略：震荡磨底、春季行情与稳市机制",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-21；MA6 10.69，MA18 10.46，MA18日变化 +0.0356，BIAS6 +2.00%，BIAS18 +4.25%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "10.90",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603127",
+              "name": "昭衍新药",
+              "theme": "创新药与医药：全球兑现和业绩修复",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-21；MA6 39.31，MA18 38.57，MA18日变化 +0.0156，BIAS6 -0.62%，BIAS18 +1.29%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "39.07",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "601728",
+              "name": "中国电信",
+              "theme": "固态电池产业化提速：丰田27-28装车与宁德专利",
+              "reason": "江湖趋势榜入选：满足 MA18 向上、MA6 高于 MA18、收盘高于 MA18、近5个交易日发生金叉。金叉日 2026-12-21；MA6 7.04，MA18 6.94，MA18日变化 +0.0144，BIAS6 +1.59%，BIAS18 +3.05%。",
+              "reasonType": "源策略筛选条件与技术指标",
+              "market": {
+                "date": "2026-12-25",
+                "close": "7.15",
+                "change": null,
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "sources": [
+                  {
+                    "label": "张康伟江湖趋势榜原始数据",
+                    "url": "https://zhangwei19971997.github.io/research-overview/trend.html"
                   }
                 ]
               }
