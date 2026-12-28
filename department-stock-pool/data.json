@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28 13:35",
+  "updatedAt": "2026-12-28 13:49",
   "managers": [
     {
       "id": "fang-dan",
@@ -20,7 +20,35 @@
               "group": "模式A · 业绩底仓",
               "theme": "②固态电池·整线/等静压设备",
               "status": "🔵今日入选",
-              "price": "30.13"
+              "price": "30.13",
+              "market": {
+                "date": "2026-12-25",
+                "close": "30.13",
+                "change": "+0.87%",
+                "marketCapYi": "504.44",
+                "ytd": "-39.28%",
+                "return20d": "+10.61%",
+                "ytdBaseline": 49.62,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/300450/"
+                  },
+                  {
+                    "label": "市值",
+                    "url": "https://www.futunn.com/stock/300450-SZ?code=002261"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/300450.SZ/history/"
+                  }
+                ]
+              },
+              "reason": "业绩底仓：源池评分40.5/S，全池第一；三季报利润增长、固态电池设备需求与盈利估值匹配，是其入选依据。",
+              "reasonType": "原推荐逻辑摘要"
             },
             {
               "code": "002014",
@@ -28,7 +56,31 @@
               "group": "模式A · 业绩底仓",
               "theme": "③红利业绩·包装/成本改善",
               "status": "🔵今日入选",
-              "price": "13.56"
+              "price": "13.56",
+              "market": {
+                "date": "2026-12-25",
+                "close": "13.56",
+                "change": "+2.42%",
+                "marketCapYi": "83.05",
+                "ytd": "+19.37%",
+                "return20d": "+15.80%",
+                "ytdBaseline": 11.36,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/002014/"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/002014.SZ/history/"
+                  }
+                ]
+              },
+              "reason": "业绩防守底仓：源池评分38.5/S；油价回落有利包装原料成本与毛利，盈利及估值有支撑。",
+              "reasonType": "原推荐逻辑摘要"
             },
             {
               "code": "601958",
@@ -36,7 +88,35 @@
               "group": "模式A · 业绩底仓",
               "theme": "③低位涨价·钼资源缺口（机动席）",
               "status": "🔵今日入选",
-              "price": "17.15"
+              "price": "17.15",
+              "market": {
+                "date": "2026-12-25",
+                "close": "17.15",
+                "change": "-1.72%",
+                "marketCapYi": "553.36",
+                "ytd": "+12.02%",
+                "return20d": "+9.65%",
+                "ytdBaseline": 15.31,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/601958/"
+                  },
+                  {
+                    "label": "市值",
+                    "url": "https://www.stockddx.com/quote/601958.html"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/601958.SS/history/"
+                  }
+                ]
+              },
+              "reason": "低位涨价方向：源池评分36.5/A；前三季度归母净利增长、钼精矿涨价及供给缺口预期为入选逻辑。",
+              "reasonType": "原推荐逻辑摘要"
             }
           ]
         }
@@ -61,7 +141,31 @@
               "change": "+12.39%",
               "low": "11.16",
               "ma10": "11.19",
-              "volumeMultiple": "9.90"
+              "volumeMultiple": "9.90",
+              "market": {
+                "date": "2026-12-25",
+                "close": "12.43",
+                "change": "+12.39%",
+                "marketCapYi": "64.31",
+                "ytd": "-23.55%",
+                "return20d": "+12.49%",
+                "ytdBaseline": 16.26,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/300341/"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/300341.SZ/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 9.90 倍；今低 11.16 元回踩MA10 11.19 元，收盘 12.43 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "泰尔股份",
@@ -70,7 +174,35 @@
               "change": "-5.25%",
               "low": "5.77",
               "ma10": "5.84",
-              "volumeMultiple": "4.51"
+              "volumeMultiple": "4.51",
+              "market": {
+                "date": "2026-12-25",
+                "close": "5.95",
+                "change": "-5.25%",
+                "marketCapYi": "30.03",
+                "ytd": "-51.94%",
+                "return20d": "+8.78%",
+                "ytdBaseline": 12.38,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/002347/"
+                  },
+                  {
+                    "label": "市值",
+                    "url": "https://a.zz123.com/stock-analysis/002347.SZ"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/002347.SZ/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 4.51 倍；今低 5.77 元回踩MA10 5.84 元，收盘 5.95 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "当升科技",
@@ -79,7 +211,35 @@
               "change": "+4.96%",
               "low": "32.06",
               "ma10": "32.27",
-              "volumeMultiple": "4.03"
+              "volumeMultiple": "4.03",
+              "market": {
+                "date": "2026-12-25",
+                "close": "33.62",
+                "change": "+4.96%",
+                "marketCapYi": "182.99",
+                "ytd": "-41.55%",
+                "return20d": "+6.80%",
+                "ytdBaseline": 57.52,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/300073"
+                  },
+                  {
+                    "label": "市值",
+                    "url": "https://jicaiai.com/stock/300073/"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/300073.SZ/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 4.03 倍；今低 32.06 元回踩MA10 32.27 元，收盘 33.62 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "新开普",
@@ -88,7 +248,35 @@
               "change": "+3.07%",
               "low": "7.67",
               "ma10": "7.83",
-              "volumeMultiple": "3.50"
+              "volumeMultiple": "3.50",
+              "market": {
+                "date": "2026-12-25",
+                "close": "8.06",
+                "change": "+3.07%",
+                "marketCapYi": "38.39",
+                "ytd": "-34.42%",
+                "return20d": "+7.04%",
+                "ytdBaseline": 12.29,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/300248/"
+                  },
+                  {
+                    "label": "市值",
+                    "url": "https://a.zz123.com/stock-analysis/300248.SZ"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/300248.SZ/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 3.50 倍；今低 7.67 元回踩MA10 7.83 元，收盘 8.06 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "浩通科技",
@@ -97,7 +285,35 @@
               "change": "+2.34%",
               "low": "14.92",
               "ma10": "14.93",
-              "volumeMultiple": "2.89"
+              "volumeMultiple": "2.89",
+              "market": {
+                "date": "2026-12-25",
+                "close": "15.29",
+                "change": "+2.34%",
+                "marketCapYi": "33.88",
+                "ytd": "-23.20%",
+                "return20d": "+5.67%",
+                "ytdBaseline": 19.91,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/301026/"
+                  },
+                  {
+                    "label": "市值",
+                    "url": "https://a.zz123.com/stock-analysis/301026.SZ"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://ca.finance.yahoo.com/quote/301026.SZ/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 2.89 倍；今低 14.92 元回踩MA10 14.93 元，收盘 15.29 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             }
           ]
         },
@@ -113,7 +329,39 @@
               "change": "+6.12%",
               "low": "33.50",
               "ma10": "33.86",
-              "volumeMultiple": "4.74"
+              "volumeMultiple": "4.74",
+              "market": {
+                "date": "2026-12-24",
+                "close": "36.07",
+                "change": "+6.12%",
+                "marketCapYi": "144.64",
+                "ytd": "-7.18%",
+                "return20d": "+21.78%",
+                "ytdBaseline": 38.86,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 29.62,
+                "return20dBaselineDate": "2026-11-26",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "历史市值",
+                    "url": "https://www.lixinger.com/equity/company/detail/sh/603194/603194/fundamental/valuation/dyr"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/603194.SS/history/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/603194.SS/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 4.74 倍；今低 33.50 元回踩MA10 33.86 元，收盘 36.07 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "银都股份",
@@ -122,7 +370,39 @@
               "change": "+0.85%",
               "low": "10.19",
               "ma10": "10.44",
-              "volumeMultiple": "4.06"
+              "volumeMultiple": "4.06",
+              "market": {
+                "date": "2026-12-24",
+                "close": "10.73",
+                "change": "+0.85%",
+                "marketCapYi": "65.64",
+                "ytd": "-33.02%",
+                "return20d": "+14.39%",
+                "ytdBaseline": 16.02,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 9.38,
+                "return20dBaselineDate": "2026-11-26",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "历史市值",
+                    "url": "https://www.lixinger.com/equity/company/detail/sh/603277/603277/fundamental/valuation/pcf-ttm"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/603277.SS/history/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/603277.SS/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 4.06 倍；今低 10.19 元回踩MA10 10.44 元，收盘 10.73 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "南模生物",
@@ -131,7 +411,39 @@
               "change": "+20.01%",
               "low": "39.64",
               "ma10": "40.37",
-              "volumeMultiple": "3.84"
+              "volumeMultiple": "3.84",
+              "market": {
+                "date": "2026-12-24",
+                "close": "47.56",
+                "change": "+20.01%",
+                "marketCapYi": "37.08",
+                "ytd": "+16.37%",
+                "return20d": "+26.86%",
+                "ytdBaseline": 40.87,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 37.49,
+                "return20dBaselineDate": "2026-11-26",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "历史市值",
+                    "url": "https://www.lixinger.com/equity/company/detail/sh/688265/688265/fundamental/valuation/pe-ttm"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/688265.SS/history/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/688265.SS/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 3.84 倍；今低 39.64 元回踩MA10 40.37 元，收盘 47.56 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "众辰科技",
@@ -140,7 +452,31 @@
               "change": "+9.74%",
               "low": "35.31",
               "ma10": "35.74",
-              "volumeMultiple": "3.80"
+              "volumeMultiple": "3.80",
+              "market": {
+                "date": "2026-12-24",
+                "close": "38.64",
+                "change": "+9.74%",
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": "+30.98%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": null,
+                "return20dBaseline": 29.5,
+                "return20dBaselineDate": "2026-11-26",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://www.laocaifu.com/stock/603275/lishi/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 3.80 倍；今低 35.31 元回踩MA10 35.74 元，收盘 38.64 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "广信股份",
@@ -149,7 +485,35 @@
               "change": "+1.00%",
               "low": "9.83",
               "ma10": "9.97",
-              "volumeMultiple": "3.55"
+              "volumeMultiple": "3.55",
+              "market": {
+                "date": "2026-12-24",
+                "close": "10.07",
+                "change": "+1.00%",
+                "marketCapYi": null,
+                "ytd": "-9.77%",
+                "return20d": "+7.36%",
+                "ytdBaseline": 11.16,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 9.38,
+                "return20dBaselineDate": "2026-11-26",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://ca.finance.yahoo.com/quote/603599.SS/history/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/603599.SS/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 3.55 倍；今低 9.83 元回踩MA10 9.97 元，收盘 10.07 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             }
           ]
         },
@@ -165,7 +529,35 @@
               "change": "+4.96%",
               "low": "6.41",
               "ma10": "6.49",
-              "volumeMultiple": "7.63"
+              "volumeMultiple": "7.63",
+              "market": {
+                "date": "2026-12-23",
+                "close": "6.77",
+                "change": "+4.96%",
+                "marketCapYi": null,
+                "ytd": "-46.01%",
+                "return20d": "+16.32%",
+                "ytdBaseline": 12.54,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 5.82,
+                "return20dBaselineDate": "2026-11-25",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/600843.SS/history/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/600843.SS/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 7.63 倍；今低 6.41 元回踩MA10 6.49 元，收盘 6.77 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "绿控传动",
@@ -174,7 +566,32 @@
               "change": "+19.98%",
               "low": "17.71",
               "ma10": "18.04",
-              "volumeMultiple": "5.32"
+              "volumeMultiple": "5.32",
+              "market": {
+                "date": "2026-12-23",
+                "close": "21.38",
+                "change": "+19.98%",
+                "marketCapYi": "97.40",
+                "ytd": null,
+                "return20d": null,
+                "ytdBaseline": null,
+                "ytdBaselineDate": null,
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "历史市值",
+                    "url": "https://stockanalysis.com/quote/she/301655/market-cap/"
+                  }
+                ],
+                "ytdMissing": "年初未上市"
+              },
+              "reason": "来源策略命中：单日量为昨量 5.32 倍；今低 17.71 元回踩MA10 18.04 元，收盘 21.38 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "惠通科技",
@@ -183,7 +600,31 @@
               "change": "+4.49%",
               "low": "13.03",
               "ma10": "13.37",
-              "volumeMultiple": "5.23"
+              "volumeMultiple": "5.23",
+              "market": {
+                "date": "2026-12-23",
+                "close": "13.96",
+                "change": "+4.49%",
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": "+17.91%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": null,
+                "return20dBaseline": 11.84,
+                "return20dBaselineDate": "2026-11-25",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://www.laocaifu.com/stock/301601/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 5.23 倍；今低 13.03 元回踩MA10 13.37 元，收盘 13.96 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "星德胜",
@@ -192,7 +633,35 @@
               "change": "+6.19%",
               "low": "18.77",
               "ma10": "18.81",
-              "volumeMultiple": "5.05"
+              "volumeMultiple": "5.05",
+              "market": {
+                "date": "2026-12-23",
+                "close": "20.07",
+                "change": "+6.19%",
+                "marketCapYi": null,
+                "ytd": "-46.28%",
+                "return20d": "+21.49%",
+                "ytdBaseline": 37.36,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 16.52,
+                "return20dBaselineDate": "2026-11-25",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/603344.SS/history/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/603344.SS/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 5.05 倍；今低 18.77 元回踩MA10 18.81 元，收盘 20.07 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "恒银科技",
@@ -201,7 +670,31 @@
               "change": "+2.44%",
               "low": "6.50",
               "ma10": "6.58",
-              "volumeMultiple": "4.90"
+              "volumeMultiple": "4.90",
+              "market": {
+                "date": "2026-12-23",
+                "close": "6.72",
+                "change": "+2.44%",
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": "+18.10%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": null,
+                "return20dBaseline": 5.69,
+                "return20dBaselineDate": "2026-11-25",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/603106.SS/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 4.90 倍；今低 6.50 元回踩MA10 6.58 元，收盘 6.72 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             }
           ]
         },
@@ -217,7 +710,27 @@
               "change": "+13.58%",
               "low": "8.06",
               "ma10": "8.11",
-              "volumeMultiple": "10.95"
+              "volumeMultiple": "10.95",
+              "market": {
+                "date": "2026-12-22",
+                "close": "9.20",
+                "change": "+13.58%",
+                "marketCapYi": null,
+                "ytd": null,
+                "return20d": null,
+                "ytdBaseline": null,
+                "ytdBaselineDate": null,
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 10.95 倍；今低 8.06 元回踩MA10 8.11 元，收盘 9.20 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "至信股份",
@@ -226,7 +739,35 @@
               "change": "+10.00%",
               "low": "20.73",
               "ma10": "20.82",
-              "volumeMultiple": "10.00"
+              "volumeMultiple": "10.00",
+              "market": {
+                "date": "2026-12-22",
+                "close": "22.87",
+                "change": "+10.00%",
+                "marketCapYi": "51.80",
+                "ytd": null,
+                "return20d": "+13.50%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": null,
+                "return20dBaseline": 20.15,
+                "return20dBaselineDate": "2026-11-24",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "历史市值",
+                    "url": "https://stockanalysis.com/quote/sha/603352/market-cap/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/603352.SS/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 10.00 倍；今低 20.73 元回踩MA10 20.82 元，收盘 22.87 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "吉大正元",
@@ -235,7 +776,35 @@
               "change": "+3.51%",
               "low": "23.06",
               "ma10": "23.57",
-              "volumeMultiple": "5.72"
+              "volumeMultiple": "5.72",
+              "market": {
+                "date": "2026-12-22",
+                "close": "24.50",
+                "change": "+3.51%",
+                "marketCapYi": null,
+                "ytd": "-6.42%",
+                "return20d": "+69.55%",
+                "ytdBaseline": 26.18,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 14.45,
+                "return20dBaselineDate": "2026-11-24",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/003029.SZ/history/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/003029.SZ/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 5.72 倍；今低 23.06 元回踩MA10 23.57 元，收盘 24.50 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "龙蟠科技",
@@ -244,7 +813,35 @@
               "change": "+5.32%",
               "low": "13.68",
               "ma10": "13.69",
-              "volumeMultiple": "5.30"
+              "volumeMultiple": "5.30",
+              "market": {
+                "date": "2026-12-22",
+                "close": "14.45",
+                "change": "+5.32%",
+                "marketCapYi": null,
+                "ytd": "-27.79%",
+                "return20d": "+14.96%",
+                "ytdBaseline": 20.01,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 12.57,
+                "return20dBaselineDate": "2026-11-24",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/603906.SS/history/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/603906.SS/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 5.30 倍；今低 13.68 元回踩MA10 13.69 元，收盘 14.45 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             },
             {
               "name": "信立泰",
@@ -253,11 +850,40 @@
               "change": "+1.39%",
               "low": "26.51",
               "ma10": "26.68",
-              "volumeMultiple": "4.98"
+              "volumeMultiple": "4.98",
+              "market": {
+                "date": "2026-12-22",
+                "close": "27.06",
+                "change": "+1.39%",
+                "marketCapYi": null,
+                "ytd": "-44.52%",
+                "return20d": "+4.00%",
+                "ytdBaseline": 48.77,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 26.02,
+                "return20dBaselineDate": "2026-11-24",
+                "sources": [
+                  {
+                    "label": "信号日收盘",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://ca.finance.yahoo.com/quote/002294.SZ/history/"
+                  },
+                  {
+                    "label": "20日前收盘",
+                    "url": "https://finance.yahoo.com/quote/002294.SZ/history/"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 4.98 倍；今低 26.51 元回踩MA10 26.68 元，收盘 27.06 元不低于MA10。",
+              "reasonType": "源策略命中说明"
             }
           ]
         }
       ]
     }
-  ]
+  ],
+  "marketDefinition": "昨日收盘指数据采集时最近完整交易日的收盘；收盘涨幅为该交易日涨跌幅。总市值为对应行情日人民币亿元。年初至今按上年最后交易日调整后收盘价与本期收盘价计算，近20日按公开20交易日涨幅或对应交易日历史复权收盘计算；数值为历史快照，未核实字段显示—。"
 }

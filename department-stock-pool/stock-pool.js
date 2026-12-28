@@ -8,15 +8,36 @@
   function safeRecords(m){var seen=Object.create(null);return (Array.isArray(m.records)?m.records:[]).filter(function(r){if(!r||!dateOk(r.date)||seen[r.date]||!Array.isArray(r.items))return false;seen[r.date]=true;return true}).sort(function(a,b){return b.date.localeCompare(a.date)})}
   function validItems(r){var seen=Object.create(null);return (r&&Array.isArray(r.items)?r.items:[]).filter(function(x){if(!x||typeof x.name!=='string'||!x.name.trim()||typeof x.code!=='string'||!/^\d{6}$/.test(x.code)||seen[x.code])return false;seen[x.code]=true;return true})}
   function metric(number,label){var n=el('div','pool-metric');n.appendChild(el('strong','',number));n.appendChild(el('span','',label));metrics.appendChild(n)}
-  function dataColumns(kind){if(kind==='recommendation')return [['模式','group'],['主题方向','theme'],['状态','status'],['参考价','price']];if(kind==='volume-ma10')return [['今收','close'],['涨跌幅','change'],['今低','low'],['MA10','ma10'],['放量倍数','volumeMultiple']];return [['说明','detail']]}
+  function dataColumns(){return [['昨日收盘（元）','close'],['收盘涨幅','change'],['总市值（亿元）','marketCapYi'],['年初至今涨幅','ytd'],['近20日涨幅','return20d'],['推荐理由','reason']]}
+  function sourceLink(s){if(!s||typeof s.url!=='string'||!/^https:\/\/[A-Za-z0-9.-]+(?:\/|$)/.test(s.url))return null;var a=el('a','',s.label||'行情来源');a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';return a}
+  function stockReason(m,row){if(row.reason)return row.reason;if(m.kind==='volume-ma10'&&row.volumeMultiple)return '源策略命中：放量 '+row.volumeMultiple+' 倍，回踩10日均线；今低 '+row.low+'，MA10 '+row.ma10+'，收盘 '+row.close+'。';return row.theme||'来源未提供详细理由'}
+  function marketValues(m,row,r){return row.market||{date:m.kind==='volume-ma10'?r.date:null,close:row.close,change:row.change}}
   function renderRecord(m,r,target){
     target.replaceChildren();var items=validItems(r);
     var info=r.date+' · '+items.length+' 只'+(r.matchedCount!==undefined?'（原筛选共 '+r.matchedCount+' 只，展示前 '+items.length+'）':'')+(r.sourceUpdated?' · 来源生成 '+r.sourceUpdated:'');
     if(r.title)info+=' · '+r.title;target.appendChild(el('p','pool-date-note',info));
     if(!items.length){target.appendChild(el('p','pool-empty','本期来源无有效入选标的。'));return}
-    var columns=dataColumns(m.kind),wrap=el('div','pool-table-wrap'),table=el('table'),thead=el('thead'),tr=el('tr');
+    var quoteDates=Array.from(new Set(items.map(function(row){return marketValues(m,row,r).date}).filter(dateOk))).sort();
+    target.appendChild(el('p','pool-date-note','行情日期：'+(quoteDates.length?quoteDates.join('、'):'待核实')+' · 昨日收盘指采集时最近完整交易日，历史记录以当期行情日为准。'));
+    var columns=dataColumns(),wrap=el('div','pool-table-wrap'),table=el('table'),thead=el('thead'),tr=el('tr');
     tr.appendChild(el('th','','股票 / 代码'));columns.forEach(function(c){tr.appendChild(el('th','',c[0]))});thead.appendChild(tr);table.appendChild(thead);
-    var tbody=el('tbody');items.forEach(function(row){var tr=el('tr'),name=el('td','',row.name);name.appendChild(el('span','pool-code',row.code));tr.appendChild(name);columns.forEach(function(c){var value=row[c[1]];var cls=c[1]==='change'&&typeof value==='string'?(value.startsWith('+')?'pool-up':value.startsWith('-')?'pool-down':''):'';tr.appendChild(el('td',cls,value===undefined||value===null||value===''?'—':c[1]==='volumeMultiple'?'×'+value:value))});tbody.appendChild(tr)});table.appendChild(tbody);wrap.appendChild(table);target.appendChild(wrap);
+    var tbody=el('tbody');
+    items.forEach(function(row){
+      var tr=el('tr'),name=el('td','',row.name),market=marketValues(m,row,r);
+      name.appendChild(el('span','pool-code',row.code));
+      var sourceLinks=Array.isArray(market.sources)?market.sources.map(sourceLink).filter(Boolean):[];
+      if(sourceLinks.length){var details=el('details','pool-quote-sources');details.appendChild(el('summary','','行情来源'));sourceLinks.forEach(function(a){details.appendChild(a)});name.appendChild(details)}
+      tr.appendChild(name);
+      columns.forEach(function(c){
+        var key=c[1],value=key==='reason'?stockReason(m,row):market[key];
+        var isPct=['change','ytd','return20d'].indexOf(key)>=0,cls=key==='reason'?'pool-reason':(isPct&&typeof value==='string'?(value.startsWith('+')?'pool-up':value.startsWith('-')?'pool-down':''):'pool-num');
+        var td=el('td',cls,value===undefined||value===null||value===''?(key==='ytd'&&market.ytdMissing?market.ytdMissing:'—'):value);
+        if(key==='reason')td.appendChild(el('span','pool-reason-type',row.reasonType||(m.kind==='volume-ma10'?'源策略命中说明':'来源逻辑摘要')));
+        if(key==='close'&&quoteDates.length>1&&market.date)td.appendChild(el('span','pool-code',market.date));
+        tr.appendChild(td)
+      });tbody.appendChild(tr)
+    });table.appendChild(tbody);wrap.appendChild(table);target.appendChild(wrap);
+    target.appendChild(el('p','pool-date-note pool-method','年初至今：以调整后上年末收盘为基准；近20日：公开20交易日涨幅或历史收盘计算；市值为行情日人民币亿元。— 表示未获得可靠同日数据。'));
   }
   function renderManager(m,records){
     var card=el('article','box pool-manager'),head=el('div','pool-manager-head'),label=el('div'),h=el('h3','',m.name);label.appendChild(h);label.appendChild(el('p','pool-strategy',m.strategy||''));head.appendChild(label);

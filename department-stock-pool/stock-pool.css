@@ -22,3 +22,14 @@
 #sec-stock-pool .pool-empty{padding:14px;border-radius:8px;background:#f6f8fb;color:#586c82}
 #sec-stock-pool .pool-date-note{font-size:12px;color:#607183;line-height:1.65;margin-bottom:10px}
 @media(max-width:600px){#sec-stock-pool .pool-metric{padding:9px}#sec-stock-pool .pool-metric strong{font-size:18px}#sec-stock-pool .pool-metric span{font-size:10px}#sec-stock-pool .pool-manager-head h3{font-size:16px}}
+
+/* 统一股票池指标模板 */
+#sec-stock-pool table{min-width:930px}
+#sec-stock-pool .pool-num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+#sec-stock-pool .pool-up,#sec-stock-pool .pool-down{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+#sec-stock-pool .pool-reason{min-width:215px;max-width:360px;line-height:1.6;white-space:normal}
+#sec-stock-pool .pool-reason-type{display:block;font-size:11px;color:#6b7e90;margin-top:4px}
+#sec-stock-pool .pool-quote-sources{font-size:11px;margin-top:5px;color:#1c4fa1;font-weight:400}
+#sec-stock-pool .pool-quote-sources summary{cursor:pointer}
+#sec-stock-pool .pool-quote-sources a{display:block;color:#1c4fa1;padding-top:3px}
+#sec-stock-pool .pool-method{margin-top:10px}
