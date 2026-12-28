@@ -28,7 +28,7 @@ function catalog(paths){
 async function read(path,head=false){
  const remote=path===api;
  const r=await fetch(remote?api:site+path+'?check='+Math.floor(Date.now()/300000),{
-  cache:'no-store',signal:AbortSignal.timeout(15000),method:head?'HEAD':'GET',
+  cache:'no-store',signal:AbortSignal.timeout(remote&&browser?4000:15000),method:head?'HEAD':'GET',
   headers:remote&&!browser&&process.env.GH_TOKEN?{Authorization:'Bearer '+process.env.GH_TOKEN}:{}
  });
  if(!r.ok)throw Error('HTTP '+r.status);
@@ -49,8 +49,9 @@ async function inspect(){
   if(msg&&!archive)issues.push(name+' · '+msg);
  }
  const safe=async p=>{try{return await read(p)}catch{return ''}};
- const [all,json,...pages]=await Promise.all([inventory().catch(()=>null),...['daily-index.json','jiuyan.html','cnstock.html','hibor.html','gzh-monitor.html'].map(safe)]);
- if(!all)record('仓库目录','—','核对失败，使用页面目录，部分统计不可用');
+ // Published pages are the primary source in the browser; the repository tree is supplementary.
+ const [all,json,...pages]=await Promise.all([inventory().catch(()=>null),...['daily-index.json','jiuyan.html','cnstock.html','hibor.html','gzh-monitor.html','live.html'].map(safe)]);
+ if(!all)record('仓库目录','—',browser?'站内目录模式（GitHub 目录暂不可用）':'核对失败，使用页面目录，部分统计不可用',browser);
  const lists=all?{...all}:{};
  try{
   const d=JSON.parse(json), paths=Object.values(d.dates);
@@ -63,6 +64,12 @@ async function inspect(){
   const found=catalog([...new Set(Array.from(pages[i].matchAll(/href=["']([^"']+\.html)["']/g),m=>m[1]))])[key];
   if(!found.length||all&&found.map(x=>x.path).join()!==all[key].map(x=>x.path).join())record(key+' 目录','—','目录缺失或与归档不同步');
   if(found.length)lists[key]=found;
+ }
+ // The live homepage declares its own latest date. Confirm the dated archive below;
+ // do not require anonymous access to the GitHub tree to check freshness.
+ if(!all){
+  const liveDate=pages[4].match(/<title>\s*当日快讯\s*[·・]\s*(\d{4}-\d\d-\d\d)\s*<\/title>/i)?.[1];
+  if(liveDate)lists.live=catalog(['live/'+liveDate+'.html']).live;
  }
  if(browser&&!all){
   lists.weekly=catalog([...document.querySelectorAll('#sec-weekly .w-item')].map(a=>a.getAttribute('href'))).weekly;
@@ -83,7 +90,7 @@ async function inspect(){
  checks.forEach(x=>record(...x));
  const stamp=pages[3].match(/更新于\s*(\d{4}-\d\d-\d\d \d\d:\d\d)/)?.[1];
  record('公众号监控',stamp||'—',!stamp?'无法读取更新时间':stamp.slice(0,10)<now.live?'更新偏晚，请核对':'');
- return {now,rows,issues,lists};
+ return {now,rows,issues,lists,staticOnly:!all};
 }
 
 if(browser){
@@ -127,7 +134,7 @@ if(browser){
 
  const summary=$('#healthText'), button=$('#retry');
  const links={daily:'#/stock/daily',weekly:'#/stock/weekly',brief:'#/stock/brief',live:'live.html',jiuyan:'jiuyan.html',hibor:'hibor.html',cnstock:'cnstock.html'};
- function draw({now,rows,issues,lists}){
+ function draw({now,rows,issues,lists,staticOnly}){
   if(lists.daily){
    if(lists.daily.length<wrap.querySelectorAll('.d-item').length)issues.push('日报数量减少，保留上次列表');
    else renderDailyIndex(lists.daily);
@@ -147,7 +154,7 @@ if(browser){
   for(const [k,url] of Object.entries(links)){
    const list=lists[k],card=$('.ncard[href="'+url+'"] .s');
    if(list?.length){
-    if(card)card.textContent=list.length+' 期 · '+list[0].date;
+    if(card)card.textContent=k==='live'&&staticOnly?'最新 · '+list[0].date:list.length+' 期 · '+list[0].date;
     const value=$('[data-total="'+k+'"]');if(value)value.textContent=list.length;
    }
   }
@@ -161,7 +168,7 @@ if(browser){
   }));
   if(!lists.brief)$('#sec-brief .empty')?.remove();
   $('#checked').textContent=now.stamp;
-  summary.textContent=issues.length?'⚠ '+issues.join('；'):'归档检查通过';
+  summary.textContent=issues.length?'⚠ '+issues.join('；'):(staticOnly?'归档检查通过（站内目录）':'归档检查通过');
   summary.style.color=issues.length?'#a44108':'#167453';
   $('#dailyNotice').textContent=issues.filter(s=>s.includes('日报')||s.includes('仓库')).join('；');
   for(const k of ['brief','weekly'])$('#sec-'+k+' .notice').textContent=issues.filter(s=>s.includes(k==='brief'?'10分钟':'复盘')||s.includes('仓库')).join('；');
