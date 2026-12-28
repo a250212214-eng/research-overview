@@ -41,657 +41,791 @@
     {
       "level1": "交通运输",
       "level2": "物流",
-      "id": "SW2021-交通运输-物流"
+      "id": "SW2021-交通运输-物流",
+      "security_count": 48
     },
     {
       "level1": "交通运输",
       "level2": "航空机场",
-      "id": "SW2021-交通运输-航空机场"
+      "id": "SW2021-交通运输-航空机场",
+      "security_count": 12
     },
     {
       "level1": "交通运输",
       "level2": "航运港口",
-      "id": "SW2021-交通运输-航运港口"
+      "id": "SW2021-交通运输-航运港口",
+      "security_count": 35
     },
     {
       "level1": "交通运输",
       "level2": "铁路公路",
-      "id": "SW2021-交通运输-铁路公路"
+      "id": "SW2021-交通运输-铁路公路",
+      "security_count": 33
     },
     {
       "level1": "传媒",
       "level2": "出版",
-      "id": "SW2021-传媒-出版"
+      "id": "SW2021-传媒-出版",
+      "security_count": 29
     },
     {
       "level1": "传媒",
       "level2": "广告营销",
-      "id": "SW2021-传媒-广告营销"
+      "id": "SW2021-传媒-广告营销",
+      "security_count": 28
     },
     {
       "level1": "传媒",
       "level2": "影视院线",
-      "id": "SW2021-传媒-影视院线"
+      "id": "SW2021-传媒-影视院线",
+      "security_count": 19
     },
     {
       "level1": "传媒",
       "level2": "数字媒体",
-      "id": "SW2021-传媒-数字媒体"
+      "id": "SW2021-传媒-数字媒体",
+      "security_count": 14
     },
     {
       "level1": "传媒",
       "level2": "游戏Ⅱ",
-      "id": "SW2021-传媒-游戏Ⅱ"
+      "id": "SW2021-传媒-游戏Ⅱ",
+      "security_count": 26
     },
     {
       "level1": "传媒",
       "level2": "电视广播Ⅱ",
-      "id": "SW2021-传媒-电视广播Ⅱ"
+      "id": "SW2021-传媒-电视广播Ⅱ",
+      "security_count": 14
     },
     {
       "level1": "公用事业",
       "level2": "燃气Ⅱ",
-      "id": "SW2021-公用事业-燃气Ⅱ"
+      "id": "SW2021-公用事业-燃气Ⅱ",
+      "security_count": 30
     },
     {
       "level1": "公用事业",
       "level2": "电力",
-      "id": "SW2021-公用事业-电力"
+      "id": "SW2021-公用事业-电力",
+      "security_count": 109
     },
     {
       "level1": "农林牧渔",
       "level2": "养殖业",
-      "id": "SW2021-农林牧渔-养殖业"
+      "id": "SW2021-农林牧渔-养殖业",
+      "security_count": 22
     },
     {
       "level1": "农林牧渔",
       "level2": "农业综合Ⅱ",
-      "id": "SW2021-农林牧渔-农业综合Ⅱ"
+      "id": "SW2021-农林牧渔-农业综合Ⅱ",
+      "security_count": 3
     },
     {
       "level1": "农林牧渔",
       "level2": "农产品加工",
-      "id": "SW2021-农林牧渔-农产品加工"
+      "id": "SW2021-农林牧渔-农产品加工",
+      "security_count": 26
     },
     {
       "level1": "农林牧渔",
       "level2": "动物保健Ⅱ",
-      "id": "SW2021-农林牧渔-动物保健Ⅱ"
+      "id": "SW2021-农林牧渔-动物保健Ⅱ",
+      "security_count": 12
     },
     {
       "level1": "农林牧渔",
       "level2": "林业Ⅱ",
-      "id": "SW2021-农林牧渔-林业Ⅱ"
+      "id": "SW2021-农林牧渔-林业Ⅱ",
+      "security_count": 4
     },
     {
       "level1": "农林牧渔",
       "level2": "渔业",
-      "id": "SW2021-农林牧渔-渔业"
+      "id": "SW2021-农林牧渔-渔业",
+      "security_count": 6
     },
     {
       "level1": "农林牧渔",
       "level2": "种植业",
-      "id": "SW2021-农林牧渔-种植业"
+      "id": "SW2021-农林牧渔-种植业",
+      "security_count": 21
     },
     {
       "level1": "农林牧渔",
       "level2": "饲料",
-      "id": "SW2021-农林牧渔-饲料"
+      "id": "SW2021-农林牧渔-饲料",
+      "security_count": 19
     },
     {
       "level1": "医药生物",
       "level2": "中药Ⅱ",
-      "id": "SW2021-医药生物-中药Ⅱ"
+      "id": "SW2021-医药生物-中药Ⅱ",
+      "security_count": 68
     },
     {
       "level1": "医药生物",
       "level2": "化学制药",
-      "id": "SW2021-医药生物-化学制药"
+      "id": "SW2021-医药生物-化学制药",
+      "security_count": 159
     },
     {
       "level1": "医药生物",
       "level2": "医疗器械",
-      "id": "SW2021-医药生物-医疗器械"
+      "id": "SW2021-医药生物-医疗器械",
+      "security_count": 142
     },
     {
       "level1": "医药生物",
       "level2": "医疗服务",
-      "id": "SW2021-医药生物-医疗服务"
+      "id": "SW2021-医药生物-医疗服务",
+      "security_count": 52
     },
     {
       "level1": "医药生物",
       "level2": "医药商业",
-      "id": "SW2021-医药生物-医药商业"
+      "id": "SW2021-医药生物-医药商业",
+      "security_count": 32
     },
     {
       "level1": "医药生物",
       "level2": "生物制品",
-      "id": "SW2021-医药生物-生物制品"
+      "id": "SW2021-医药生物-生物制品",
+      "security_count": 56
     },
     {
       "level1": "商贸零售",
       "level2": "一般零售",
-      "id": "SW2021-商贸零售-一般零售"
+      "id": "SW2021-商贸零售-一般零售",
+      "security_count": 60
     },
     {
       "level1": "商贸零售",
       "level2": "专业连锁Ⅱ",
-      "id": "SW2021-商贸零售-专业连锁Ⅱ"
+      "id": "SW2021-商贸零售-专业连锁Ⅱ",
+      "security_count": 7
     },
     {
       "level1": "商贸零售",
       "level2": "互联网电商",
-      "id": "SW2021-商贸零售-互联网电商"
+      "id": "SW2021-商贸零售-互联网电商",
+      "security_count": 19
     },
     {
       "level1": "商贸零售",
       "level2": "旅游零售Ⅱ",
-      "id": "SW2021-商贸零售-旅游零售Ⅱ"
+      "id": "SW2021-商贸零售-旅游零售Ⅱ",
+      "security_count": 2
     },
     {
       "level1": "商贸零售",
       "level2": "贸易Ⅱ",
-      "id": "SW2021-商贸零售-贸易Ⅱ"
+      "id": "SW2021-商贸零售-贸易Ⅱ",
+      "security_count": 12
     },
     {
       "level1": "国防军工",
       "level2": "军工电子Ⅱ",
-      "id": "SW2021-国防军工-军工电子Ⅱ"
+      "id": "SW2021-国防军工-军工电子Ⅱ",
+      "security_count": 62
     },
     {
       "level1": "国防军工",
       "level2": "地面兵装Ⅱ",
-      "id": "SW2021-国防军工-地面兵装Ⅱ"
+      "id": "SW2021-国防军工-地面兵装Ⅱ",
+      "security_count": 12
     },
     {
       "level1": "国防军工",
       "level2": "航天装备Ⅱ",
-      "id": "SW2021-国防军工-航天装备Ⅱ"
+      "id": "SW2021-国防军工-航天装备Ⅱ",
+      "security_count": 9
     },
     {
       "level1": "国防军工",
       "level2": "航海装备Ⅱ",
-      "id": "SW2021-国防军工-航海装备Ⅱ"
+      "id": "SW2021-国防军工-航海装备Ⅱ",
+      "security_count": 10
     },
     {
       "level1": "国防军工",
       "level2": "航空装备Ⅱ",
-      "id": "SW2021-国防军工-航空装备Ⅱ"
+      "id": "SW2021-国防军工-航空装备Ⅱ",
+      "security_count": 48
     },
     {
       "level1": "基础化工",
       "level2": "农化制品",
-      "id": "SW2021-基础化工-农化制品"
+      "id": "SW2021-基础化工-农化制品",
+      "security_count": 62
     },
     {
       "level1": "基础化工",
       "level2": "化学制品",
-      "id": "SW2021-基础化工-化学制品"
+      "id": "SW2021-基础化工-化学制品",
+      "security_count": 189
     },
     {
       "level1": "基础化工",
       "level2": "化学原料",
-      "id": "SW2021-基础化工-化学原料"
+      "id": "SW2021-基础化工-化学原料",
+      "security_count": 59
     },
     {
       "level1": "基础化工",
       "level2": "化学纤维",
-      "id": "SW2021-基础化工-化学纤维"
+      "id": "SW2021-基础化工-化学纤维",
+      "security_count": 27
     },
     {
       "level1": "基础化工",
       "level2": "塑料",
-      "id": "SW2021-基础化工-塑料"
+      "id": "SW2021-基础化工-塑料",
+      "security_count": 78
     },
     {
       "level1": "基础化工",
       "level2": "橡胶",
-      "id": "SW2021-基础化工-橡胶"
+      "id": "SW2021-基础化工-橡胶",
+      "security_count": 23
     },
     {
       "level1": "基础化工",
       "level2": "非金属材料Ⅱ",
-      "id": "SW2021-基础化工-非金属材料Ⅱ"
+      "id": "SW2021-基础化工-非金属材料Ⅱ",
+      "security_count": 14
     },
     {
       "level1": "家用电器",
       "level2": "其他家电Ⅱ",
-      "id": "SW2021-家用电器-其他家电Ⅱ"
+      "id": "SW2021-家用电器-其他家电Ⅱ",
+      "security_count": 3
     },
     {
       "level1": "家用电器",
       "level2": "厨卫电器",
-      "id": "SW2021-家用电器-厨卫电器"
+      "id": "SW2021-家用电器-厨卫电器",
+      "security_count": 9
     },
     {
       "level1": "家用电器",
       "level2": "家电零部件Ⅱ",
-      "id": "SW2021-家用电器-家电零部件Ⅱ"
+      "id": "SW2021-家用电器-家电零部件Ⅱ",
+      "security_count": 35
     },
     {
       "level1": "家用电器",
       "level2": "小家电",
-      "id": "SW2021-家用电器-小家电"
+      "id": "SW2021-家用电器-小家电",
+      "security_count": 23
     },
     {
       "level1": "家用电器",
       "level2": "照明设备Ⅱ",
-      "id": "SW2021-家用电器-照明设备Ⅱ"
+      "id": "SW2021-家用电器-照明设备Ⅱ",
+      "security_count": 14
     },
     {
       "level1": "家用电器",
       "level2": "白色家电",
-      "id": "SW2021-家用电器-白色家电"
+      "id": "SW2021-家用电器-白色家电",
+      "security_count": 10
     },
     {
       "level1": "家用电器",
       "level2": "黑色家电",
-      "id": "SW2021-家用电器-黑色家电"
+      "id": "SW2021-家用电器-黑色家电",
+      "security_count": 9
     },
     {
       "level1": "建筑材料",
       "level2": "水泥",
-      "id": "SW2021-建筑材料-水泥"
+      "id": "SW2021-建筑材料-水泥",
+      "security_count": 21
     },
     {
       "level1": "建筑材料",
       "level2": "玻璃玻纤",
-      "id": "SW2021-建筑材料-玻璃玻纤"
+      "id": "SW2021-建筑材料-玻璃玻纤",
+      "security_count": 16
     },
     {
       "level1": "建筑材料",
       "level2": "装修建材",
-      "id": "SW2021-建筑材料-装修建材"
+      "id": "SW2021-建筑材料-装修建材",
+      "security_count": 39
     },
     {
       "level1": "建筑装饰",
       "level2": "专业工程",
-      "id": "SW2021-建筑装饰-专业工程"
+      "id": "SW2021-建筑装饰-专业工程",
+      "security_count": 40
     },
     {
       "level1": "建筑装饰",
       "level2": "基础建设",
-      "id": "SW2021-建筑装饰-基础建设"
+      "id": "SW2021-建筑装饰-基础建设",
+      "security_count": 39
     },
     {
       "level1": "建筑装饰",
       "level2": "工程咨询服务Ⅱ",
-      "id": "SW2021-建筑装饰-工程咨询服务Ⅱ"
+      "id": "SW2021-建筑装饰-工程咨询服务Ⅱ",
+      "security_count": 46
     },
     {
       "level1": "建筑装饰",
       "level2": "房屋建设Ⅱ",
-      "id": "SW2021-建筑装饰-房屋建设Ⅱ"
+      "id": "SW2021-建筑装饰-房屋建设Ⅱ",
+      "security_count": 8
     },
     {
       "level1": "建筑装饰",
       "level2": "装修装饰Ⅱ",
-      "id": "SW2021-建筑装饰-装修装饰Ⅱ"
+      "id": "SW2021-建筑装饰-装修装饰Ⅱ",
+      "security_count": 22
     },
     {
       "level1": "房地产",
       "level2": "房地产开发",
-      "id": "SW2021-房地产-房地产开发"
+      "id": "SW2021-房地产-房地产开发",
+      "security_count": 83
     },
     {
       "level1": "房地产",
       "level2": "房地产服务",
-      "id": "SW2021-房地产-房地产服务"
+      "id": "SW2021-房地产-房地产服务",
+      "security_count": 12
     },
     {
       "level1": "有色金属",
       "level2": "小金属",
-      "id": "SW2021-有色金属-小金属"
+      "id": "SW2021-有色金属-小金属",
+      "security_count": 29
     },
     {
       "level1": "有色金属",
       "level2": "工业金属",
-      "id": "SW2021-有色金属-工业金属"
+      "id": "SW2021-有色金属-工业金属",
+      "security_count": 60
     },
     {
       "level1": "有色金属",
       "level2": "能源金属",
-      "id": "SW2021-有色金属-能源金属"
+      "id": "SW2021-有色金属-能源金属",
+      "security_count": 12
     },
     {
       "level1": "有色金属",
       "level2": "贵金属",
-      "id": "SW2021-有色金属-贵金属"
+      "id": "SW2021-有色金属-贵金属",
+      "security_count": 11
     },
     {
       "level1": "有色金属",
       "level2": "金属新材料",
-      "id": "SW2021-有色金属-金属新材料"
+      "id": "SW2021-有色金属-金属新材料",
+      "security_count": 35
     },
     {
       "level1": "机械设备",
       "level2": "专用设备",
-      "id": "SW2021-机械设备-专用设备"
+      "id": "SW2021-机械设备-专用设备",
+      "security_count": 206
     },
     {
       "level1": "机械设备",
       "level2": "工程机械",
-      "id": "SW2021-机械设备-工程机械"
+      "id": "SW2021-机械设备-工程机械",
+      "security_count": 35
     },
     {
       "level1": "机械设备",
       "level2": "自动化设备",
-      "id": "SW2021-机械设备-自动化设备"
+      "id": "SW2021-机械设备-自动化设备",
+      "security_count": 97
     },
     {
       "level1": "机械设备",
       "level2": "轨交设备Ⅱ",
-      "id": "SW2021-机械设备-轨交设备Ⅱ"
+      "id": "SW2021-机械设备-轨交设备Ⅱ",
+      "security_count": 32
     },
     {
       "level1": "机械设备",
       "level2": "通用设备",
-      "id": "SW2021-机械设备-通用设备"
+      "id": "SW2021-机械设备-通用设备",
+      "security_count": 251
     },
     {
       "level1": "汽车",
       "level2": "乘用车",
-      "id": "SW2021-汽车-乘用车"
+      "id": "SW2021-汽车-乘用车",
+      "security_count": 8
     },
     {
       "level1": "汽车",
       "level2": "商用车",
-      "id": "SW2021-汽车-商用车"
+      "id": "SW2021-汽车-商用车",
+      "security_count": 13
     },
     {
       "level1": "汽车",
       "level2": "摩托车及其他",
-      "id": "SW2021-汽车-摩托车及其他"
+      "id": "SW2021-汽车-摩托车及其他",
+      "security_count": 18
     },
     {
       "level1": "汽车",
       "level2": "汽车服务",
-      "id": "SW2021-汽车-汽车服务"
+      "id": "SW2021-汽车-汽车服务",
+      "security_count": 10
     },
     {
       "level1": "汽车",
       "level2": "汽车零部件",
-      "id": "SW2021-汽车-汽车零部件"
+      "id": "SW2021-汽车-汽车零部件",
+      "security_count": 278
     },
     {
       "level1": "煤炭",
       "level2": "焦炭Ⅱ",
-      "id": "SW2021-煤炭-焦炭Ⅱ"
+      "id": "SW2021-煤炭-焦炭Ⅱ",
+      "security_count": 7
     },
     {
       "level1": "煤炭",
       "level2": "煤炭开采",
-      "id": "SW2021-煤炭-煤炭开采"
+      "id": "SW2021-煤炭-煤炭开采",
+      "security_count": 26
     },
     {
       "level1": "环保",
       "level2": "环保设备Ⅱ",
-      "id": "SW2021-环保-环保设备Ⅱ"
+      "id": "SW2021-环保-环保设备Ⅱ",
+      "security_count": 27
     },
     {
       "level1": "环保",
       "level2": "环境治理",
-      "id": "SW2021-环保-环境治理"
+      "id": "SW2021-环保-环境治理",
+      "security_count": 107
     },
     {
       "level1": "电力设备",
       "level2": "光伏设备",
-      "id": "SW2021-电力设备-光伏设备"
+      "id": "SW2021-电力设备-光伏设备",
+      "security_count": 73
     },
     {
       "level1": "电力设备",
       "level2": "其他电源设备Ⅱ",
-      "id": "SW2021-电力设备-其他电源设备Ⅱ"
+      "id": "SW2021-电力设备-其他电源设备Ⅱ",
+      "security_count": 33
     },
     {
       "level1": "电力设备",
       "level2": "电机Ⅱ",
-      "id": "SW2021-电力设备-电机Ⅱ"
+      "id": "SW2021-电力设备-电机Ⅱ",
+      "security_count": 28
     },
     {
       "level1": "电力设备",
       "level2": "电池",
-      "id": "SW2021-电力设备-电池"
+      "id": "SW2021-电力设备-电池",
+      "security_count": 111
     },
     {
       "level1": "电力设备",
       "level2": "电网设备",
-      "id": "SW2021-电力设备-电网设备"
+      "id": "SW2021-电力设备-电网设备",
+      "security_count": 141
     },
     {
       "level1": "电力设备",
       "level2": "风电设备",
-      "id": "SW2021-电力设备-风电设备"
+      "id": "SW2021-电力设备-风电设备",
+      "security_count": 32
     },
     {
       "level1": "电子",
       "level2": "元件",
-      "id": "SW2021-电子-元件"
+      "id": "SW2021-电子-元件",
+      "security_count": 67
     },
     {
       "level1": "电子",
       "level2": "光学光电子",
-      "id": "SW2021-电子-光学光电子"
+      "id": "SW2021-电子-光学光电子",
+      "security_count": 94
     },
     {
       "level1": "电子",
       "level2": "其他电子Ⅱ",
-      "id": "SW2021-电子-其他电子Ⅱ"
+      "id": "SW2021-电子-其他电子Ⅱ",
+      "security_count": 34
     },
     {
       "level1": "电子",
       "level2": "半导体",
-      "id": "SW2021-电子-半导体"
+      "id": "SW2021-电子-半导体",
+      "security_count": 189
     },
     {
       "level1": "电子",
       "level2": "消费电子",
-      "id": "SW2021-电子-消费电子"
+      "id": "SW2021-电子-消费电子",
+      "security_count": 100
     },
     {
       "level1": "电子",
       "level2": "电子化学品Ⅱ",
-      "id": "SW2021-电子-电子化学品Ⅱ"
+      "id": "SW2021-电子-电子化学品Ⅱ",
+      "security_count": 37
     },
     {
       "level1": "石油石化",
       "level2": "油服工程",
-      "id": "SW2021-石油石化-油服工程"
+      "id": "SW2021-石油石化-油服工程",
+      "security_count": 14
     },
     {
       "level1": "石油石化",
       "level2": "油气开采Ⅱ",
-      "id": "SW2021-石油石化-油气开采Ⅱ"
+      "id": "SW2021-石油石化-油气开采Ⅱ",
+      "security_count": 4
     },
     {
       "level1": "石油石化",
       "level2": "炼化及贸易",
-      "id": "SW2021-石油石化-炼化及贸易"
+      "id": "SW2021-石油石化-炼化及贸易",
+      "security_count": 30
     },
     {
       "level1": "社会服务",
       "level2": "专业服务",
-      "id": "SW2021-社会服务-专业服务"
+      "id": "SW2021-社会服务-专业服务",
+      "security_count": 33
     },
     {
       "level1": "社会服务",
       "level2": "体育Ⅱ",
-      "id": "SW2021-社会服务-体育Ⅱ"
+      "id": "SW2021-社会服务-体育Ⅱ",
+      "security_count": 2
     },
     {
       "level1": "社会服务",
       "level2": "教育",
-      "id": "SW2021-社会服务-教育"
+      "id": "SW2021-社会服务-教育",
+      "security_count": 17
     },
     {
       "level1": "社会服务",
       "level2": "旅游及景区",
-      "id": "SW2021-社会服务-旅游及景区"
+      "id": "SW2021-社会服务-旅游及景区",
+      "security_count": 25
     },
     {
       "level1": "社会服务",
       "level2": "酒店餐饮",
-      "id": "SW2021-社会服务-酒店餐饮"
+      "id": "SW2021-社会服务-酒店餐饮",
+      "security_count": 9
     },
     {
       "level1": "纺织服饰",
       "level2": "服装家纺",
-      "id": "SW2021-纺织服饰-服装家纺"
+      "id": "SW2021-纺织服饰-服装家纺",
+      "security_count": 60
     },
     {
       "level1": "纺织服饰",
       "level2": "纺织制造",
-      "id": "SW2021-纺织服饰-纺织制造"
+      "id": "SW2021-纺织服饰-纺织制造",
+      "security_count": 33
     },
     {
       "level1": "纺织服饰",
       "level2": "饰品",
-      "id": "SW2021-纺织服饰-饰品"
+      "id": "SW2021-纺织服饰-饰品",
+      "security_count": 14
     },
     {
       "level1": "综合",
       "level2": "综合Ⅱ",
-      "id": "SW2021-综合-综合Ⅱ"
+      "id": "SW2021-综合-综合Ⅱ",
+      "security_count": 20
     },
     {
       "level1": "美容护理",
       "level2": "个护用品",
-      "id": "SW2021-美容护理-个护用品"
+      "id": "SW2021-美容护理-个护用品",
+      "security_count": 12
     },
     {
       "level1": "美容护理",
       "level2": "化妆品",
-      "id": "SW2021-美容护理-化妆品"
+      "id": "SW2021-美容护理-化妆品",
+      "security_count": 16
     },
     {
       "level1": "美容护理",
       "level2": "医疗美容",
-      "id": "SW2021-美容护理-医疗美容"
+      "id": "SW2021-美容护理-医疗美容",
+      "security_count": 4
     },
     {
       "level1": "计算机",
       "level2": "IT服务Ⅱ",
-      "id": "SW2021-计算机-IT服务Ⅱ"
+      "id": "SW2021-计算机-IT服务Ⅱ",
+      "security_count": 135
     },
     {
       "level1": "计算机",
       "level2": "计算机设备",
-      "id": "SW2021-计算机-计算机设备"
+      "id": "SW2021-计算机-计算机设备",
+      "security_count": 88
     },
     {
       "level1": "计算机",
       "level2": "软件开发",
-      "id": "SW2021-计算机-软件开发"
+      "id": "SW2021-计算机-软件开发",
+      "security_count": 135
     },
     {
       "level1": "轻工制造",
       "level2": "包装印刷",
-      "id": "SW2021-轻工制造-包装印刷"
+      "id": "SW2021-轻工制造-包装印刷",
+      "security_count": 46
     },
     {
       "level1": "轻工制造",
       "level2": "家居用品",
-      "id": "SW2021-轻工制造-家居用品"
+      "id": "SW2021-轻工制造-家居用品",
+      "security_count": 77
     },
     {
       "level1": "轻工制造",
       "level2": "文娱用品",
-      "id": "SW2021-轻工制造-文娱用品"
+      "id": "SW2021-轻工制造-文娱用品",
+      "security_count": 21
     },
     {
       "level1": "轻工制造",
       "level2": "造纸",
-      "id": "SW2021-轻工制造-造纸"
+      "id": "SW2021-轻工制造-造纸",
+      "security_count": 25
     },
     {
       "level1": "通信",
       "level2": "通信服务",
-      "id": "SW2021-通信-通信服务"
+      "id": "SW2021-通信-通信服务",
+      "security_count": 37
     },
     {
       "level1": "通信",
       "level2": "通信设备",
-      "id": "SW2021-通信-通信设备"
+      "id": "SW2021-通信-通信设备",
+      "security_count": 91
     },
     {
       "level1": "钢铁",
       "level2": "冶钢原料",
-      "id": "SW2021-钢铁-冶钢原料"
+      "id": "SW2021-钢铁-冶钢原料",
+      "security_count": 10
     },
     {
       "level1": "钢铁",
       "level2": "普钢",
-      "id": "SW2021-钢铁-普钢"
+      "id": "SW2021-钢铁-普钢",
+      "security_count": 22
     },
     {
       "level1": "钢铁",
       "level2": "特钢Ⅱ",
-      "id": "SW2021-钢铁-特钢Ⅱ"
+      "id": "SW2021-钢铁-特钢Ⅱ",
+      "security_count": 12
     },
     {
       "level1": "银行",
       "level2": "农商行Ⅱ",
-      "id": "SW2021-银行-农商行Ⅱ"
+      "id": "SW2021-银行-农商行Ⅱ",
+      "security_count": 10
     },
     {
       "level1": "银行",
       "level2": "国有大型银行Ⅱ",
-      "id": "SW2021-银行-国有大型银行Ⅱ"
+      "id": "SW2021-银行-国有大型银行Ⅱ",
+      "security_count": 6
     },
     {
       "level1": "银行",
       "level2": "城商行Ⅱ",
-      "id": "SW2021-银行-城商行Ⅱ"
+      "id": "SW2021-银行-城商行Ⅱ",
+      "security_count": 17
     },
     {
       "level1": "银行",
       "level2": "股份制银行Ⅱ",
-      "id": "SW2021-银行-股份制银行Ⅱ"
+      "id": "SW2021-银行-股份制银行Ⅱ",
+      "security_count": 9
     },
     {
       "level1": "非银金融",
       "level2": "保险Ⅱ",
-      "id": "SW2021-非银金融-保险Ⅱ"
+      "id": "SW2021-非银金融-保险Ⅱ",
+      "security_count": 5
     },
     {
       "level1": "非银金融",
       "level2": "多元金融",
-      "id": "SW2021-非银金融-多元金融"
+      "id": "SW2021-非银金融-多元金融",
+      "security_count": 25
     },
     {
       "level1": "非银金融",
       "level2": "证券Ⅱ",
-      "id": "SW2021-非银金融-证券Ⅱ"
+      "id": "SW2021-非银金融-证券Ⅱ",
+      "security_count": 48
     },
     {
       "level1": "食品饮料",
       "level2": "休闲食品",
-      "id": "SW2021-食品饮料-休闲食品"
+      "id": "SW2021-食品饮料-休闲食品",
+      "security_count": 22
     },
     {
       "level1": "食品饮料",
       "level2": "白酒Ⅱ",
-      "id": "SW2021-食品饮料-白酒Ⅱ"
+      "id": "SW2021-食品饮料-白酒Ⅱ",
+      "security_count": 19
     },
     {
       "level1": "食品饮料",
       "level2": "调味发酵品Ⅱ",
-      "id": "SW2021-食品饮料-调味发酵品Ⅱ"
+      "id": "SW2021-食品饮料-调味发酵品Ⅱ",
+      "security_count": 15
     },
     {
       "level1": "食品饮料",
       "level2": "非白酒",
-      "id": "SW2021-食品饮料-非白酒"
+      "id": "SW2021-食品饮料-非白酒",
+      "security_count": 16
     },
     {
       "level1": "食品饮料",
       "level2": "食品加工",
-      "id": "SW2021-食品饮料-食品加工"
+      "id": "SW2021-食品饮料-食品加工",
+      "security_count": 27
     },
     {
       "level1": "食品饮料",
       "level2": "饮料乳品",
-      "id": "SW2021-食品饮料-饮料乳品"
+      "id": "SW2021-食品饮料-饮料乳品",
+      "security_count": 29
     }
-  ]
+  ],
+  "security_rows": 5584,
+  "mapped_security_rows": 5582,
+  "unmapped_security_rows": 2
 }
