@@ -24,6 +24,7 @@
 <div class="stats">
  <div class="stat"><div class="num" id="l1n">—</div><small>一级行业</small></div>
  <div class="stat"><div class="num" id="l2n">—</div><small>二级行业档案</small></div>
+ <div class="stat"><div class="num" id="stockn">—</div><small>申万分类证券数（已映射）</small></div>
  <div class="stat"><div class="num">0</div><small>人工确认拐点事件（初始）</small></div>
  <div class="stat"><div class="num">待导入</div><small>慧博历史证据归档</small></div>
 </div>
@@ -51,7 +52,7 @@ function renderFilters(){
 function renderList(){
  const q=$('q').value.trim().toLowerCase();
  const groups=taxonomy.level1.map(l1=>({l1,items:taxonomy.industries.filter(x=>x.level1===l1&&(!q||(x.level1+x.level2).toLowerCase().includes(q)))})).filter(g=>g.items.length&&(filter==='全部'||filter===g.l1));
- $('list').innerHTML=groups.length?groups.map(g=>'<div class="group"><div class="group-title"><span>'+g.l1+'</span><span class="count">'+g.items.length+' 个二级行业</span></div>'+g.items.map(x=>'<div class="item '+(selected===x.id?'active':'')+'" data-id="'+x.id+'"><span>'+x.level2+'</span><span class="count">档案待完善</span></div>').join('')+'</div>').join(''):'<div class="empty">没有匹配的行业。</div>';
+ $('list').innerHTML=groups.length?groups.map(g=>'<div class="group"><div class="group-title"><span>'+g.l1+'</span><span class="count">'+g.items.length+' 个二级行业</span></div>'+g.items.map(x=>'<div class="item '+(selected===x.id?'active':'')+'" data-id="'+x.id+'"><span>'+x.level2+'</span><span class="count">'+(x.security_count||0)+' 只股票</span></div>').join('')+'</div>').join(''):'<div class="empty">没有匹配的行业。</div>';
  $('list').querySelectorAll('.item').forEach(el=>el.onclick=()=>{selected=el.dataset.id;renderList();renderDetail();});
 }
 function renderDetail(){
@@ -63,12 +64,12 @@ function renderDetail(){
  '<div class="section"><h3>三、价格与盈利</h3><p>待补充：核心产品价格、原材料成本、价差、毛利率及行业盈利。</p></div>'+
  '<div class="section"><h3>四、政策与技术</h3><p>待补充：产业政策、技术路线、国产替代、海外市场变化。</p></div>'+
  '<div class="section"><h3>五、行业拐点事件</h3><p>当前没有人工确认的拐点事件。后续AI发现候选信号后，按独立事件持续记录。</p></div>'+
- '<div class="section"><h3>六、关联上市公司</h3><p>待按申万证券分类表建立标准归属，并补充直接受益、间接受益及主题关联。</p></div>'+
+ '<div class="section"><h3>六、申万归属上市公司</h3><p>本二级行业在用户提供的申万2021分类文件中对应 '+(x.security_count||0)+' 只证券。首版先建立标准归属数量；完整证券清单及慧博受益关系将在后续导入与核验。</p></div>'+
  '<div class="section wide"><h3>七、持续跟踪与验证条件</h3><p>待补充：核心跟踪指标、下一步验证事项、逻辑强化条件、逻辑失效条件。</p></div>'+
  '<div class="section wide"><h3>八、慧博证据记录</h3><p>历史慧博研报尚未完成行业映射和重复项核验。导入后保留报告日期、机构、标题、摘要、原始页面及股票关联。</p></div>'+
  '</div><div class="links"><a href="hibor.html">查看慧博监控 →</a><a href="industry-research/sw2021-taxonomy.json">查看申万分类数据 →</a></div>'+
  '<p class="note">档案ID：'+x.id+'。行业分类严格采用申万2021版；研究主题标签可在后续扩展，但不会替换申万分类。</p>';
 }
-fetch('industry-research/sw2021-taxonomy.json').then(r=>{if(!r.ok)throw new Error('分类文件加载失败');return r.json()}).then(data=>{taxonomy=data;$('l1n').textContent=data.level1_count;$('l2n').textContent=data.level2_count;renderFilters();renderList();}).catch(e=>{$('list').textContent=e.message;});
+fetch('industry-research/sw2021-taxonomy.json').then(r=>{if(!r.ok)throw new Error('分类文件加载失败');return r.json()}).then(data=>{taxonomy=data;$('l1n').textContent=data.level1_count;$('l2n').textContent=data.level2_count;$('stockn').textContent=data.mapped_security_rows.toLocaleString();renderFilters();renderList();}).catch(e=>{$('list').textContent=e.message;});
 $('q').addEventListener('input',renderList);
 </script></body></html>
