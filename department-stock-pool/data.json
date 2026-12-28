@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28 18:37",
+  "updatedAt": "2026-12-28 18:41",
   "managers": [
     {
       "id": "fang-dan",
@@ -22,27 +22,27 @@
               "status": "🔵今日入选",
               "price": "30.13",
               "market": {
-                "date": "2026-12-25",
-                "close": "30.13",
-                "change": "+0.87%",
-                "marketCapYi": "504.44",
-                "ytd": "-39.28%",
-                "return20d": "+10.61%",
+                "date": "2026-12-28",
+                "close": "29.80",
+                "change": "-1.10%",
+                "marketCapYi": "498.92",
+                "ytd": "-39.94%",
+                "return20d": "+6.13%",
                 "ytdBaseline": 49.62,
                 "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": null,
-                "return20dBaselineDate": null,
+                "return20dBaseline": 28.08,
+                "return20dBaselineDate": "2026-11-30",
                 "sources": [
                   {
-                    "label": "行情及20日涨幅",
-                    "url": "https://www.laocaifu.com/stock/300450/"
+                    "label": "收盘行情/选股来源",
+                    "url": "https://longbridge.com/zh-CN/quote/300450.SZ"
                   },
                   {
-                    "label": "市值",
-                    "url": "https://www.futunn.com/stock/300450-SZ?code=002261"
+                    "label": "总市值或股本来源",
+                    "url": "https://emweb.securities.eastmoney.com/CapitalStockStructure/Index?code=SZ300450&type=web"
                   },
                   {
-                    "label": "年末复权收盘",
+                    "label": "历史基准价",
                     "url": "https://finance.yahoo.com/quote/300450.SZ/history/"
                   }
                 ]
@@ -58,23 +58,27 @@
               "status": "🔵今日入选",
               "price": "13.56",
               "market": {
-                "date": "2026-12-25",
-                "close": "13.56",
-                "change": "+2.42%",
-                "marketCapYi": "83.05",
-                "ytd": "+19.37%",
-                "return20d": "+15.80%",
+                "date": "2026-12-28",
+                "close": "13.32",
+                "change": "-1.77%",
+                "marketCapYi": "81.58",
+                "ytd": "+17.25%",
+                "return20d": "+13.85%",
                 "ytdBaseline": 11.36,
                 "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": null,
-                "return20dBaselineDate": null,
+                "return20dBaseline": 11.7,
+                "return20dBaselineDate": "2026-11-30",
                 "sources": [
                   {
-                    "label": "行情及20日涨幅",
-                    "url": "https://www.laocaifu.com/stock/002014/"
+                    "label": "收盘行情/选股来源",
+                    "url": "https://quoteimg.cfi.cn/quote2048_002014.html"
                   },
                   {
-                    "label": "年末复权收盘",
+                    "label": "总市值或股本来源",
+                    "url": "https://money.finance.sina.com.cn/corp/go.php/vCI_StockStructure/stockid/002014.phtml"
+                  },
+                  {
+                    "label": "历史基准价",
                     "url": "https://finance.yahoo.com/quote/002014.SZ/history/"
                   }
                 ]
@@ -90,27 +94,27 @@
               "status": "🔵今日入选",
               "price": "17.15",
               "market": {
-                "date": "2026-12-25",
-                "close": "17.15",
-                "change": "-1.72%",
-                "marketCapYi": "553.36",
-                "ytd": "+12.02%",
-                "return20d": "+9.65%",
+                "date": "2026-12-28",
+                "close": "17.14",
+                "change": "-0.06%",
+                "marketCapYi": "553.04",
+                "ytd": "+11.95%",
+                "return20d": "+6.92%",
                 "ytdBaseline": 15.31,
                 "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": null,
-                "return20dBaselineDate": null,
+                "return20dBaseline": 16.03,
+                "return20dBaselineDate": "2026-11-30",
                 "sources": [
                   {
-                    "label": "行情及20日涨幅",
-                    "url": "https://www.laocaifu.com/stock/601958/"
+                    "label": "收盘行情/选股来源",
+                    "url": "https://quotewh.cfi.cn/quote.aspx?client=pc&lm=fxysg&stockid=8882"
                   },
                   {
-                    "label": "市值",
-                    "url": "https://www.stockddx.com/quote/601958.html"
+                    "label": "总市值或股本来源",
+                    "url": "https://money.finance.sina.com.cn/corp/go.php/vCI_StockStructure/stockid/601958.phtml"
                   },
                   {
-                    "label": "年末复权收盘",
+                    "label": "历史基准价",
                     "url": "https://finance.yahoo.com/quote/601958.SS/history/"
                   }
                 ]
@@ -129,6 +133,218 @@
       "strategy": "单日放量＋回踩10日均线 · 放量倍数前5",
       "kind": "volume-ma10",
       "records": [
+        {
+          "date": "2026-12-28",
+          "sourceUpdated": "2026-12-28 15:38",
+          "matchedCount": 10,
+          "items": [
+            {
+              "code": "600050",
+              "name": "中国联通",
+              "close": "4.34",
+              "change": "+2.60%",
+              "low": "4.21",
+              "ma10": "4.22",
+              "volumeMultiple": "2.42",
+              "market": {
+                "date": "2026-12-28",
+                "close": "4.34",
+                "change": "+2.60%",
+                "marketCapYi": "1356.88",
+                "ytd": "-13.98%",
+                "return20d": "-1.36%",
+                "ytdBaseline": 5.0453,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 4.4,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "总市值或股本来源",
+                    "url": "https://summary.jrj.com.cn/stock/sh/600050"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/600050.SS/history/"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/600050.SH"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 2.42 倍；今低 4.21 元回踩MA10 4.22 元，收盘 4.34 元不低于MA10。",
+              "reasonType": "源策略命中说明"
+            },
+            {
+              "code": "600191",
+              "name": "华资实业",
+              "close": "7.54",
+              "change": "+6.20%",
+              "low": "7.05",
+              "ma10": "7.08",
+              "volumeMultiple": "2.41",
+              "market": {
+                "date": "2026-12-28",
+                "close": "7.54",
+                "change": "+6.20%",
+                "marketCapYi": "36.56",
+                "ytd": "-41.19%",
+                "return20d": "+13.04%",
+                "ytdBaseline": 12.82,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 6.67,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "总市值或股本来源",
+                    "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526393.PDF#page=62"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/600191.SS/history/"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/600191.SH"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 2.41 倍；今低 7.05 元回踩MA10 7.08 元，收盘 7.54 元不低于MA10。",
+              "reasonType": "源策略命中说明"
+            },
+            {
+              "code": "603969",
+              "name": "银龙股份",
+              "close": "5.69",
+              "change": "+10.06%",
+              "low": "5.10",
+              "ma10": "5.20",
+              "volumeMultiple": "2.39",
+              "market": {
+                "date": "2026-12-28",
+                "close": "5.69",
+                "change": "+10.06%",
+                "marketCapYi": "49.59",
+                "ytd": "-43.20%",
+                "return20d": "+9.42%",
+                "ytdBaseline": 10.018,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 5.2,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "总市值或股本来源",
+                    "url": "https://stock.stockstar.com/RB2026122200027869.shtml"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/603969.SS/history/"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/603969.SH"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 2.39 倍；今低 5.10 元回踩MA10 5.20 元，收盘 5.69 元不低于MA10。",
+              "reasonType": "源策略命中说明"
+            },
+            {
+              "code": "603658",
+              "name": "安图生物",
+              "close": "41.15",
+              "change": "+0.88%",
+              "low": "40.32",
+              "ma10": "40.61",
+              "volumeMultiple": "2.39",
+              "market": {
+                "date": "2026-12-28",
+                "close": "41.15",
+                "change": "+0.88%",
+                "marketCapYi": "235.14",
+                "ytd": "+20.89%",
+                "return20d": "+7.58%",
+                "ytdBaseline": 34.04,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 38.25,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "总市值或股本来源",
+                    "url": "https://xueqiu.com/S/SH603658/time?page=20"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/603658.SS/history/"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/603658.SH"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 2.39 倍；今低 40.32 元回踩MA10 40.61 元，收盘 41.15 元不低于MA10。",
+              "reasonType": "源策略命中说明"
+            },
+            {
+              "code": "603098",
+              "name": "森特股份",
+              "close": "13.02",
+              "change": "+5.00%",
+              "low": "12.26",
+              "ma10": "12.32",
+              "volumeMultiple": "2.37",
+              "market": {
+                "date": "2026-12-28",
+                "close": "13.02",
+                "change": "+5.00%",
+                "marketCapYi": "70.25",
+                "ytd": "-5.58%",
+                "return20d": "+34.64%",
+                "ytdBaseline": 13.79,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 9.67,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "总市值或股本来源",
+                    "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12769747&stockid=603098"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/603098.SS/history/"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/603098.SH"
+                  }
+                ]
+              },
+              "reason": "来源策略命中：单日量为昨量 2.37 倍；今低 12.26 元回踩MA10 12.32 元，收盘 13.02 元不低于MA10。",
+              "reasonType": "源策略命中说明"
+            }
+          ]
+        },
         {
           "date": "2026-12-25",
           "sourceUpdated": "2026-12-25 15:48",
@@ -1039,92 +1255,52 @@
       "records": [
         {
           "date": "2026-12-28",
-          "sourceUpdated": "2026-12-28 13:58:44",
-          "title": "批次 #35 · 盘中结果；Top5事件待核，双榜共振纪律暂缓（均非可执行买入）",
-          "sourceBatch": "35",
+          "sourceUpdated": "2026-12-28 16:14:11",
+          "title": "批次 #37 · 收盘后结果；Top5事件待核，双榜共振纪律暂缓（均非可执行买入）",
+          "sourceBatch": "37",
           "sourceMarketDate": "2026-12-28",
-          "sourceIntraday": true,
+          "sourceIntraday": false,
           "items": [
             {
-              "code": "603728",
-              "name": "鸣志电器",
+              "code": "301550",
+              "name": "斯菱智驱",
               "sourceGroup": "行动优先级Top 5",
               "rank": 1,
               "sourceState": "事件待核",
-              "technicalScore": 82,
-              "confirmationScore": 13,
+              "technicalScore": 93,
+              "confirmationScore": 16,
               "eventScore": null,
               "eventGrade": null,
               "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top 5第1位：技术82分。原状态：事件待核；量能、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
+              "reason": "行动优先级Top 5第1位：技术93分。原状态：事件待核；量能、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
-                "date": "2026-12-25",
-                "close": "64.71",
-                "change": "-0.86%",
-                "marketCapYi": "271.06",
-                "ytd": "-10.52%",
-                "return20d": "+26.58%",
-                "ytdBaseline": 72.32,
+                "date": "2026-12-28",
+                "close": "130.91",
+                "change": "-4.63%",
+                "marketCapYi": "439.01",
+                "ytd": "+37.16%",
+                "return20d": "+0.55%",
+                "ytdBaseline": 95.44,
                 "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 51.12,
-                "return20dBaselineDate": "2026-11-27",
+                "return20dBaseline": 130.2,
+                "return20dBaselineDate": "2026-11-30",
                 "sources": [
                   {
-                    "label": "盘后行情及市值",
-                    "url": "https://stocks.sina.cn/sh/?code=sh603728&vt=1&wm=desktop"
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
                   },
                   {
-                    "label": "市值/成交交叉核对",
-                    "url": "https://guchacha.com/ashare/603728"
+                    "label": "总市值或股本来源",
+                    "url": "https://xueqiu.com/S/SZ301550/news"
                   },
                   {
-                    "label": "上年末调整收盘",
-                    "url": "https://finance.yahoo.com/quote/603728.SS/history/"
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/301550.SZ/history/"
                   },
                   {
-                    "label": "20交易日前收盘",
-                    "url": "https://finance.yahoo.com/quote/603728.SS/history/"
-                  }
-                ]
-              }
-            },
-            {
-              "code": "600060",
-              "name": "海信视像",
-              "sourceGroup": "行动优先级Top 5",
-              "rank": 2,
-              "sourceState": "事件待核",
-              "technicalScore": 80,
-              "confirmationScore": 10,
-              "eventScore": null,
-              "eventGrade": null,
-              "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top 5第2位：技术80分。原状态：事件待核；量能、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
-              "reasonType": "来源榜单状态及评分",
-              "market": {
-                "date": "2026-12-25",
-                "close": "30.85",
-                "change": "+0.19%",
-                "marketCapYi": "402.58",
-                "ytd": "+31.73%",
-                "return20d": "+16.64%",
-                "ytdBaseline": 23.42,
-                "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 26.45,
-                "return20dBaselineDate": "2026-11-27",
-                "sources": [
-                  {
-                    "label": "盘后行情及市值",
-                    "url": "https://guyundao.com/stocks/600060/"
-                  },
-                  {
-                    "label": "上年末调整收盘",
-                    "url": "https://hk.finance.yahoo.com/quote/600060.SS/history/"
-                  },
-                  {
-                    "label": "20交易日前收盘",
-                    "url": "https://finance.yahoo.com/quote/600060.SS/history/"
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/301550.SZ"
                   }
                 ]
               }
@@ -1133,42 +1309,42 @@
               "code": "688017",
               "name": "绿的谐波",
               "sourceGroup": "行动优先级Top 5",
-              "rank": 3,
+              "rank": 2,
               "sourceState": "事件待核",
               "technicalScore": 79,
               "confirmationScore": 18,
               "eventScore": null,
               "eventGrade": null,
               "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top 5第3位：技术79分。原状态：事件待核；量能、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
+              "reason": "行动优先级Top 5第2位：技术79分。原状态：事件待核；量能、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
-                "date": "2026-12-25",
-                "close": "324.90",
-                "change": "-2.61%",
-                "marketCapYi": "595.64",
-                "ytd": "+69.22%",
-                "return20d": "+24.01%",
+                "date": "2026-12-28",
+                "close": "323.37",
+                "change": "-0.47%",
+                "marketCapYi": "592.83",
+                "ytd": "+68.42%",
+                "return20d": "+4.31%",
                 "ytdBaseline": 192,
                 "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 262,
-                "return20dBaselineDate": "2026-11-27",
+                "return20dBaseline": 310,
+                "return20dBaselineDate": "2026-11-30",
                 "sources": [
                   {
-                    "label": "盘后行情及市值",
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "总市值或股本来源",
                     "url": "https://data.eastmoney.com/gzfx/detail/688017.html"
                   },
                   {
-                    "label": "市值/成交交叉核对",
-                    "url": "https://www.aitougu.com/stock/sh/688017"
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/688017.SS/history/"
                   },
                   {
-                    "label": "上年末调整收盘",
-                    "url": "https://finance-nimbus-production.finance.yahoo.com/quote/688017.SS/history/"
-                  },
-                  {
-                    "label": "20交易日前收盘",
-                    "url": "https://finance-nimbus-production.finance.yahoo.com/quote/688017.SS/history/"
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/688017.SH"
                   }
                 ]
               }
@@ -1177,93 +1353,136 @@
               "code": "300866",
               "name": "安克创新",
               "sourceGroup": "行动优先级Top 5",
-              "rank": 4,
+              "rank": 3,
               "sourceState": "事件待核",
               "technicalScore": 75,
               "confirmationScore": 11,
               "eventScore": null,
               "eventGrade": null,
-              "sourceNote": "量能未通过",
-              "reason": "行动优先级Top 5第4位：技术75分。原状态：事件待核；量能未通过。仅供研究观察，不是可执行买入信号。",
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top 5第3位：技术75分。原状态：事件待核；量能、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
-                "date": "2026-12-25",
-                "close": "130.01",
-                "change": "-0.70%",
-                "marketCapYi": "766.32",
-                "ytd": "+15.98%",
-                "return20d": "+16.86%",
+                "date": "2026-12-28",
+                "close": "125.00",
+                "change": "-3.85%",
+                "marketCapYi": "736.79",
+                "ytd": "+11.51%",
+                "return20d": "+8.10%",
                 "ytdBaseline": 112.1,
                 "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 111.25,
-                "return20dBaselineDate": "2026-11-27",
+                "return20dBaseline": 115.63,
+                "return20dBaselineDate": "2026-11-30",
                 "sources": [
                   {
-                    "label": "盘后行情及市值",
-                    "url": "https://a.zz123.com/stock-analysis/300866.SZ"
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
                   },
                   {
-                    "label": "市值/成交交叉核对",
-                    "url": "https://www.laocaifu.com/stock/300866/"
+                    "label": "总市值或股本来源",
+                    "url": "https://guyundao.com/stocks/300866/"
                   },
                   {
-                    "label": "上年末调整收盘",
+                    "label": "历史基准价",
                     "url": "https://finance.yahoo.com/quote/300866.SZ/history/"
                   },
                   {
-                    "label": "20交易日前收盘",
-                    "url": "https://finance.yahoo.com/quote/300866.SZ/history/"
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/300866.SZ"
                   }
                 ]
               }
             },
             {
-              "code": "920522",
-              "name": "纳科诺尔",
+              "code": "600060",
+              "name": "海信视像",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 4,
+              "sourceState": "事件待核",
+              "technicalScore": 75,
+              "confirmationScore": 10,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top 5第4位：技术75分。原状态：事件待核；量能、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-28",
+                "close": "30.75",
+                "change": "-0.32%",
+                "marketCapYi": "401.28",
+                "ytd": "+31.30%",
+                "return20d": "+12.93%",
+                "ytdBaseline": 23.42,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 27.23,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "总市值或股本来源",
+                    "url": "https://quoteimg.cfi.cn/quote_600060.html"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/600060.SS/history/"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/600060.SH"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://vip.stock.finance.sina.com.cn/corp/go.php/vCI_StockStructurePicture/stockid/600060/alertdate/20260910.phtml"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603728",
+              "name": "鸣志电器",
               "sourceGroup": "行动优先级Top 5",
               "rank": 5,
               "sourceState": "事件待核",
-              "technicalScore": 71,
+              "technicalScore": 74,
               "confirmationScore": 17,
               "eventScore": null,
               "eventGrade": null,
-              "sourceNote": "趋势、时机未通过；无买点信号",
-              "reason": "行动优先级Top 5第5位：技术71分。原状态：事件待核；趋势、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top 5第5位：技术74分。原状态：事件待核；量能、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
-                "date": "2026-12-25",
-                "close": "17.90",
-                "change": "+8.16%",
-                "marketCapYi": "39.28",
-                "ytd": "-58.91%",
-                "return20d": "+18.70%",
-                "ytdBaseline": 43.56428571428572,
+                "date": "2026-12-28",
+                "close": "64.65",
+                "change": "-0.09%",
+                "marketCapYi": "270.81",
+                "ytd": "-10.61%",
+                "return20d": "+14.97%",
+                "ytdBaseline": 72.32,
                 "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 15.08,
-                "return20dBaselineDate": "2026-11-27",
+                "return20dBaseline": 56.23,
+                "return20dBaselineDate": "2026-11-30",
                 "sources": [
                   {
-                    "label": "盘后行情及市值",
-                    "url": "https://www.yyqyx.com/s/920522.BJ"
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
                   },
                   {
-                    "label": "市值/成交交叉核对",
-                    "url": "https://www.dpyi.com/stocks/920522.html"
+                    "label": "总市值或股本来源",
+                    "url": "https://xueqiu.com/S/sh603728"
                   },
                   {
-                    "label": "上年末原始收盘",
-                    "url": "https://www.nbd.com.cn/articles/2025-12-31/4204231.html"
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/603728.SS/history/"
                   },
                   {
-                    "label": "20交易日前收盘",
-                    "url": "https://www.laocaifu.com/stock/920522/"
-                  },
-                  {
-                    "label": "2026已实施权益分派（10转4派1）",
-                    "url": "https://static.cninfo.com.cn/finalpage/2026-06-16/1225373464.PDF#page=1"
+                    "label": "历史基准价",
+                    "url": "https://www.yyqyx.com/s/603728.SH"
                   }
-                ],
-                "ytdNote": "上年末原始收盘61.09，按2026-05-28已实施每10股转增4股派1元现金复权估算。"
+                ]
               }
             },
             {
@@ -1272,40 +1491,40 @@
               "sourceGroup": "双榜共振名单",
               "rank": null,
               "sourceState": "纪律暂缓/回避",
-              "technicalScore": 81,
+              "technicalScore": 83,
               "confirmationScore": 20,
               "eventScore": 64,
               "eventGrade": "A",
-              "sourceNote": "国产AI板块C级回避；量能、时机未通过；无买点信号",
-              "reason": "双榜共振名单：技术81分，事件A级64分。原状态：纪律暂缓/回避；国产AI板块C级回避；量能、时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
+              "sourceNote": "国产AI板块C级回避；时机未通过；无买点信号",
+              "reason": "双榜共振名单：技术83分，事件A级64分。原状态：纪律暂缓/回避；国产AI板块C级回避；时机未通过；无买点信号。仅供研究观察，不是可执行买入信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
-                "date": "2026-12-25",
-                "close": "19.21",
-                "change": "+0.52%",
-                "marketCapYi": "475.81",
-                "ytd": "+91.72%",
-                "return20d": "+23.14%",
+                "date": "2026-12-28",
+                "close": "19.45",
+                "change": "+1.25%",
+                "marketCapYi": "481.75",
+                "ytd": "+94.11%",
+                "return20d": "+21.33%",
                 "ytdBaseline": 10.02,
                 "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 15.6,
-                "return20dBaselineDate": "2026-11-27",
+                "return20dBaseline": 16.03,
+                "return20dBaselineDate": "2026-11-30",
                 "sources": [
                   {
-                    "label": "盘后行情及市值",
-                    "url": "https://guyundao.com/stocks/300017/"
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
                   },
                   {
-                    "label": "市值/成交交叉核对",
+                    "label": "总市值或股本来源",
+                    "url": "https://xueqiu.com/S/SZ300017/time?page=66"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/300017.SZ/history/"
+                  },
+                  {
+                    "label": "历史基准价",
                     "url": "https://www.yyqyx.com/s/300017.SZ"
-                  },
-                  {
-                    "label": "上年末调整收盘",
-                    "url": "https://finance.yahoo.com/quote/300017.SZ/history/"
-                  },
-                  {
-                    "label": "20交易日前收盘",
-                    "url": "https://finance.yahoo.com/quote/300017.SZ/history/"
                   }
                 ]
               }
@@ -1321,6 +1540,134 @@
       "strategy": "短线研究 · 每日三只（复选/正式原单区分）",
       "kind": "daily-three",
       "records": [
+        {
+          "date": "2026-12-28",
+          "sourceUpdated": "2026-12-28 16:32",
+          "title": "12月28日正式推荐3只（研究模拟记录）",
+          "sourceVersion": "formal",
+          "items": [
+            {
+              "code": "002896",
+              "name": "中大力德",
+              "industry": "机械设备",
+              "theme": "机器人",
+              "sourceGroup": "每日三只 · 正式原单",
+              "rank": 1,
+              "sourceState": "正式名单（研究模拟）",
+              "signal": "首次回踩10日线",
+              "ma": 59.66,
+              "low": 58.6,
+              "reason": "机器人方向，首次回踩10日线；源站称减速器涨价及业务增量待核。",
+              "reasonType": "来源正式入选逻辑摘要",
+              "market": {
+                "date": "2026-12-28",
+                "close": "59.66",
+                "change": "-2.61%",
+                "marketCapYi": "117.25",
+                "ytd": "-33.12%",
+                "return20d": "+0.17%",
+                "ytdBaseline": 89.21,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 59.56,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://research.zz-research.com/short/#p=gZRAY7jnMRPp6Cm1sbq7xEKsYi1M15IjWsxyM8HENOF"
+                  },
+                  {
+                    "label": "总市值或股本来源",
+                    "url": "https://guchacha.com/ashare/002896"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/002896.SZ/history/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002987",
+              "name": "京北方",
+              "industry": "计算机",
+              "theme": "数字金融",
+              "sourceGroup": "每日三只 · 正式原单",
+              "rank": 2,
+              "sourceState": "正式名单（研究模拟）",
+              "signal": "首次回踩5日线",
+              "ma": 12.16,
+              "low": 12.13,
+              "reason": "数字金融主题，首次回踩5日线；银行信息系统安全升级的项目需求尚待核实，源标注追高风险。",
+              "reasonType": "来源正式入选逻辑摘要",
+              "market": {
+                "date": "2026-12-28",
+                "close": "12.24",
+                "change": "-1.77%",
+                "marketCapYi": "127.35",
+                "ytd": "-30.65%",
+                "return20d": "+25.80%",
+                "ytdBaseline": 17.65,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 9.73,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://research.zz-research.com/short/#p=gZRAY7jnMRPp6Cm1sbq7xEKsYi1M15IjWsxyM8HENOF"
+                  },
+                  {
+                    "label": "总市值或股本来源",
+                    "url": "https://money.finance.sina.com.cn/corp/go.php/vCI_StockStructure/stockid/002987.phtml"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/002987.SZ/history/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600012",
+              "name": "皖通高速",
+              "industry": "交通运输",
+              "theme": "港口航运",
+              "sourceGroup": "每日三只 · 正式原单",
+              "rank": 3,
+              "sourceState": "正式名单（研究模拟）",
+              "signal": "首次回踩5日线",
+              "ma": 18.2,
+              "low": 18.13,
+              "reason": "港口航运主题，首次回踩5日线；源站注明该主题对公司的具体影响尚未核实。",
+              "reasonType": "来源正式入选逻辑摘要",
+              "market": {
+                "date": "2026-12-28",
+                "close": "18.30",
+                "change": "-1.35%",
+                "marketCapYi": "312.67",
+                "ytd": "+28.15%",
+                "return20d": "+5.42%",
+                "ytdBaseline": 14.28,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 17.36,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://research.zz-research.com/short/#p=gZRAY7jnMRPp6Cm1sbq7xEKsYi1M15IjWsxyM8HENOF"
+                  },
+                  {
+                    "label": "总市值或股本来源",
+                    "url": "https://tw.stock.yahoo.com/quote/600012.SS"
+                  },
+                  {
+                    "label": "历史基准价",
+                    "url": "https://finance.yahoo.com/quote/600012.SS/history/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-25",
           "sourceUpdated": "2026-12-28 14:34",
