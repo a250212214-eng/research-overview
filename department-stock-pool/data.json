@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28 14:36",
+  "updatedAt": "2026-12-28 18:37",
   "managers": [
     {
       "id": "fang-dan",
@@ -1434,6 +1434,154 @@
                   {
                     "label": "2026年前复权年内涨幅及近期表现",
                     "url": "https://www.yyqyx.com/s/601083.SH"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wang-jing",
+      "name": "王璟",
+      "source": "https://jing0413.github.io/golden-channel-tracker/",
+      "strategy": "黄金通道2.0 · 每日新增入选股（20交易日跟踪）",
+      "kind": "golden-channel",
+      "records": [
+        {
+          "date": "2026-12-25",
+          "sourceUpdated": "2026-12-27 20:59:43",
+          "title": "最新入选日4只，入选表示开始观察；源行情截至12月25日",
+          "items": [
+            {
+              "code": "002969",
+              "name": "嘉美包装",
+              "symbol": "002969.SZ",
+              "sourceStatus": "tracking",
+              "sourceClose": "11.15",
+              "sourceChange": "+6.29%",
+              "reason": "来源黄金通道2.0 筛选入选，开始20个交易日收盘表现观察；源站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-25",
+                "close": "11.15",
+                "change": "+6.29%",
+                "marketCapYi": "122.48",
+                "ytd": "-11.40%",
+                "return20d": "+34.66%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "ytdNote": "源行情页明确标注2026年前复权年内累计涨幅；上年末为基准。",
+                "sources": [
+                  {
+                    "label": "原站入选日收盘/涨跌",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "12月25日市值及年内、20交易日涨幅",
+                    "url": "https://www.yyqyx.com/s/002969.SZ"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600234",
+              "name": "科新发展",
+              "symbol": "600234.SH",
+              "sourceStatus": "tracking",
+              "sourceClose": "16.10",
+              "sourceChange": "-10.01%",
+              "reason": "来源黄金通道2.0 筛选入选，开始20个交易日收盘表现观察；源站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-25",
+                "close": "16.10",
+                "change": "-10.01%",
+                "marketCapYi": "42.27",
+                "ytd": "+25.29%",
+                "return20d": "+6.91%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "ytdNote": "源行情页明确标注2026年前复权年内累计涨幅；上年末为基准。",
+                "sources": [
+                  {
+                    "label": "原站入选日收盘/涨跌",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "12月25日市值及年内、20交易日涨幅",
+                    "url": "https://www.yyqyx.com/s/600234.SH"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002245",
+              "name": "蔚蓝锂芯",
+              "symbol": "002245.SZ",
+              "sourceStatus": "tracking",
+              "sourceClose": "10.90",
+              "sourceChange": "+0.74%",
+              "reason": "来源黄金通道2.0 筛选入选，开始20个交易日收盘表现观察；源站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-25",
+                "close": "10.90",
+                "change": "+0.74%",
+                "marketCapYi": "186.41",
+                "ytd": "-9.01%",
+                "return20d": "+9.77%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "ytdNote": "源行情页明确标注2026年前复权年内累计涨幅；上年末为基准。",
+                "sources": [
+                  {
+                    "label": "原站入选日收盘/涨跌",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "12月25日市值及年内、20交易日涨幅",
+                    "url": "https://www.yyqyx.com/s/002245.SZ"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603713",
+              "name": "密尔克卫",
+              "symbol": "603713.SH",
+              "sourceStatus": "tracking",
+              "sourceClose": "72.94",
+              "sourceChange": "+1.02%",
+              "reason": "来源黄金通道2.0 筛选入选，开始20个交易日收盘表现观察；源站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-25",
+                "close": "72.94",
+                "change": "+1.02%",
+                "marketCapYi": "126.95",
+                "ytd": "+33.24%",
+                "return20d": "+12.68%",
+                "ytdBaseline": null,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "ytdNote": "源行情页明确标注2026年前复权年内累计涨幅；上年末为基准。",
+                "sources": [
+                  {
+                    "label": "原站入选日收盘/涨跌",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "12月25日市值及年内、20交易日涨幅",
+                    "url": "https://www.yyqyx.com/s/603713.SH"
                   }
                 ]
               }
