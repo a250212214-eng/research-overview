@@ -390,6 +390,7 @@ a { color:inherit; }
 @media(max-width:640px){.health-bottom{margin-top:20px}.design-preview-link a{width:100%;justify-content:center}}
 </style>
 
+<link rel="stylesheet" href="us-economy/report.css?v=1">
 </head>
 
 <body>
@@ -481,7 +482,7 @@ a { color:inherit; }
 
           <a class="ncard" href="attribution.html"><div class="ic">🔍</div><div class="t">异动归因</div><div class="s">星球库±5天 + 财经新闻±3天</div></a>
 
-          <a class="ncard" href="#/stock/test"><div class="ic">🧪</div><div class="t">测试</div></a>
+          <a class="ncard" href="#/stock/us-economy"><div class="ic">🇺🇸</div><div class="t">美国经济每日简报</div><div class="s">宏观 · 美联储 · 就业 · 市场</div></a>
 
         </div>
 
@@ -499,12 +500,16 @@ a { color:inherit; }
 
 
 
-    <!-- 测试 · 空白模块 -->
+    <!-- 美国经济每日简报 · 小白自动归档 -->
 
-    <section class="sec" id="sec-test">
-
-      <div class="box"><h3>测试</h3></div>
-
+    <section class="sec" id="sec-us-economy">
+      <div class="box">
+        <h3>🇺🇸 美国经济每日简报 <span id="usEconomyCount" style="font-weight:400;font-size:12px;color:var(--muted)">按日归档</span></h3>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:12px">每天更新 · 约10分钟阅读 · 宏观经济、美联储、就业、市场与政策</p>
+        <p id="usEconomyStatus" role="status">正在读取简报目录…</p>
+        <div id="usEconomyList"></div>
+        <button id="usEconomyRetry" type="button" hidden>重新读取目录</button>
+      </div>
     </section>
 
 
@@ -679,7 +684,7 @@ var TITLES = {
 
   'stock':'股票研究', 'daily':'每日日报', 
 
-  'brief':'每日10分钟', 'test':'测试', 'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'team':'部门管理'
+  'brief':'每日10分钟', 'us-economy':'美国经济每日简报', 'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'team':'部门管理'
 
 };
 
@@ -694,6 +699,7 @@ function router(){
   var parts = h.split('/');
 
   var cat = parts[0]; var sub = parts[1] || '';
+  if (cat === 'stock' && sub === 'test') sub = 'us-economy';
 
   var secId = 'sec-' + (sub || cat);
 
@@ -779,7 +785,8 @@ function filterDaily(v){
 
 </script>
 
-<script src="overview-health.js?v=20261228-monitor-fallback" onerror="document.getElementById('healthText').textContent='监控脚本加载失败，请刷新重试'"></script></body>
+<script src="overview-health.js?v=20261228-monitor-fallback" onerror="document.getElementById('healthText').textContent='监控脚本加载失败，请刷新重试'"></script>
+<script src="us-economy/archive.js?v=1" defer></script></body>
 
 </html>
 
