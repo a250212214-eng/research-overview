@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28 13:49",
+  "updatedAt": "2026-12-28 13:59",
   "managers": [
     {
       "id": "fang-dan",
@@ -879,6 +879,152 @@
               },
               "reason": "来源策略命中：单日量为昨量 4.98 倍；今低 26.51 元回踩MA10 26.68 元，收盘 27.06 元不低于MA10。",
               "reasonType": "源策略命中说明"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shao-fangrui",
+      "name": "邵方锐",
+      "source": "https://stock-data-tracker.app.workbuddy.host/?sharecode=YHAHRPUPXP",
+      "screenPage": "https://stock-data-tracker.app.workbuddy.host/screen.html",
+      "strategy": "个股筛选 · 60日箱体＋连续放量突破",
+      "kind": "box-breakout",
+      "records": [
+        {
+          "date": "2026-12-25",
+          "sourceUpdated": "2026-12-27 21:58:34",
+          "title": "基准日12月25日 · 筛选入池3只",
+          "items": [
+            {
+              "code": "002078",
+              "name": "太阳纸业",
+              "industry": "造纸",
+              "trackingIndustry": "轻工制造（AI眼镜）·待确认",
+              "boxRange": "12.46–14.57",
+              "boxAmplitude": "16.9%",
+              "boxTests": "2/1",
+              "breakoutDate": "2026-12-24",
+              "breakoutDays": 2,
+              "breakoutPct": "+2.88%",
+              "volumeMultiple": "2.13",
+              "close": "14.99",
+              "change": "+1.56%",
+              "reason": "来源策略命中：造纸，60日箱体振幅16.9%（12.46–14.57元）；连续站上箱体上沿2日，突破+2.88%，突破期均量为箱体期2.13倍。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-25",
+                "close": "14.99",
+                "change": "+1.56%",
+                "marketCapYi": "427.84",
+                "ytd": "-2.60%",
+                "return20d": "+10.06%",
+                "ytdBaseline": 15.39,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/002078/"
+                  },
+                  {
+                    "label": "市值",
+                    "url": "https://aitougu.com/stock/sz/002078"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/002078.SZ/history/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603298",
+              "name": "杭叉集团",
+              "industry": "工程机械",
+              "trackingIndustry": "机械·待确认",
+              "boxRange": "20.67–26.75",
+              "boxAmplitude": "29.4%",
+              "boxTests": "1/1",
+              "breakoutDate": "2026-12-23",
+              "breakoutDays": 3,
+              "breakoutPct": "+4.22%",
+              "volumeMultiple": "2.47",
+              "close": "27.88",
+              "change": "-3.60%",
+              "reason": "来源策略命中：工程机械，60日箱体振幅29.4%（20.67–26.75元）；连续站上箱体上沿3日，突破+4.22%，突破期均量为箱体期2.47倍。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-25",
+                "close": "27.88",
+                "change": "-3.60%",
+                "marketCapYi": "365.18",
+                "ytd": "+7.56%",
+                "return20d": "+22.82%",
+                "ytdBaseline": 25.92,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 22.7,
+                "return20dBaselineDate": "2026-11-27",
+                "sources": [
+                  {
+                    "label": "盘后行情与市值",
+                    "url": "https://www.lixinger.com/equity/company/detail/sh/603298/603298/fundamental/valuation/ev-ebitda-r"
+                  },
+                  {
+                    "label": "20日前调整收盘",
+                    "url": "https://hk.investing.com/equities/hangcha-group-co-ltd-historical-data"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/603298.SS/history/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600761",
+              "name": "安徽合力",
+              "industry": "工程机械",
+              "trackingIndustry": "机械·待确认",
+              "boxRange": "13.77–16.21",
+              "boxAmplitude": "17.7%",
+              "boxTests": "2/2",
+              "breakoutDate": "2026-12-23",
+              "breakoutDays": 3,
+              "breakoutPct": "+4.07%",
+              "volumeMultiple": "1.82",
+              "close": "16.87",
+              "change": "-0.41%",
+              "reason": "来源策略命中：工程机械，60日箱体振幅17.7%（13.77–16.21元）；连续站上箱体上沿3日，突破+4.07%，突破期均量为箱体期1.82倍。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-25",
+                "close": "16.87",
+                "change": "-0.41%",
+                "marketCapYi": "150.26",
+                "ytd": "-16.36%",
+                "return20d": "+16.59%",
+                "ytdBaseline": 20.17,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": null,
+                "return20dBaselineDate": null,
+                "sources": [
+                  {
+                    "label": "行情及20日涨幅",
+                    "url": "https://www.laocaifu.com/stock/600761/"
+                  },
+                  {
+                    "label": "市值",
+                    "url": "https://a.zz123.com/stock-analysis/600761.SH"
+                  },
+                  {
+                    "label": "年末复权收盘",
+                    "url": "https://finance.yahoo.com/quote/600761.SS/history/"
+                  }
+                ]
+              }
             }
           ]
         }
