@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>行业研究档案 · 研究总览</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1c2534;--muted:#68758a;--line:#dfe5ee;--blue:#2f6bd8;--green:#16845b;--amber:#a86b08}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1440px;margin:auto;padding:24px 20px 60px}.back{color:var(--blue);text-decoration:none}.hero{margin:18px 0 22px}.hero h1{font-size:29px;margin:0 0 6px}.sub{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}.stat,.panel,.detail{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px}.num{font-size:27px;font-weight:800}.stat small{display:block;color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(260px,360px) minmax(0,1fr);gap:16px;align-items:start}.panel h2,.detail h2{font-size:17px;margin:0 0 12px}.tools{display:flex;gap:8px;margin-bottom:12px}.tools input{width:100%;min-width:0;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font:inherit;background:#fff}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.chip{border:1px solid var(--line);background:#fff;color:var(--muted);padding:5px 9px;border-radius:18px;cursor:pointer;font-size:12px}.chip.on{background:#e8f0fd;border-color:#9db9ee;color:#214f9b}
+.industry-list{max-height:72vh;overflow:auto;padding-right:3px}.group{margin:10px 0 14px}.group-title{font-weight:750;padding:8px 9px;background:#f0f3f9;border-radius:8px;display:flex;justify-content:space-between}.item{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid #eef1f5;cursor:pointer;border-radius:7px}.item:hover{background:#f6f8fc}.item.active{background:#eaf1ff;color:#174a9a;font-weight:700}.count{font-size:11px;color:#7a8798;white-space:nowrap}
+.detail{min-height:520px}.detail-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}.tag{font-size:11px;color:#8a5a08;background:#fff5df;border:1px solid #f0d89d;padding:3px 8px;border-radius:14px}.crumb{font-size:12px;color:var(--muted);margin-bottom:5px}.empty{border:1px dashed #cbd5e1;background:#f8fafc;padding:16px;border-radius:10px;color:var(--muted)}
+.sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.section{border:1px solid var(--line);border-radius:10px;padding:13px}.section h3{font-size:13px;margin:0 0 7px}.section p{margin:0;color:var(--muted);font-size:12px}.wide{grid-column:1/-1}
+.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:15px}.links a{color:var(--blue);text-decoration:none}
+.note{font-size:12px;color:var(--muted);margin-top:14px;line-height:1.7}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.industry-list{max-height:45vh}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.sections{grid-template-columns:1fr}.wide{grid-column:auto}}
+</style>
+</head>
+<body><main class="wrap">
+<a class="back" href="index.html">← 返回研究总览</a>
+<header class="hero"><h1>行业研究档案</h1><div class="sub">申万2021版行业分类 · 一级行业汇总 · 二级行业独立建档</div></header>
+<div class="stats">
+ <div class="stat"><div class="num" id="l1n">—</div><small>一级行业</small></div>
+ <div class="stat"><div class="num" id="l2n">—</div><small>二级行业档案</small></div>
+ <div class="stat"><div class="num">0</div><small>人工确认拐点事件（初始）</small></div>
+ <div class="stat"><div class="num">待导入</div><small>慧博历史证据归档</small></div>
+</div>
+<div class="layout">
+ <section class="panel">
+  <h2>行业目录</h2>
+  <div class="tools"><input id="q" placeholder="搜索一级行业、二级行业…"></div>
+  <div class="filters" id="filters"></div>
+  <div class="industry-list" id="list">正在加载申万行业分类…</div>
+ </section>
+ <section class="detail" id="detail">
+  <div class="empty">请选择左侧一个二级行业，查看或建立它的研究档案。</div>
+ </section>
+</div>
+<p class="note">分类依据：用户提供的《申万行业分类一二级.xlsx》，申万2021版。当前版本先建立完整的行业档案目录和标准字段，不把慧博研报条数直接当作景气度，也不把AI候选判断标记为人工确认拐点。下一步将按行业匹配慧博记录、核验股票关联，并逐步补齐研究结论。</p>
+</main>
+<script>
+let taxonomy=null, selected=null, filter='全部';
+const $=id=>document.getElementById(id);
+function renderFilters(){
+ const names=['全部',...taxonomy.level1];
+ $('filters').innerHTML=names.map(n=>'<button class="chip '+(filter===n?'on':'')+'" data-name="'+n+'">'+n+'</button>').join('');
+ $('filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{filter=b.dataset.name;renderFilters();renderList();});
+}
+function renderList(){
+ const q=$('q').value.trim().toLowerCase();
+ const groups=taxonomy.level1.map(l1=>({l1,items:taxonomy.industries.filter(x=>x.level1===l1&&(!q||(x.level1+x.level2).toLowerCase().includes(q)))})).filter(g=>g.items.length&&(filter==='全部'||filter===g.l1));
+ $('list').innerHTML=groups.length?groups.map(g=>'<div class="group"><div class="group-title"><span>'+g.l1+'</span><span class="count">'+g.items.length+' 个二级行业</span></div>'+g.items.map(x=>'<div class="item '+(selected===x.id?'active':'')+'" data-id="'+x.id+'"><span>'+x.level2+'</span><span class="count">档案待完善</span></div>').join('')+'</div>').join(''):'<div class="empty">没有匹配的行业。</div>';
+ $('list').querySelectorAll('.item').forEach(el=>el.onclick=()=>{selected=el.dataset.id;renderList();renderDetail();});
+}
+function renderDetail(){
+ const x=taxonomy.industries.find(z=>z.id===selected);if(!x)return;
+ $('detail').innerHTML='<div class="detail-head"><div><div class="crumb">'+x.level1+' / 申万二级行业</div><h2 style="font-size:24px;margin:0">'+x.level2+'</h2></div><span class="tag">档案初始化 · 待研究</span></div>'+
+ '<div class="sections">'+
+ '<div class="section"><h3>一、行业基本情况</h3><p>待补充：产业链位置、主要产品、商业模式、行业边界。</p></div>'+
+ '<div class="section"><h3>二、供需与竞争格局</h3><p>待补充：需求驱动、供给能力、产能、库存、竞争格局。</p></div>'+
+ '<div class="section"><h3>三、价格与盈利</h3><p>待补充：核心产品价格、原材料成本、价差、毛利率及行业盈利。</p></div>'+
+ '<div class="section"><h3>四、政策与技术</h3><p>待补充：产业政策、技术路线、国产替代、海外市场变化。</p></div>'+
+ '<div class="section"><h3>五、行业拐点事件</h3><p>当前没有人工确认的拐点事件。后续AI发现候选信号后，按独立事件持续记录。</p></div>'+
+ '<div class="section"><h3>六、关联上市公司</h3><p>待按申万证券分类表建立标准归属，并补充直接受益、间接受益及主题关联。</p></div>'+
+ '<div class="section wide"><h3>七、持续跟踪与验证条件</h3><p>待补充：核心跟踪指标、下一步验证事项、逻辑强化条件、逻辑失效条件。</p></div>'+
+ '<div class="section wide"><h3>八、慧博证据记录</h3><p>历史慧博研报尚未完成行业映射和重复项核验。导入后保留报告日期、机构、标题、摘要、原始页面及股票关联。</p></div>'+
+ '</div><div class="links"><a href="hibor.html">查看慧博监控 →</a><a href="industry-research/sw2021-taxonomy.json">查看申万分类数据 →</a></div>'+
+ '<p class="note">档案ID：'+x.id+'。行业分类严格采用申万2021版；研究主题标签可在后续扩展，但不会替换申万分类。</p>';
+}
+fetch('industry-research/sw2021-taxonomy.json').then(r=>{if(!r.ok)throw new Error('分类文件加载失败');return r.json()}).then(data=>{taxonomy=data;$('l1n').textContent=data.level1_count;$('l2n').textContent=data.level2_count;renderFilters();renderList();}).catch(e=>{$('list').textContent=e.message;});
+$('q').addEventListener('input',renderList);
+</script></body></html>
