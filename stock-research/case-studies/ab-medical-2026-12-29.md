@@ -240,13 +240,13 @@
 ## 13. 相关慧博监控记录索引
 
 以下是仓库已有监控页面中的相关线索，摘要仅用于定位研报，不能替代原文：
-- [2026-12-02](../../hibor/2026-12-02.html)
-- [2026-12-09](../../hibor/2026-12-09.html)
-- [2026-12-13](../../hibor/2026-12-13.html)
-- [2026-12-14](../../hibor/2026-12-14.html)
-- [2026-12-21](../../hibor/2026-12-21.html)
-- [2026-12-23](../../hibor/2026-12-23.html)
-- [2026-12-28](../../hibor/2026-12-28.html)
+- [2026-12-02](https://a250212214-eng.github.io/research-overview/hibor/2026-12-02.html)
+- [2026-12-09](https://a250212214-eng.github.io/research-overview/hibor/2026-12-09.html)
+- [2026-12-13](https://a250212214-eng.github.io/research-overview/hibor/2026-12-13.html)
+- [2026-12-14](https://a250212214-eng.github.io/research-overview/hibor/2026-12-14.html)
+- [2026-12-21](https://a250212214-eng.github.io/research-overview/hibor/2026-12-21.html)
+- [2026-12-23](https://a250212214-eng.github.io/research-overview/hibor/2026-12-23.html)
+- [2026-12-28](https://a250212214-eng.github.io/research-overview/hibor/2026-12-28.html)
 
 ## 14. 研究状态
 
