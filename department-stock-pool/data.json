@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29 18:34",
+  "updatedAt": "2026-12-29 21:34",
   "managers": [
     {
       "id": "fang-dan",
@@ -2590,6 +2590,157 @@
       "strategy": "黄金通道2.0 · 每日新增入选股（20交易日跟踪）",
       "kind": "golden-channel",
       "records": [
+        {
+          "date": "2026-12-29",
+          "sourceUpdated": "2026-12-29 18:30:38",
+          "title": "最新入选日4只，入选表示开始观察；源行情截至12月29日",
+          "items": [
+            {
+              "code": "603113",
+              "name": "金能科技",
+              "symbol": "603113.SH",
+              "sourceStatus": "tracking",
+              "sourceClose": "4.24",
+              "sourceChange": "+0.95%",
+              "reason": "来源黄金通道2.0筛选入选，开始20个交易日收盘表现观察；原站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-29",
+                "close": "4.24",
+                "change": "+0.95%",
+                "marketCapYi": "35.98",
+                "ytd": "-30.06%",
+                "return20d": "+6.80%",
+                "ytdBaseline": 6.062,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 3.97,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603113,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/603113/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002058",
+              "name": "紫竹高科",
+              "symbol": "002058.SZ",
+              "sourceStatus": "tracking",
+              "sourceClose": "22.49",
+              "sourceChange": "-3.89%",
+              "reason": "来源黄金通道2.0筛选入选，开始20个交易日收盘表现观察；原站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-29",
+                "close": "22.49",
+                "change": "-3.89%",
+                "marketCapYi": "32.26",
+                "ytd": "-3.81%",
+                "return20d": "+14.39%",
+                "ytdBaseline": 23.38,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 19.66,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002058,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/002058/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600506",
+              "name": "统一股份",
+              "symbol": "600506.SH",
+              "sourceStatus": "tracking",
+              "sourceClose": "15.99",
+              "sourceChange": "+6.25%",
+              "reason": "来源黄金通道2.0筛选入选，开始20个交易日收盘表现观察；原站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-29",
+                "close": "15.99",
+                "change": "+6.25%",
+                "marketCapYi": "39.91",
+                "ytd": "-20.59%",
+                "return20d": "+8.26%",
+                "ytdBaseline": 20.135,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 14.77,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600506,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/600506/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603233",
+              "name": "大参林",
+              "symbol": "603233.SH",
+              "sourceStatus": "tracking",
+              "sourceClose": "23.80",
+              "sourceChange": "-0.75%",
+              "reason": "来源黄金通道2.0筛选入选，开始20个交易日收盘表现观察；原站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-29",
+                "close": "23.80",
+                "change": "-0.75%",
+                "marketCapYi": "280.90",
+                "ytd": "+42.34%",
+                "return20d": "+13.44%",
+                "ytdBaseline": 16.72,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 20.98,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603233,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/603233/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-28",
           "sourceUpdated": "2026-12-28 21:52:06",
