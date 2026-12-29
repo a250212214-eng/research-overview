@@ -3,7 +3,7 @@
 - 版本：2.0
 - 生效日期：2026-12-29
 - 适用触发语：用户说“用框架分析某个行业和股票”“按之前的框架研究”或同义表达时，默认执行本规范。
-- 参考样板：`industry-research/case-studies/pig-cycle-2026-12-29.md`、`industry-research/case-studies/ab-medical-2026-12-29.md`。
+- 参考样板：`industry-research/case-studies/pig-cycle-2026-12-29.md`、`stock-research/case-studies/ab-medical-2026-12-29.md`。
 - 重要说明：四角色是四种相互制衡的研究职责，不应假称为四个独立AI实例。若实际由同一个模型依次执行，必须如实披露。
 
 ## 一、总原则
