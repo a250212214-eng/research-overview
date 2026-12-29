@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28 21:32",
+  "updatedAt": "2026-12-29 18:34",
   "managers": [
     {
       "id": "fang-dan",
@@ -9,6 +9,121 @@
       "strategy": "每日推荐 · 正式推荐（A+B）",
       "kind": "recommendation",
       "records": [
+        {
+          "date": "2026-12-29",
+          "sourceUpdated": "2026-12-29 07:11",
+          "title": "2026-12-29 每日荐股池（第14期）",
+          "items": [
+            {
+              "code": "300017",
+              "name": "网宿科技",
+              "group": "模式A · 业绩底仓",
+              "theme": "①AI安全·订阅式边缘安全",
+              "status": "🔵今日入选",
+              "price": "19.45",
+              "reason": "AI安全订阅业务；源池评分43/S，银行网络安全预算增长及二次复核需求是其研究线索。",
+              "reasonType": "原推荐逻辑摘要",
+              "market": {
+                "date": "2026-12-29",
+                "close": "19.25",
+                "change": "-1.03%",
+                "marketCapYi": "476.80",
+                "ytd": "+94.05%",
+                "return20d": "+17.74%",
+                "ytdBaseline": 9.92,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 16.35,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://adoradan.github.io/profit-gap-dashboard/"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300017,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/300017/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "300450",
+              "name": "先导智能",
+              "group": "模式A · 业绩底仓",
+              "theme": "②固态电池·整线/等静压中军",
+              "status": "🔵延续入选",
+              "price": "29.8",
+              "reason": "固态电池整线设备；源池评分39.5/S，前三季度归母净利润15.88亿元、第三季度同比增长41.7%，卖方盈利预测为来源判断。",
+              "reasonType": "原推荐逻辑摘要",
+              "market": {
+                "date": "2026-12-29",
+                "close": "28.95",
+                "change": "-2.85%",
+                "marketCapYi": "484.69",
+                "ytd": "-41.74%",
+                "return20d": "+2.99%",
+                "ytdBaseline": 49.695,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 28.11,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://adoradan.github.io/profit-gap-dashboard/"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300450,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/300450/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "601958",
+              "name": "金钼股份",
+              "group": "模式A · 业绩底仓",
+              "theme": "③红利资源·钼缺口低估值（机动席）",
+              "status": "🔵延续入选",
+              "price": "17.14",
+              "reason": "钼资源方向；源池评分36.8/A，来源关注钼供应缺口、产能增长预期和财务状况。",
+              "reasonType": "原推荐逻辑摘要",
+              "market": {
+                "date": "2026-12-29",
+                "close": "17.35",
+                "change": "+1.23%",
+                "marketCapYi": "559.82",
+                "ytd": "+14.30%",
+                "return20d": "+5.86%",
+                "ytdBaseline": 15.18,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 16.39,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://adoradan.github.io/profit-gap-dashboard/"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601958,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/601958/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-28",
           "sourceUpdated": "2026-12-28 07:15",
@@ -133,6 +248,198 @@
       "strategy": "单日放量＋回踩10日均线 · 放量倍数前5",
       "kind": "volume-ma10",
       "records": [
+        {
+          "date": "2026-12-29",
+          "sourceUpdated": "2026-12-29 15:37",
+          "matchedCount": 11,
+          "items": [
+            {
+              "code": "603050",
+              "name": "科林电气",
+              "close": "14.32",
+              "change": "+4.68%",
+              "low": "13.61",
+              "ma10": "13.74",
+              "volumeMultiple": "2.82",
+              "reason": "来源策略命中：单日量为昨量2.82倍；今低13.61元回踩MA10 13.74元，收盘14.32元不低于MA10。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-29",
+                "close": "14.32",
+                "change": "+4.68%",
+                "marketCapYi": "57.76",
+                "ytd": "-19.65%",
+                "return20d": "+12.05%",
+                "ytdBaseline": 17.822,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 12.78,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603050,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/603050/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "301398",
+              "name": "星源卓镁",
+              "close": "52.99",
+              "change": "+12.51%",
+              "low": "46.60",
+              "ma10": "47.55",
+              "volumeMultiple": "2.58",
+              "reason": "来源策略命中：单日量为昨量2.58倍；今低46.60元回踩MA10 47.55元，收盘52.99元不低于MA10。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-29",
+                "close": "52.99",
+                "change": "+12.51%",
+                "marketCapYi": "59.35",
+                "ytd": "-1.85%",
+                "return20d": "+21.51%",
+                "ytdBaseline": 53.99,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 43.61,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz301398,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/301398/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002753",
+              "name": "永东股份",
+              "close": "6.51",
+              "change": "+4.83%",
+              "low": "6.12",
+              "ma10": "6.15",
+              "volumeMultiple": "2.38",
+              "reason": "来源策略命中：单日量为昨量2.38倍；今低6.12元回踩MA10 6.15元，收盘6.51元不低于MA10。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-29",
+                "close": "6.51",
+                "change": "+4.83%",
+                "marketCapYi": "27.91",
+                "ytd": "-8.12%",
+                "return20d": "+14.61%",
+                "ytdBaseline": 7.085,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 5.68,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002753,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/002753/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603927",
+              "name": "中科软",
+              "close": "14.84",
+              "change": "+6.00%",
+              "low": "13.98",
+              "ma10": "14.06",
+              "volumeMultiple": "2.35",
+              "reason": "来源策略命中：单日量为昨量2.35倍；今低13.98元回踩MA10 14.06元，收盘14.84元不低于MA10。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-29",
+                "close": "14.84",
+                "change": "+6.00%",
+                "marketCapYi": "123.33",
+                "ytd": "-21.02%",
+                "return20d": "+15.13%",
+                "ytdBaseline": 18.79,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 12.89,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603927,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/603927/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603809",
+              "name": "豪能股份",
+              "close": "11.23",
+              "change": "+9.56%",
+              "low": "10.04",
+              "ma10": "10.15",
+              "volumeMultiple": "2.20",
+              "reason": "来源策略命中：单日量为昨量2.20倍；今低10.04元回踩MA10 10.15元，收盘11.23元不低于MA10。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-29",
+                "close": "11.23",
+                "change": "+9.56%",
+                "marketCapYi": "103.35",
+                "ytd": "-20.92%",
+                "return20d": "+34.49%",
+                "ytdBaseline": 14.2,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 8.35,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://www.zhanzhanzixi.xyz/vol_ma10"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603809,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/603809/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-28",
           "sourceUpdated": "2026-12-28 15:38",
@@ -1105,9 +1412,158 @@
       "name": "邵方锐",
       "source": "https://stock-data-tracker.app.workbuddy.host/?sharecode=YHAHRPUPXP",
       "screenPage": "https://stock-data-tracker.app.workbuddy.host/screen.html",
-      "strategy": "个股筛选 · 60日箱体＋连续放量突破",
+      "strategy": "个股筛选 · 20–40日平台＋突破＋缩量回踩（v9）",
       "kind": "box-breakout",
       "records": [
+        {
+          "date": "2026-12-29",
+          "sourceUpdated": "2026-12-29 02:32:12",
+          "sourceVersion": "v9",
+          "title": "基准日12月29日 · v9平台突破＋缩量回踩 · 入池3只",
+          "items": [
+            {
+              "code": "002223",
+              "name": "鱼跃医疗",
+              "industry": "医疗设备",
+              "trackingIndustry": "医疗设备（已确认）",
+              "close": "29.59",
+              "boxRange": "27.50–29.44",
+              "boxAmplitude": "7.1%",
+              "boxDays": 20,
+              "boxTests": "3",
+              "breakoutDate": "2026-12-11",
+              "breakoutPct": "+4.52%",
+              "pullbackDate": "2026-12-21",
+              "pullbackDays": 6,
+              "pullbackVolumePct": "49%",
+              "triggerVolumeMultiple": "0.95",
+              "breakoutDays": null,
+              "volumeMultiple": null,
+              "reason": "来源v9入池：医疗设备（已确认）；20日平台振幅7.1%、上沿确认3次，突破幅度+4.52%，回踩6日、量能为突破日49%；附加触发尚未成立。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-29",
+                "close": "29.59",
+                "change": "+0.89%",
+                "marketCapYi": "294.32",
+                "ytd": "-20.48%",
+                "return20d": "+5.64%",
+                "ytdBaseline": 37.213,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 28.01,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://stock-data-tracker.app.workbuddy.host/screen.html"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002223,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/002223/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603027",
+              "name": "千禾味业",
+              "industry": "调味发酵品Ⅲ",
+              "trackingIndustry": "调味发酵品Ⅲ（待确认）",
+              "close": "6.99",
+              "boxRange": "6.50–6.98",
+              "boxAmplitude": "7.4%",
+              "boxDays": 21,
+              "boxTests": "3",
+              "breakoutDate": "2026-12-10",
+              "breakoutPct": "+9.74%",
+              "pullbackDate": "2026-12-24",
+              "pullbackDays": 3,
+              "pullbackVolumePct": "22%",
+              "triggerVolumeMultiple": "0.80",
+              "breakoutDays": null,
+              "volumeMultiple": null,
+              "reason": "来源v9入池：调味发酵品Ⅲ（待确认）；21日平台振幅7.4%、上沿确认3次，突破幅度+9.74%，回踩3日、量能为突破日22%；附加触发尚未成立。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-29",
+                "close": "6.99",
+                "change": "+0.29%",
+                "marketCapYi": "93.02",
+                "ytd": "-26.81%",
+                "return20d": "+3.86%",
+                "ytdBaseline": 9.55,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 6.73,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://stock-data-tracker.app.workbuddy.host/screen.html"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603027,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/603027/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002216",
+              "name": "三全食品",
+              "industry": "预加工食品",
+              "trackingIndustry": "预加工食品（待确认）",
+              "close": "12.43",
+              "boxRange": "11.45–12.33",
+              "boxAmplitude": "7.7%",
+              "boxDays": 29,
+              "boxTests": "2",
+              "breakoutDate": "2026-12-10",
+              "breakoutPct": "+1.95%",
+              "pullbackDate": "2026-12-24",
+              "pullbackDays": 3,
+              "pullbackVolumePct": "50%",
+              "triggerVolumeMultiple": "0.82",
+              "breakoutDays": null,
+              "volumeMultiple": null,
+              "reason": "来源v9入池：预加工食品（待确认）；29日平台振幅7.7%、上沿确认2次，突破幅度+1.95%，回踩3日、量能为突破日50%；附加触发尚未成立。",
+              "reasonType": "源策略命中说明",
+              "market": {
+                "date": "2026-12-29",
+                "close": "12.43",
+                "change": "-0.16%",
+                "marketCapYi": "109.28",
+                "ytd": "+15.97%",
+                "return20d": "+8.56%",
+                "ytdBaseline": 10.718,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 11.45,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://stock-data-tracker.app.workbuddy.host/screen.html"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002216,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/002216/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-25",
           "sourceUpdated": "2026-12-27 21:58:34",
@@ -1253,6 +1709,216 @@
       "strategy": "双路径选股 · 行动优先Top5＋双榜共振（候选观察）",
       "kind": "dual-path",
       "records": [
+        {
+          "date": "2026-12-29",
+          "sourceUpdated": "2026-12-29 10:35:46",
+          "sourceBatch": "42",
+          "sourceMarketDate": "2026-12-29",
+          "sourceIntraday": true,
+          "title": "批次 #42 · 盘中结果；Top5事件待核，无双榜共振（研究观察）",
+          "items": [
+            {
+              "code": "688017",
+              "name": "绿的谐波",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 1,
+              "sourceState": "事件待核",
+              "technicalScore": 82,
+              "confirmationScore": 18,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第1位：技术82分，确认+18；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-29",
+                "close": "326.83",
+                "change": "+1.07%",
+                "marketCapYi": "599.18",
+                "ytd": "+70.32%",
+                "return20d": "+12.45%",
+                "ytdBaseline": 191.89,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 290.64,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688017,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/688017/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603169",
+              "name": "兰石重装",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 2,
+              "sourceState": "事件待核",
+              "technicalScore": 79,
+              "confirmationScore": 20,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第2位：技术79分，确认+20；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-29",
+                "close": "6.91",
+                "change": "+10.03%",
+                "marketCapYi": "90.26",
+                "ytd": "-35.18%",
+                "return20d": "+45.78%",
+                "ytdBaseline": 10.66,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 4.74,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603169,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/603169/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "300866",
+              "name": "安克创新",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 3,
+              "sourceState": "事件待核",
+              "technicalScore": 75,
+              "confirmationScore": 13,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能未通过",
+              "reason": "行动优先级Top5第3位：技术75分，确认+13；事件待核，量能未通过。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-29",
+                "close": "124.12",
+                "change": "-0.70%",
+                "marketCapYi": "731.60",
+                "ytd": "+10.93%",
+                "return20d": "+12.68%",
+                "ytdBaseline": 111.89,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 110.15,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300866,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/300866/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "301550",
+              "name": "斯菱智驱",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 4,
+              "sourceState": "事件待核",
+              "technicalScore": 75,
+              "confirmationScore": 18,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第4位：技术75分，确认+18；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-29",
+                "close": "135.73",
+                "change": "+3.68%",
+                "marketCapYi": "455.17",
+                "ytd": "+42.28%",
+                "return20d": "+6.08%",
+                "ytdBaseline": 95.398,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 127.95,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz301550,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/301550/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "600060",
+              "name": "海信视像",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 5,
+              "sourceState": "事件待核",
+              "technicalScore": 75,
+              "confirmationScore": 10,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第5位：技术75分，确认+10；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-29",
+                "close": "31.02",
+                "change": "+0.88%",
+                "marketCapYi": "404.80",
+                "ytd": "+32.90%",
+                "return20d": "+16.18%",
+                "ytdBaseline": 23.34,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 26.7,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600060,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/600060/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-28",
           "sourceUpdated": "2026-12-28 20:03:04",
@@ -1541,6 +2207,134 @@
       "kind": "daily-three",
       "records": [
         {
+          "date": "2026-12-29",
+          "sourceUpdated": "2026-12-29 16:42",
+          "sourceVersion": "formal",
+          "title": "12月29日正式推荐3只（研究模拟记录）",
+          "items": [
+            {
+              "code": "000700",
+              "name": "模塑科技",
+              "industry": "汽车",
+              "theme": "机器人",
+              "sourceGroup": "每日三只 · 正式原单",
+              "rank": 1,
+              "sourceState": "正式名单（研究模拟）",
+              "signal": "首次回踩10日线",
+              "ma": 19.56,
+              "low": 19.08,
+              "reason": "机器人，首次回踩10日线；机器人外覆盖件及注塑工艺复用讨论，客户验证、交付待核。",
+              "reasonType": "来源正式入选逻辑摘要",
+              "market": {
+                "date": "2026-12-29",
+                "close": "20.56",
+                "change": "+4.05%",
+                "marketCapYi": "188.74",
+                "ytd": "+48.02%",
+                "return20d": "+22.31%",
+                "ytdBaseline": 13.89,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 16.81,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://research.zz-research.com/short/#p=gZRAY7jnMRPp6Cm1sbq7xEKsYi1M15IjWsxyM8HENOF/daily/2026-12-25/reselected"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000700,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/000700/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603338",
+              "name": "浙江鼎力",
+              "industry": "机械设备",
+              "theme": "AI算力",
+              "sourceGroup": "每日三只 · 正式原单",
+              "rank": 2,
+              "sourceState": "正式名单（研究模拟）",
+              "signal": "首次回踩10日线",
+              "ma": 66,
+              "low": 65.8,
+              "reason": "AI算力，首次回踩10日线；源站关注数据中心施工带动高空作业平台需求，海外销量与毛利率待核。",
+              "reasonType": "来源正式入选逻辑摘要",
+              "market": {
+                "date": "2026-12-29",
+                "close": "66.48",
+                "change": "-1.00%",
+                "marketCapYi": "336.62",
+                "ytd": "+19.81%",
+                "return20d": "+7.57%",
+                "ytdBaseline": 55.49,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 61.8,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://research.zz-research.com/short/#p=gZRAY7jnMRPp6Cm1sbq7xEKsYi1M15IjWsxyM8HENOF/daily/2026-12-25/reselected"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603338,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/603338/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "002889",
+              "name": "东方嘉盛",
+              "industry": "交通运输",
+              "theme": "半导体",
+              "sourceGroup": "每日三只 · 正式原单",
+              "rank": 3,
+              "sourceState": "正式名单（研究模拟）",
+              "signal": "首次回踩10日线",
+              "ma": 15.67,
+              "low": 14.85,
+              "reason": "半导体，首次回踩10日线；光刻机零备件保税仓储和物流服务；披露前三季度相关业务收入占比很低。",
+              "reasonType": "来源正式入选逻辑摘要",
+              "market": {
+                "date": "2026-12-29",
+                "close": "16.23",
+                "change": "-1.64%",
+                "marketCapYi": "61.30",
+                "ytd": "+5.87%",
+                "return20d": "+19.43%",
+                "ytdBaseline": 15.33,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 13.59,
+                "return20dBaselineDate": "2026-12-01",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://research.zz-research.com/short/#p=gZRAY7jnMRPp6Cm1sbq7xEKsYi1M15IjWsxyM8HENOF/daily/2026-12-25/reselected"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002889,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月29日收盘及总市值（与腾讯报价交叉验证）",
+                    "url": "https://www.laocaifu.com/stock/002889/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
           "date": "2026-12-28",
           "sourceUpdated": "2026-12-28 16:32",
           "title": "12月28日正式推荐3只（研究模拟记录）",
@@ -1796,6 +2590,161 @@
       "strategy": "黄金通道2.0 · 每日新增入选股（20交易日跟踪）",
       "kind": "golden-channel",
       "records": [
+        {
+          "date": "2026-12-28",
+          "sourceUpdated": "2026-12-28 21:52:06",
+          "title": "最新入选日4只，入选表示开始观察；源行情截至12月28日",
+          "items": [
+            {
+              "code": "002086",
+              "name": "东方海洋",
+              "symbol": "002086.SZ",
+              "sourceStatus": "tracking",
+              "sourceClose": "6.35",
+              "sourceChange": "-10.06%",
+              "reason": "来源黄金通道2.0筛选入选，开始20个交易日收盘表现观察；原站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-28",
+                "close": "6.35",
+                "change": "-10.06%",
+                "marketCapYi": "124",
+                "ytd": "+174.89%",
+                "return20d": "+39.87%",
+                "ytdBaseline": 2.31,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 4.54,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002086,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月28日行情及总市值",
+                    "url": "https://www.yyqyx.com/s/002086.SZ"
+                  }
+                ],
+                "marketCapNote": "历史快照原始显示精度"
+              }
+            },
+            {
+              "code": "002702",
+              "name": "海欣食品",
+              "symbol": "002702.SZ",
+              "sourceStatus": "tracking",
+              "sourceClose": "5.02",
+              "sourceChange": "-2.90%",
+              "reason": "来源黄金通道2.0筛选入选，开始20个交易日收盘表现观察；原站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-28",
+                "close": "5.02",
+                "change": "-2.90%",
+                "marketCapYi": "27.9",
+                "ytd": "-29.49%",
+                "return20d": "+2.87%",
+                "ytdBaseline": 7.12,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 4.88,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002702,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月28日行情及总市值",
+                    "url": "https://www.yyqyx.com/s/002702.SZ"
+                  }
+                ],
+                "marketCapNote": "历史快照原始显示精度"
+              }
+            },
+            {
+              "code": "000908",
+              "name": "石药景峰",
+              "symbol": "000908.SZ",
+              "sourceStatus": "tracking",
+              "sourceClose": "5.19",
+              "sourceChange": "+9.96%",
+              "reason": "来源黄金通道2.0筛选入选，开始20个交易日收盘表现观察；原站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-28",
+                "close": "5.19",
+                "change": "+9.96%",
+                "marketCapYi": "91.32",
+                "ytd": "+5.47%",
+                "return20d": "+9.96%",
+                "ytdBaseline": 4.921,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 4.72,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000908,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月28日行情及总市值",
+                    "url": "https://www.yyqyx.com/s/000908.SZ"
+                  }
+                ],
+                "marketCapNote": "历史快照原始显示精度"
+              }
+            },
+            {
+              "code": "600356",
+              "name": "恒丰纸业",
+              "symbol": "600356.SH",
+              "sourceStatus": "tracking",
+              "sourceClose": "11.50",
+              "sourceChange": "-2.79%",
+              "reason": "来源黄金通道2.0筛选入选，开始20个交易日收盘表现观察；原站未逐股披露独立基本面推荐依据，非买入信号。",
+              "reasonType": "源策略入选事实",
+              "market": {
+                "date": "2026-12-28",
+                "close": "11.50",
+                "change": "-2.79%",
+                "marketCapYi": "37.9",
+                "ytd": "+33.88%",
+                "return20d": "+35.77%",
+                "ytdBaseline": 8.59,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 8.47,
+                "return20dBaselineDate": "2026-11-30",
+                "sources": [
+                  {
+                    "label": "收盘行情/选股来源",
+                    "url": "https://jing0413.github.io/golden-channel-tracker/market-data.json"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600356,day,2025-12-31,2026-12-29,350,qfq"
+                  },
+                  {
+                    "label": "12月28日行情及总市值",
+                    "url": "https://www.yyqyx.com/s/600356.SH"
+                  }
+                ],
+                "marketCapNote": "历史快照原始显示精度"
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-25",
           "sourceUpdated": "2026-12-27 20:59:43",
