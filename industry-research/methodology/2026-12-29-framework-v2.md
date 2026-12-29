@@ -42,3 +42,9 @@
 
 ### 后续版本原则
 新方法迭代以日期和版本号追加记录。不得静默覆盖旧版本；每次升级应写明触发案例、旧流程缺陷、修改规则和适用范围。
+
+## 相关研究档案
+
+- [爱博医疗四角色论证与模型纠错记录](https://a250212214-eng.github.io/research-overview/research-reader.html?doc=abo)
+- [生猪养殖行业四角色研究样板](https://a250212214-eng.github.io/research-overview/research-reader.html?doc=pig)
+- [行业研究数据库](https://a250212214-eng.github.io/research-overview/industry-research.html)
