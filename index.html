@@ -388,6 +388,16 @@ a { color:inherit; }
 .design-preview-link a{display:inline-flex;align-items:center;padding:9px 14px;border:1px solid var(--blue);border-radius:999px;color:var(--blue);text-decoration:none;font-size:13px;font-weight:700;background:rgba(47,107,216,.06)}
 .design-preview-link a:hover{background:var(--blue);color:white}
 @media(max-width:640px){.health-bottom{margin-top:20px}.design-preview-link a{width:100%;justify-content:center}}
+.red-report{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 0;font-size:14px}
+.red-report+ .red-report{border-top:1px solid var(--border)}
+.red-report>div:first-child{font-weight:600}
+.red-report span{background:#fff3d9;color:#88500b;border-radius:6px;padding:5px 9px;font-size:12px}
+.red-report>div:last-child{margin-left:auto;color:var(--muted);font-size:13px}
+.red-report a{color:var(--blue);font-weight:600;display:inline-block;padding:10px 0}
+@media(max-width:680px){.shell .side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.side .nav-item{font-size:13px;gap:4px;padding:10px 2px;min-height:44px}
+#sec-research-team .team-grid{grid-template-columns:minmax(0,1fr)}
+.red-report>div:first-child{width:100%}}
 </style>
 
 <link rel="stylesheet" href="us-economy/report.css?v=1">
@@ -409,6 +419,8 @@ a { color:inherit; }
     <a class="nav-item on" data-cat="stock" href="#/stock">股票研究<span class="nb"></span></a>
 
     <a class="nav-item" data-cat="product" href="#/product">研究资料库<span class="nb"></span></a>
+
+    <a class="nav-item" data-cat="research-team" href="#/research-team">研究团队<span class="nb"></span></a>
 
     <a class="nav-item" data-cat="team" href="#/team">部门管理<span class="nb"></span></a>
 
@@ -692,6 +704,23 @@ a { color:inherit; }
 
 
 
+    <section class="sec" id="sec-research-team">
+      <div class="box">
+        <h3>研究团队</h3>
+        <div class="team-grid">
+          <a class="team-btn" href="#/research-team/xiaohong" style="--c1:#214c85;--c2:#237d88"><b>小红的工作结果</b><span>行业拐点复核 · 研究报告归档</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="sec-xiaohong">
+      <div class="box">
+        <h3>小红的工作结果</h3>
+        <div id="red-reports" aria-live="polite"></div>
+        <noscript>启用 JavaScript 后可查看归档状态。</noscript>
+      </div>
+    </section>
+
     <!-- 部门管理 -->
 
     <section class="sec" id="sec-team">
@@ -753,9 +782,44 @@ var TITLES = {
 
   'stock':'股票研究', 'daily':'每日日报', 
 
-  'brief':'每日10分钟', 'us-economy':'美国经济每日简报', 'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'team':'部门管理', 'stock-pool':'部门股票池汇总'
+  'brief':'每日10分钟', 'us-economy':'美国经济每日简报', 'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'research-team':'研究团队', 'xiaohong':'小红的工作结果', 'team':'部门管理', 'stock-pool':'部门股票池汇总'
 
 };
+
+// Add new reviews in reverse chronological order. Show links only for readable archives.
+function showResearchReports(){
+  const reports = [
+    {date:'2026-12-30', title:'慧博行业拐点逐项复核', status:'阶段性 · 待补证'}
+  ];
+  const list = document.getElementById('red-reports');
+  list.replaceChildren();
+  reports.forEach(async report => {
+    const row = document.createElement('article');
+    row.className = 'red-report';
+    const label = document.createElement('div');
+    label.textContent = report.date + '　' + report.title;
+    const badge = document.createElement('span');
+    badge.textContent = report.status;
+    const action = document.createElement('div');
+    action.textContent = '正在核对归档…';
+    row.append(label, badge, action);
+    list.append(row);
+    const path = 'industry-research/' + report.date + '-hibor-pivot-review.md';
+    const source = 'https://raw.githubusercontent.com/a250212214-eng/research-overview/main/' + path;
+    try {
+      const res = await fetch(source, {cache:'no-store',signal:AbortSignal.timeout(12000)});
+      if (res.status === 404) { action.textContent='等待归档'; return; }
+      if (!res.ok) throw Error();
+      const md = (await res.text()).trim();
+      if (!md || /^\s*<(?:!doctype|html)/i.test(md)) throw Error();
+      const link = document.createElement('a');
+      link.href = 'research-reader.html?doc=hibor-pivot-' + report.date;
+      link.textContent = '阅读全文 →';
+      link.setAttribute('aria-label','阅读 ' + report.date + ' ' + report.title);
+      action.replaceChildren(link);
+    } catch { action.textContent = '暂时无法核实归档，请刷新重试'; }
+  });
+}
 
 function router(){
 
@@ -779,6 +843,7 @@ function router(){
   document.querySelectorAll('.sec').forEach(function(s){ s.classList.remove('on'); });
 
   sec.classList.add('on');
+  if (sec.id === 'sec-xiaohong') showResearchReports();
 
   document.querySelectorAll('.nav-item').forEach(function(n){
 
@@ -815,7 +880,7 @@ function syncWeeklyCount(){
   if (cardCount) cardCount.textContent = count + ' 期 · 指数周涨跌';
 }
 syncWeeklyCount();
-for(const [cat,selector] of Object.entries({stock:'.ncard',product:'.product-card',team:'.team-btn'})){
+for(const [cat,selector] of Object.entries({stock:'.ncard',product:'.product-card','research-team':'.team-btn',team:'.team-btn'})){
  document.querySelector('[data-cat="'+cat+'"] .nb').textContent=document.querySelectorAll('#sec-'+cat+' '+selector).length;
 }
 document.querySelector('#sec-daily h3 span').textContent='共 '+document.querySelectorAll('#dailyList .d-item').length+' 期 · 按月归档';
