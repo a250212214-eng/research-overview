@@ -52,13 +52,30 @@ main{width:min(100% - 32px,860px);margin:30px auto 64px;padding:clamp(22px,5vw,5
   rmb:"industry-research/methodology/2026-12-30-rmb-rates-valuation.md"
  };
  const key=new URLSearchParams(location.search).get("doc");
- const path=docs[key];
+ const review=/^hibor-pivot-(\d{4}-\d{2}-\d{2})$/.exec(key);
+ const path=review?'industry-research/'+review[1]+'-hibor-pivot-review.md':docs[key];
  const root=document.getElementById("content");
  if(!path){root.innerHTML='<p class="status">未找到这份研究资料。</p>';return;}
+ if(review){
+  const back=document.createElement('a');
+  back.href='./#/research-team/xiaohong';
+  back.textContent='← 小红的工作结果';
+  back.style.cssText='display:block;font-size:14px;color:#315f9e;margin-bottom:18px;text-decoration:none';
+  const badge=document.createElement('span');
+  badge.style.cssText='display:inline-block;color:#88500b;background:#fff3d9;padding:2px 9px;border-radius:6px;font-size:13px;margin-bottom:14px';
+  badge.textContent=review[1]==='2026-12-30'?'阶段性 · 待补证':review[1];
+  root.before(back,badge);
+ }
  try{
   const response=await fetch("https://raw.githubusercontent.com/a250212214-eng/research-overview/main/"+path,{cache:"no-cache"});
   if(!response.ok)throw new Error("HTTP "+response.status);
   const markdown=await response.text();
+  if(review && (!window.marked || !window.DOMPurify)){
+   const pre=document.createElement('pre');
+   pre.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;padding:0;background:none';
+   pre.textContent=markdown;
+   root.replaceChildren(pre);document.title='慧博行业拐点逐项复核';return;
+  }
   marked.setOptions({gfm:true,breaks:false,headerIds:false,mangle:false});
   root.innerHTML=DOMPurify.sanitize(marked.parse(markdown));
   document.title=(root.querySelector("h1")?.textContent||"研究资料");
