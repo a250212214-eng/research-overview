@@ -50,7 +50,8 @@ async function inspect(){
  }
  const safe=async p=>{try{return await read(p)}catch{return ''}};
  // Published pages are the primary source in the browser; the repository tree is supplementary.
- const [all,json,...pages]=await Promise.all([inventory().catch(()=>null),...['daily-index.json','jiuyan.html','cnstock.html','hibor.html','gzh-monitor.html','live.html'].map(safe)]);
+ // Browser checks use the published lightweight indexes and directory pages. Only the Node/Actions check scans the Git tree.
+ const [all,json,...pages]=await Promise.all([browser?Promise.resolve(null):inventory().catch(()=>null),...['daily-index.json','jiuyan.html','cnstock.html','hibor.html','gzh-monitor.html','live.html'].map(safe)]);
  if(!all)record('仓库目录','—',browser?'站内目录模式（GitHub 目录暂不可用）':'核对失败，使用页面目录，部分统计不可用',browser);
  const lists=all?{...all}:{};
  try{
