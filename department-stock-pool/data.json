@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30 18:33",
+  "updatedAt": "2026-12-30 21:37",
   "managers": [
     {
       "id": "fang-dan",
@@ -2262,11 +2262,11 @@
       "records": [
         {
           "date": "2026-12-30",
-          "sourceUpdated": "2026-12-30 14:06:48",
-          "sourceBatch": "53",
+          "sourceUpdated": "2026-12-30 20:02:06",
+          "sourceBatch": "54",
           "sourceMarketDate": "2026-12-30",
-          "sourceIntraday": true,
-          "title": "批次 #53 · 盘中结果；Top5事件待核，无双榜共振（研究观察）",
+          "sourceIntraday": false,
+          "title": "批次 #54 · 盘后结果；Top5事件待核，无双榜共振（研究观察）",
           "items": [
             {
               "code": "603728",
@@ -2275,11 +2275,11 @@
               "rank": 1,
               "sourceState": "事件待核",
               "technicalScore": 82,
-              "confirmationScore": 10,
+              "confirmationScore": 17,
               "eventScore": null,
               "eventGrade": null,
               "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第1位：技术82分，确认+10；事件待核，量能、时机未通过；无买点信号。",
+              "reason": "行动优先级Top5第1位：技术82分，确认+17；事件待核，量能、时机未通过；无买点信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
                 "date": "2026-12-30",
@@ -2313,17 +2313,105 @@
               }
             },
             {
-              "code": "301550",
-              "name": "斯菱智驱",
+              "code": "000423",
+              "name": "东阿阿胶",
               "sourceGroup": "行动优先级Top 5",
               "rank": 2,
               "sourceState": "事件待核",
-              "technicalScore": 79,
-              "confirmationScore": 8,
+              "technicalScore": 80,
+              "confirmationScore": 18,
               "eventScore": null,
               "eventGrade": null,
               "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第2位：技术79分，确认+8；事件待核，量能、时机未通过；无买点信号。",
+              "reason": "行动优先级Top5第2位：技术80分，确认+18；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-30",
+                "close": "55.70",
+                "change": "+1.61%",
+                "marketCapYi": "356.38",
+                "ytd": "+20.29%",
+                "return20d": "+9.04%",
+                "ytdBaseline": 46.305,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 51.08,
+                "return20dBaselineDate": "2026-12-02",
+                "sources": [
+                  {
+                    "label": "选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯盘后收盘与市值",
+                    "url": "https://qt.gtimg.cn/q=sz000423"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000423,day,2025-12-31,2026-12-30,350,qfq"
+                  },
+                  {
+                    "label": "收盘和总市值交叉核验",
+                    "url": "https://www.laocaifu.com/stock/000423/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "301529",
+              "name": "福赛科技",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 3,
+              "sourceState": "事件待核",
+              "technicalScore": 79,
+              "confirmationScore": 20,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第3位：技术79分，确认+20；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-30",
+                "close": "209.00",
+                "change": "+0.63%",
+                "marketCapYi": "262.47",
+                "ytd": "+158.81%",
+                "return20d": "+13.03%",
+                "ytdBaseline": 80.754,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 184.9,
+                "return20dBaselineDate": "2026-12-02",
+                "sources": [
+                  {
+                    "label": "选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯盘后收盘与市值",
+                    "url": "https://qt.gtimg.cn/q=sz301529"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz301529,day,2025-12-31,2026-12-30,350,qfq"
+                  },
+                  {
+                    "label": "收盘和总市值交叉核验",
+                    "url": "https://www.laocaifu.com/stock/301529/"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "301550",
+              "name": "斯菱智驱",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 4,
+              "sourceState": "事件待核",
+              "technicalScore": 79,
+              "confirmationScore": 18,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第4位：技术79分，确认+18；事件待核，量能、时机未通过；无买点信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
                 "date": "2026-12-30",
@@ -2360,14 +2448,14 @@
               "code": "603169",
               "name": "兰石重装",
               "sourceGroup": "行动优先级Top 5",
-              "rank": 3,
+              "rank": 5,
               "sourceState": "事件待核",
               "technicalScore": 79,
-              "confirmationScore": 10,
+              "confirmationScore": 20,
               "eventScore": null,
               "eventGrade": null,
               "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第3位：技术79分，确认+10；事件待核，量能、时机未通过；无买点信号。",
+              "reason": "行动优先级Top5第5位：技术79分，确认+20；事件待核，量能、时机未通过；无买点信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
                 "date": "2026-12-30",
@@ -2396,94 +2484,6 @@
                   {
                     "label": "收盘和总市值交叉核验",
                     "url": "https://www.laocaifu.com/stock/603169/"
-                  }
-                ]
-              }
-            },
-            {
-              "code": "301529",
-              "name": "福赛科技",
-              "sourceGroup": "行动优先级Top 5",
-              "rank": 4,
-              "sourceState": "事件待核",
-              "technicalScore": 75,
-              "confirmationScore": 10,
-              "eventScore": null,
-              "eventGrade": null,
-              "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第4位：技术75分，确认+10；事件待核，量能、时机未通过；无买点信号。",
-              "reasonType": "来源榜单状态及评分",
-              "market": {
-                "date": "2026-12-30",
-                "close": "209.00",
-                "change": "+0.63%",
-                "marketCapYi": "262.47",
-                "ytd": "+158.81%",
-                "return20d": "+13.03%",
-                "ytdBaseline": 80.754,
-                "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 184.9,
-                "return20dBaselineDate": "2026-12-02",
-                "sources": [
-                  {
-                    "label": "选股来源",
-                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
-                  },
-                  {
-                    "label": "腾讯盘后收盘与市值",
-                    "url": "https://qt.gtimg.cn/q=sz301529"
-                  },
-                  {
-                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
-                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz301529,day,2025-12-31,2026-12-30,350,qfq"
-                  },
-                  {
-                    "label": "收盘和总市值交叉核验",
-                    "url": "https://www.laocaifu.com/stock/301529/"
-                  }
-                ]
-              }
-            },
-            {
-              "code": "600060",
-              "name": "海信视像",
-              "sourceGroup": "行动优先级Top 5",
-              "rank": 5,
-              "sourceState": "事件待核",
-              "technicalScore": 75,
-              "confirmationScore": 10,
-              "eventScore": null,
-              "eventGrade": null,
-              "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第5位：技术75分，确认+10；事件待核，量能、时机未通过；无买点信号。",
-              "reasonType": "来源榜单状态及评分",
-              "market": {
-                "date": "2026-12-30",
-                "close": "30.84",
-                "change": "-0.58%",
-                "marketCapYi": "402.45",
-                "ytd": "+32.13%",
-                "return20d": "+16.11%",
-                "ytdBaseline": 23.34,
-                "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 26.56,
-                "return20dBaselineDate": "2026-12-02",
-                "sources": [
-                  {
-                    "label": "选股来源",
-                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
-                  },
-                  {
-                    "label": "腾讯盘后收盘与市值",
-                    "url": "https://qt.gtimg.cn/q=sh600060"
-                  },
-                  {
-                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
-                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600060,day,2025-12-31,2026-12-30,350,qfq"
-                  },
-                  {
-                    "label": "收盘和总市值交叉核验",
-                    "url": "https://www.laocaifu.com/stock/600060/"
                   }
                 ]
               }
