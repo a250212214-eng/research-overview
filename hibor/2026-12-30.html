@@ -1,0 +1,348 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>慧博研报监控 2026-12-30</title><style>/* Realhunter 投研资料库 · 统一主题 v1 */
+:root{
+  --bg:#f4f6fa; --card:#ffffff; --ink:#162032; --sub:#64708a; --muted:#93a0b8;
+  --line:#e5eaf2; --line-soft:#eef2f8;
+  --brand:#1f4d8f; --brand-2:#2f6fd0; --brand-soft:#eaf1fb;
+  --accent:#b8323a; --accent-soft:#fdf0f1;
+  --up:#c53030; --up-soft:#fdecec; --down:#1b7f4b; --down-soft:#e8f7ef;
+  --flat:#a56a14; --flat-soft:#fdf4e3;
+  --nav:#0f1b2e; --nav-ink:#c8d3e6;
+  --radius:14px; --shadow:0 1px 2px rgba(18,38,72,.04),0 8px 24px rgba(18,38,72,.05);
+  --shadow-hover:0 4px 12px rgba(31,77,143,.10),0 14px 32px rgba(18,38,72,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:14.5px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-decoration:none;transition:color .15s}
+a:hover{color:var(--brand-2)}
+h1,h2,h3,h4{line-height:1.35;letter-spacing:-.01em}
+
+/* 顶部统一导航（浅色） */
+.rh-nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(18,38,72,.04)}
+.rh-nav-in{max-width:1180px;margin:0 auto;padding:0 24px;height:58px;display:flex;align-items:center;gap:26px}
+.rh-brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:750;font-size:15.5px;letter-spacing:.02em;white-space:nowrap}
+.rh-brand:hover{color:var(--brand)}
+.rh-mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#4b8bf5,#2c5aa8);
+  display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:#fff;
+  box-shadow:0 2px 8px rgba(75,139,245,.28)}
+.rh-brand small{font-size:11px;font-weight:500;color:var(--muted);margin-left:2px}
+.rh-links{display:flex;align-items:center;gap:4px;margin-left:auto;flex-wrap:nowrap}
+.rh-links a{color:var(--sub);font-size:13.5px;padding:7px 13px;border-radius:8px;white-space:nowrap;transition:.15s}
+.rh-links a:hover{color:var(--brand);background:var(--brand-soft)}
+.rh-links a.on{color:var(--brand);background:var(--brand-soft);font-weight:650;box-shadow:inset 0 0 0 1px #c9dcf7}
+.rh-tag{font-size:11px;color:var(--brand);background:var(--brand-soft);border:1px solid #d4e2f6;border-radius:20px;padding:2px 9px;white-space:nowrap}
+
+/* 主容器与页头 */
+.wrap{max-width:1180px;margin:0 auto;padding:30px 24px 72px}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 30px;margin-bottom:20px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand) 60%,var(--accent))}
+.hero h1{font-size:26px;font-weight:750;margin:0 0 8px;color:var(--ink)}
+.hero h1 .ico{margin-right:6px}
+.sub,.meta{color:var(--sub);font-size:13px;margin:0}
+.meta a{color:var(--brand)}
+.hero .meta{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.hero .meta span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--brand-2);display:inline-block}
+.back,.crumb{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--sub);margin-bottom:14px}
+.back:hover,.crumb a:hover{color:var(--brand)}
+.crumb a{color:var(--sub)}
+.crumb a:hover{color:var(--brand)}
+.crumb .sep{color:var(--muted);margin:0 6px}
+.crumb b{color:var(--ink);font-weight:600}
+
+/* 统计卡 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;
+  box-shadow:var(--shadow);position:relative;overflow:hidden}
+.stat:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--brand-2)}
+.stat:nth-child(2):before{background:var(--brand)}
+.stat:nth-child(3):before{background:#5b7cb8}
+.stat:nth-child(4):before{background:var(--accent)}
+.stat .n{font-size:27px;font-weight:750;line-height:1.2;color:var(--ink);font-variant-numeric:tabular-nums}
+.stat .l{font-size:12px;color:var(--sub);margin-top:4px}
+
+/* 面板 / 说明 */
+.panel,.note,.notice,.box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 20px;margin-bottom:18px;box-shadow:var(--shadow);font-size:13px;color:#4a5872}
+.panel b,.note b,.notice b{color:var(--ink)}
+.note,.notice{background:#fcfaf2;border-color:#f0e6c8;color:#7a6428;border-left:4px solid #d9a638}
+.box{padding:22px 24px}
+.box h3{font-size:16px;font-weight:700;margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:8px;color:var(--ink)}
+header h1{font-size:24px;font-weight:750;margin:0 0 6px}
+
+/* 区块标题 */
+h2{margin:28px 0 12px;font-size:18px;font-weight:700;display:flex;align-items:center;gap:9px;color:var(--ink)}
+h2:before{content:"";width:4px;height:18px;border-radius:2px;background:var(--brand-2)}
+.kw-tag{font-size:11.5px;font-weight:600;color:var(--brand);background:var(--brand-soft);
+  border-radius:20px;padding:2px 10px;margin-left:4px}
+.month{font-size:13px;font-weight:700;color:var(--brand);letter-spacing:.04em;margin:26px 0 12px;
+  display:flex;align-items:center;gap:10px}
+.month:after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* 筛选按钮 */
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.bar button{border:1px solid var(--line);background:var(--card);color:var(--sub);padding:7px 16px;
+  border-radius:9px;cursor:pointer;font-size:13px;font-weight:500;transition:.15s;font-family:inherit}
+.bar button:hover{border-color:var(--brand-2);color:var(--brand)}
+.bar button.on{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 2px 8px rgba(31,77,143,.22)}
+
+/* 表格（慧博研报） */
+.tbl-wrap{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);margin-bottom:18px}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line-soft);vertical-align:top;font-size:13px}
+th{background:#f0f4fa;color:var(--sub);font-weight:650;font-size:12px;letter-spacing:.03em;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr{transition:background .12s}
+tbody tr:hover td{background:#f7faff}
+.dir{white-space:nowrap;font-weight:650;font-size:12px;display:inline-block;
+  padding:3px 10px;border-radius:20px;line-height:1.4}
+.up{color:var(--up);background:var(--up-soft)}
+.down{color:var(--down);background:var(--down-soft)}
+.flat{color:var(--flat);background:var(--flat-soft)}
+.name{font-weight:650;color:var(--ink);font-size:13.5px}
+.org{color:var(--muted);font-size:11.5px;display:inline-block;margin-top:3px}
+.abs{color:#4c5a72;font-size:12.5px;line-height:1.75}
+.stk{color:var(--brand);font-size:12px;line-height:1.75;max-width:240px}
+.hide{display:none}
+
+/* 日期列表（索引页） */
+.dlist{display:flex;flex-direction:column;gap:9px;margin-top:16px}
+.dit,.d-item{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);
+  border-radius:11px;padding:14px 18px;text-decoration:none;color:var(--ink);
+  box-shadow:0 1px 2px rgba(18,38,72,.03);transition:.18s}
+.dit:hover,.d-item:hover{border-color:#b8cdea;box-shadow:var(--shadow-hover);transform:translateY(-1px);color:var(--ink)}
+.dit .dt{font-weight:650;color:var(--ink);font-size:14.5px;display:flex;align-items:center;gap:8px}
+.dit .dc{color:var(--sub);font-size:12.5px;margin-left:auto;white-space:nowrap}
+.dit:hover .dc{color:var(--brand)}
+.d-item .d-date{font-variant-numeric:tabular-nums;color:var(--brand);font-size:13px;font-weight:650;min-width:172px}
+.d-item .d-title{flex:1;font-size:14px;font-weight:550}
+.d-item .d-tag{font-size:11.5px;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:20px;white-space:nowrap}
+
+/* 公众号页 */
+.day{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;
+  overflow:hidden;box-shadow:0 1px 2px rgba(18,38,72,.03)}
+.day-h{background:#f7f9fd;border-bottom:1px solid var(--line);padding:10px 18px;
+  display:flex;justify-content:space-between;align-items:center}
+.day-h .d{font-weight:700;font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums}
+.day-h .c{color:var(--muted);font-size:12px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+.row{padding:11px 18px;border-bottom:1px solid var(--line-soft);display:flex;gap:9px;align-items:center;flex-wrap:wrap;transition:.12s}
+.row:last-child{border-bottom:none}
+.row:hover{background:#f8fbff}
+.ttl{color:var(--ink);font-size:14px;font-weight:550}
+.ttl:hover{color:var(--brand-2);text-decoration:underline}
+.cat{font-size:11px;color:var(--sub);background:#f1f4f9;border-radius:5px;padding:2px 8px}
+.badge{font-size:10.5px;border-radius:5px;padding:2px 7px;white-space:nowrap;font-weight:600}
+.badge.orig{color:var(--down);background:var(--down-soft)}
+.badge.snap{color:var(--brand);background:var(--brand-soft)}
+.badge.srch{color:var(--flat);background:var(--flat-soft)}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin:18px 0}
+.hub-grid .card,.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;display:block;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:.18s}
+.hub-grid .card:hover{border-color:#a9c6ee;box-shadow:var(--shadow-hover);transform:translateY(-2px)}
+.card .tt,.card h3{font-size:16.5px;font-weight:700;color:var(--ink);margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.card .ds{font-size:12.5px;color:var(--sub);margin:0 0 14px}
+.card .st{font-size:12px;color:var(--sub);padding-top:12px;border-top:1px solid var(--line-soft)}
+.card .st b{color:var(--brand);font-size:14px;font-variant-numeric:tabular-nums}
+.fav-sec{margin-top:28px}
+.fav-title{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.fav-title:before{content:"";width:4px;height:17px;border-radius:2px;background:var(--accent)}
+.fav-count{font-size:12px;font-weight:400;color:var(--muted)}
+.fav-list{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.fav-item{padding:13px 20px;border-bottom:1px solid var(--line-soft)}
+.fav-item:last-child{border-bottom:none}
+.fav-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.fav-acct{font-size:11px;color:var(--brand);background:var(--brand-soft);border-radius:5px;padding:2px 8px}
+.fav-date{font-size:11px;color:var(--muted)}
+.fav-note{font-size:12.5px;color:var(--sub);margin-top:6px}
+
+/* 上证报单日页 */
+header{background:linear-gradient(125deg,#ffffff 0%,#f6f9fe 60%,#eef4fc 100%);color:var(--ink);
+  border:1px solid var(--line);border-radius:var(--radius);padding:30px 34px;margin-bottom:18px;
+  box-shadow:var(--shadow);position:relative;overflow:hidden}
+header:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--accent),#d96b72)}
+header h1{color:var(--ink);font-size:26px;font-weight:750;letter-spacing:.02em;margin-bottom:7px}
+header .sub{color:var(--sub);font-size:14px}
+header .stats{margin-top:16px;display:inline-block;font-size:12.5px;background:var(--accent-soft);
+  padding:6px 15px;border-radius:20px;color:var(--accent);border:1px solid #f3d8db}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;position:sticky;top:58px;
+  background:rgba(244,246,250,.94);backdrop-filter:blur(8px);padding:10px 0;z-index:20}
+.nav-chip{background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;
+  font-size:12.5px;color:var(--sub);text-decoration:none;transition:.15s;box-shadow:0 1px 2px rgba(18,38,72,.03)}
+.nav-chip:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.nav-chip b{color:var(--brand)}
+.nav-chip:hover b,.nav-chip:hover .cnt{color:#fff}
+.nav-chip .cnt{color:var(--muted);font-size:11.5px}
+section{margin-bottom:30px}
+.sec-head{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--line);
+  padding-bottom:10px;margin-bottom:16px}
+.sec-no{background:var(--brand);color:#fff;font-size:12.5px;font-weight:650;padding:3px 11px;border-radius:7px}
+.sec-head h2{font-size:18px;margin:0}
+.sec-head h2:before{display:none}
+.sec-cnt{margin-left:auto;font-size:12px;color:var(--muted)}
+.card{margin-bottom:12px}
+.card .meta{font-size:12px;color:var(--muted);margin-bottom:12px}
+.card .meta a{color:var(--brand)}
+.body p{font-size:15px;color:#314057;margin-bottom:11px;text-align:justify}
+.cont-note{font-size:13px !important;color:var(--brand) !important;background:var(--brand-soft);
+  border-left:3px solid var(--brand);padding:7px 13px;border-radius:0 6px 6px 0}
+.chip{background:var(--accent-soft);color:var(--accent);border:1px solid #f3d8db;border-radius:5px;
+  padding:1px 7px;font-size:11px;margin-left:4px}
+.rest{display:none}
+.card.open .rest{display:block}
+.expand-btn{margin-top:4px;background:#fff;border:1px solid #c9d8ee;color:var(--brand);
+  font-size:12.5px;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:.15s;font-family:inherit}
+.expand-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
+  text-align:center;font-size:12px;color:var(--muted);line-height:1.9}
+
+/* 首页门户（浅色） */
+.portal-hero{background:linear-gradient(120deg,#ffffff 0%,#f4f8ff 58%,#eaf2fe 100%);
+  color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:40px 42px;margin-bottom:24px;
+  position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.portal-hero:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand) 65%,var(--accent))}
+.portal-hero:after{content:"";position:absolute;right:-60px;top:-90px;width:320px;height:320px;
+  border-radius:50%;background:radial-gradient(circle,rgba(90,150,255,.14),transparent 70%)}
+.portal-hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--brand);background:#fff;border:1px solid #c9dcf7;
+  padding:4px 12px;border-radius:20px;margin-bottom:16px}
+.portal-hero h1{font-size:34px;font-weight:800;margin:0 0 10px;color:var(--ink);letter-spacing:-.02em}
+.portal-hero .lead{color:var(--sub);font-size:14.5px;max-width:680px;margin:0}
+.portal-hero .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.portal-hero .chips span{font-size:12px;color:var(--sub);background:#fff;
+  border:1px solid var(--line);padding:5px 13px;border-radius:20px}
+.portal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.portal-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;text-decoration:none;color:inherit;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:.2s;position:relative;overflow:hidden}
+.portal-card:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--brand-2)}
+.portal-card.c2:before{background:var(--accent)}
+.portal-card.c3:before{background:#2b8a6b}
+.portal-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:#adc8ee}
+.portal-card .ic{width:42px;height:42px;border-radius:11px;background:var(--brand-soft);color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:14px}
+.portal-card.c2 .ic{background:var(--accent-soft);color:var(--accent)}
+.portal-card.c3 .ic{background:#e7f6ef;color:#2b8a6b}
+.portal-card h3{font-size:18px;font-weight:750;margin:0 0 6px;color:var(--ink)}
+.portal-card .d{font-size:13px;color:var(--sub);line-height:1.7;margin:0 0 16px;flex:1}
+.portal-card .f{display:flex;align-items:center;justify-content:space-between;font-size:12px;
+  color:var(--muted);padding-top:14px;border-top:1px solid var(--line-soft)}
+.portal-card .f b{font-size:15px;color:var(--brand);font-variant-numeric:tabular-nums}
+.portal-card .arrow{color:var(--brand);font-weight:700;transition:transform .18s}
+.portal-card:hover .arrow{transform:translateX(4px)}
+.portal-foot{margin-top:26px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-size:12px;color:var(--muted)}
+
+@media(max-width:760px){
+  .rh-nav-in{padding:0 14px;gap:12px}.rh-brand small,.rh-tag{display:none}
+  .rh-links a{padding:6px 9px;font-size:12.5px}
+  .wrap{padding:20px 14px 56px}.hero,.panel,.box{padding:18px}
+  .portal-hero{padding:28px 22px}.portal-hero h1{font-size:26px}
+  th,td{padding:9px 10px;font-size:12px}.stk{max-width:none}
+}
+@media print{.rh-nav,.nav,.expand-btn{display:none}body{background:#fff}.rest{display:block !important}}
+</style></head><body><nav class="rh-nav"><div class="rh-nav-in"><a class="rh-brand" href="../index.html"><span class="rh-mark">R</span>Realhunter <small>投研资料库</small></a><div class="rh-links"><a href="../index.html">总览</a><a href="../hibor.html" class="on">慧博研报</a><a href="../cnstock.html">每日上证报</a><a href="../gzh-monitor.html">公众号库</a></div><span class="rh-tag">自动更新</span></div></nav>
+<div class="wrap">
+<div class="hero"><a class="back" href="../hibor.html">← 返回慧博研报监控索引</a>
+<h1>慧博研报监控 · 2026-12-30</h1>
+<div class="meta"><span><i class="dot"></i>检索区间 2026-12-29 ~ 2026-12-30</span><span>数据源：慧博研报库 newyanbao_main</span><span>自动生成</span></div></div>
+<div class="stats"><div class="stat"><div class="n">20</div><div class="l">本期研报</div></div><div class="stat"><div class="n">15</div><div class="l">↑ 向上</div></div><div class="stat"><div class="n">3</div><div class="l">↓ 向下</div></div><div class="stat"><div class="n">2</div><div class="l">关键词组</div></div></div>
+<div class="bar"><button class="on" onclick="f('all',this)">全部</button><button onclick="f('up',this)">↑ 向上</button><button onclick="f('down',this)">↓ 向下</button><button onclick="f('flat',this)">↔ 待确认</button></div>
+<div class="note">方向：↑ 向上修复/见底回升；↓ 向下见顶/走弱；↔ 方向待确认。标的代码带 ※ 为研报未直接给出、按公开信息补齐，交易前请核对。慧博 MCP 为语义检索，属高相关召回而非全量枚举。</div>
+<h2>研报关键词<span class="kw-tag">拐点 · 17 篇</span></h2>
+<div class="tbl-wrap"><table><thead><tr><th>方向</th><th>研报（机构·日期）</th><th>摘要 / 逻辑</th><th>相关标的（代码）</th></tr></thead><tbody>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">2027年智能汽车行业策略报告——迎接大拐点</span><br><span class="org">东吴证券 · 12-29</span></td>
+<td class="abs">供给、政策、需求三重拐点同步落在2027年：GB44721（L3/L4）7月实施、道交法明确激活状态责任归企业，首批新能源车主换车需求约152万户、64%集中下半年；小马智行广深单车打平，2028年Robotaxi规模化。</td>
+<td class="stk">小鹏集团 9868.HK※、地平线 9660.HK※、小马智行 PONY.US※、禾赛科技 2525.HK※、德赛西威 002920※、伯特利 603596※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">社会服务行业2027年投资策略：下行斜率收敛，把握三条主线</span><br><span class="org">东方证券 · 12-29</span></td>
+<td class="abs">酒店供需改善RevPAR迎拐点：华住、君亭Q3直营RevPAR同比+0.1%、-2.4%领先；戈登模型下股价上涨始于业绩增速下行趋缓的“凸点”而非景气拐点，2027年社服板块盈利下修斜率最大的阶段已过，居民资产负债率回落至2019年初水平。</td>
+<td class="stk">华住集团 1179.HK※、锦江酒店 600754※、首旅酒店 600258※、亚朵 ATAT.US※、君亭酒店 301073※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">否极泰来：供需定底色，宏观定节奏——金属行业2027年度策略报告</span><br><span class="org">长城证券 · 12-29</span></td>
+<td class="abs">流动性拐点常领先基本面拐点，实际利率是传导枢纽；美国最后一次加息定价在2027年6月，2027年二季度或为金价拐点，黄金通常提前1-2个月启动。锂价快速回落反映2027年过剩预期，但碳酸锂库存仍在去化，基本面拐点尚未体现。</td>
+<td class="stk">中钨高新 000657※、厦门钨业 600549※、中国铀业 001280※、中广核矿业 1164.HK※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">浦发银行（600000）：新浦发、再出发，迎估值修复新起点</span><br><span class="org">申万宏源 · 12-29</span></td>
+<td class="abs">浦发银行基本面拐点确立于2024年，集中风险出清后9M26归母净利同比+4.5%，居股份行第一；但PB(LF)仅0.49倍、较银行指数折价约35%，公募重仓市值仅约3亿，业绩修复与估值背离，政策底明确下估值修复具备天时地利。</td>
+<td class="stk">浦发银行 600000</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">创新药行业2027年度策略：迎接创新药双击暨「创新药双击」投资框架</span><br><span class="org">中泰证券 · 12-29</span></td>
+<td class="abs">利率拐点是港股创新药行情的驱动变量，3个月期SOFR期货隐含2027Q2加息收窄、9月重启降息，估值端压制缓解；科伦博泰、康诺亚、和黄医药产品预计2027Q2获美国审评决定，板块由久期资产切换为现金流资产。</td>
+<td class="stk">科伦博泰生物 6990.HK※、康诺亚-B 2162.HK※、和黄医药 0013.HK※、迪哲医药 688192※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">2027年金属新材料行业年度策略——AI算力潮起，高端制造向新</span><br><span class="org">东吴证券 · 12-29</span></td>
+<td class="abs">铜箔加工费拐点叠加极薄/HVLP放量双催化，份额向嘉元、海亮、德福等龙头集中；高温超导受益聚变与超导电网催化，商业化拐点渐近，2024-2030年带材市场CAGR约54%；MLCC新一轮景气拐点已于2023年底确立，有望延续至2027年。</td>
+<td class="stk">嘉元科技 688388※、海亮股份 002203※、德福科技 301511※、西部超导 688122※、永鼎股份 600105※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">医疗器械行业周报（更新）</span><br><span class="org">中信建投 · 12-29</span></td>
+<td class="abs">迈瑞医疗、新产业迎来长周期业绩拐点，未来两年复苏确定性强；惠泰、联影海外高增，2027年联影海外占比将接近40%。高值耗材关注集采落地拐点：惠泰、心脉等看续约节点，爱博、安杰思、南微医学集采续约后经销商补库存带来业绩拐点。</td>
+<td class="stk">迈瑞医疗 300760※、新产业 300832※、惠泰医疗 688617※、联影医疗 688271※、南微医学 688029※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">医疗耗材行业周报：价格治理持续推进，关注耗材真实临床价值</span><br><span class="org">湘财证券 · 12-29</span></td>
+<td class="abs">低值耗材周期反转逐步确认，高值耗材创新产品放量驱动增长，行业盈利拐点正在到来；集采规则优化使高值板块压力趋缓，叠加老龄化刚需与国产替代持续推进，板块处估值重构与基本面修复窗口，维持行业增持评级。</td>
+<td class="stk">惠泰医疗 688617※、微电生理 688351※、迈普医学 301033※、威高骨科 688161※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">行业ETF配置系列报告之四：消费凸点初显现，指数配置正当时</span><br><span class="org">东方证券 · 12-30</span></td>
+<td class="abs">股价上涨始于业绩增速下行趋缓的“凸点”而非景气拐点：消费板块ROIC下行五年后三季度已低位走平，10月社零累计仅增1%，估值隐含预期处2021年以来低位；居民去杠杆进入后半程，2027年社零增速有望回升至2%左右，向上修复方向明确。</td>
+<td class="stk">消费ETF 159928※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">家用电器行业：家电轻工2027年度策略报告</span><br><span class="org">国盛证券 · 12-29</span></td>
+<td class="abs">2027年人民币或年初阶段性偏强、年中震荡加大，下半年走势取决于美元拐点及外汇供求变化；若升值斜率较2026年放缓，叠加出口收汇与结汇节奏切换，家电企业业绩有望迎来修复，汇率由单边升值转向双向波动。</td>
+<td class="stk">美的集团 000333※、格力电器 000651※、海尔智家 600690※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">2027年宏观经济及资产配置展望：均衡回归中迈向复苏</span><br><span class="org">东海证券 · 12-29</span></td>
+<td class="abs">货币政策2027年相机抉择下仍可能降准降息：政府债发行高峰期间或降准25BP，降息10BP或发生在下半年；银行净息差已现企稳迹象，国内通胀下半年受高基数走低，海外美国货币政策拐点亦可能出现在2027年下半年。</td>
+<td class="stk"></td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">全球煤炭供需与能源转型深度前瞻（一）：产量见顶、在建难续，煤炭定价权回归</span><br><span class="org">申万宏源 · 12-29</span></td>
+<td class="abs">资本开支仅够维持现有产量，供给弹性受限，全球煤炭供给2029年后下降更快，产量见顶、在建难续推动出清启幕；需求斜率看电力、弹性看焦煤，定价权回归后价格重获支撑，行业格局迎来由过剩向紧平衡的拐点。</td>
+<td class="stk">中国神华 601088※、陕西煤业 601225※、兖矿能源 600188※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">豆类油脂早报</span><br><span class="org">宝城期货 · 12-29</span></td>
+<td class="abs">马来西亚12月出口环比增9.7%-10.3%，产量降13.54%-22.45%，月底库存拐点预期升温，产地支撑盖过国内高库存压力，棕榈油盘面相对抗跌；但豆棕价差走扩、需求前景转弱，短期震荡反复，关注马棕库存拐点兑现。</td>
+<td class="stk"></td></tr>
+<tr data-d="down"><td class="dir down">↓ 向下</td>
+<td><span class="name">2027年大金属行业投资策略：加息过半，静待转机</span><br><span class="org">中邮证券 · 12-29</span></td>
+<td class="abs">库存拐点是过剩兑现的确认信号：SMM平衡表显示全球铝由2026年短缺70万吨转为2027年过剩201万吨，库存拐点预计2027年出现，二三季度投产集中、累库压力最大；铝棒库存先于锭回升是加工端走弱的领先信号。</td>
+<td class="stk">中国铝业 601600※、云铝股份 000807※、神火股份 000933※</td></tr>
+<tr data-d="down"><td class="dir down">↓ 向下</td>
+<td><span class="name">航运日报：马士基WEEK2涨至5600美元FEU，3月合约提前博弈拐点来临</span><br><span class="org">华泰期货 · 12-30</span></td>
+<td class="abs">马士基WEEK2报价5600美元/FEU并宣涨1月中旬至6000美元，现货运价仍强；但EC2703较EC2701高约1500点价差已提前定价价格拐点，留给3月合约定价下跌的时间仅约7次报价，多空围绕拐点出现时点博弈。</td>
+<td class="stk"></td></tr>
+<tr data-d="flat"><td class="dir flat">↔ 待确认</td>
+<td><span class="name">贵金属策略日报：美元延续强势，金银承压回落</span><br><span class="org">中信期货 · 12-29</span></td>
+<td class="abs">美元高位与高利率预期延续，美联储加息预期拐点仍需确认，贵金属短期震荡磨底、等待拐点；年度级别温和看涨，2027年美国或进入通胀与增长双放缓，流动性先紧后松将对金银形成上行驱动，白银等待加息预期拐点确认。</td>
+<td class="stk">山东黄金 600547※、中金黄金 600489※、紫金矿业 601899※</td></tr>
+<tr data-d="flat"><td class="dir flat">↔ 待确认</td>
+<td><span class="name">油料产业周报：法案影响外盘回落，南美天气担忧仍存</span><br><span class="org">南华期货 · 12-29</span></td>
+<td class="abs">巴西大豆库存减少、美豆商业采购未放开，国内大豆库存四季度后趋于下降，但前期买船量不低，2-4月采购缺口尚在，可能出现库存拐点；南美天气担忧仍存，国内库存拐点出现时点与后续采购节奏是跟踪重点。</td>
+<td class="stk"></td></tr>
+</tbody></table></div>
+<h2>研报关键词<span class="kw-tag">超预期 · 3 篇</span></h2>
+<div class="tbl-wrap"><table><thead><tr><th>方向</th><th>研报（机构·日期）</th><th>摘要 / 逻辑</th><th>相关标的（代码）</th></tr></thead><tbody>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">汽车与汽车零部件行业：国补政策力度超预期，坚定看好整车机会</span><br><span class="org">长江证券 · 12-30</span></td>
+<td class="abs">2027年以旧换新政策落地，新能源报废、置换补贴分别按车价12%、8%维持不变，并超预期新增新购补贴（车价6%、上限1.3万元）；首购需求此前连续下滑，预计2027年乘用车上牌1884万辆、同比+2.4%，自主新能源更受益。</td>
+<td class="stk">比亚迪 002594、吉利汽车 0175.HK※、长城汽车 601633、零跑汽车 9863.HK※</td></tr>
+<tr data-d="up"><td class="dir up">↑ 向上</td>
+<td><span class="name">汽车及零部件行业：新能源车补贴超预期，有望提振内销表现</span><br><span class="org">中金公司 · 12-30</span></td>
+<td class="abs">2027年补贴核心变化有三：燃油车退出补贴、新能源报废及置换单车补贴持平25年（优于悲观预期）、新增新购补贴拓宽受益面；预计2027年乘用车上险1873万辆、同比+0.7%，新能源1234万辆、同比+10.7%，渗透率65.9%。</td>
+<td class="stk">比亚迪 002594、赛力斯 601127、吉利汽车 0175.HK※、零跑汽车 9863.HK※、小鹏集团 9868.HK※</td></tr>
+<tr data-d="down"><td class="dir down">↓ 向下</td>
+<td><span class="name">工业硅期货早报</span><br><span class="org">大越期货 · 12-29</span></td>
+<td class="abs">核心逻辑：新疆复产增量超预期，多晶硅政策落地不及预期，下游需求持续偏弱共同拖累工业硅价格；供给端超预期复产与需求走弱形成双重压制，盘面延续弱势，后续关注新疆开工变化、多晶硅政策落地与下游采购节奏。</td>
+<td class="stk">合盛硅业 603260※</td></tr>
+</tbody></table></div>
+</div><script>
+function f(k,b){document.querySelectorAll('.bar button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('tbody tr').forEach(r=>r.classList.toggle('hide',k!=='all'&&r.getAttribute('data-d')!==k));}
+</script></body></html>
