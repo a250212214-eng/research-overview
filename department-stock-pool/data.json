@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31 18:30",
+  "updatedAt": "2026-12-31 21:38",
   "managers": [
     {
       "id": "fang-dan",
@@ -2859,11 +2859,11 @@
       "records": [
         {
           "date": "2026-12-31",
-          "sourceUpdated": "2026-12-31 09:29:23",
-          "sourceBatch": "55",
+          "sourceUpdated": "2026-12-31 20:02:26",
+          "sourceBatch": "56",
           "sourceMarketDate": "2026-12-31",
-          "sourceIntraday": true,
-          "title": "批次 #55 · 盘中结果；Top5事件待核，无双榜共振（研究观察）",
+          "sourceIntraday": false,
+          "title": "批次 #56 · 盘后结果；Top5事件待核，无双榜共振（当日星球抓取失败，研究观察）",
           "items": [
             {
               "code": "301529",
@@ -2871,12 +2871,12 @@
               "sourceGroup": "行动优先级Top 5",
               "rank": 1,
               "sourceState": "事件待核",
-              "technicalScore": 80,
-              "confirmationScore": 20,
+              "technicalScore": 88,
+              "confirmationScore": 10,
               "eventScore": null,
               "eventGrade": null,
               "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第1位：技术80分，确认+20；事件待核，量能、时机未通过；无买点信号。",
+              "reason": "行动优先级Top5第1位：技术88分，确认+10；事件待核，量能、时机未通过；无买点信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
                 "date": "2026-12-31",
@@ -2911,12 +2911,12 @@
               "sourceGroup": "行动优先级Top 5",
               "rank": 2,
               "sourceState": "事件待核",
-              "technicalScore": 80,
-              "confirmationScore": 18,
+              "technicalScore": 88,
+              "confirmationScore": 17,
               "eventScore": null,
               "eventGrade": null,
               "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第2位：技术80分，确认+18；事件待核，量能、时机未通过；无买点信号。",
+              "reason": "行动优先级Top5第2位：技术88分，确认+17；事件待核，量能、时机未通过；无买点信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
                 "date": "2026-12-31",
@@ -2946,17 +2946,57 @@
               }
             },
             {
-              "code": "000423",
-              "name": "东阿阿胶",
+              "code": "603728",
+              "name": "鸣志电器",
               "sourceGroup": "行动优先级Top 5",
               "rank": 3,
               "sourceState": "事件待核",
-              "technicalScore": 80,
-              "confirmationScore": 8,
+              "technicalScore": 82,
+              "confirmationScore": 10,
               "eventScore": null,
               "eventGrade": null,
               "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第3位：技术80分，确认+8；事件待核，量能、时机未通过；无买点信号。",
+              "reason": "行动优先级Top5第3位：技术82分，确认+10；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-31",
+                "close": "62.09",
+                "change": "+1.62%",
+                "marketCapYi": "260.08",
+                "ytd": "-14.15%",
+                "return20d": "+17.51%",
+                "ytdBaseline": 72.325,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 52.84,
+                "return20dBaselineDate": "2026-12-03",
+                "sources": [
+                  {
+                    "label": "选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603728,day,2025-12-31,2026-12-31,350,qfq"
+                  },
+                  {
+                    "label": "腾讯同日盘后收盘与市值",
+                    "url": "https://qt.gtimg.cn/q=sh603728"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "000423",
+              "name": "东阿阿胶",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 4,
+              "sourceState": "事件待核",
+              "technicalScore": 80,
+              "confirmationScore": 15,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第4位：技术80分，确认+15；事件待核，量能、时机未通过；无买点信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
                 "date": "2026-12-31",
@@ -2986,28 +3026,28 @@
               }
             },
             {
-              "code": "600060",
-              "name": "海信视像",
+              "code": "603169",
+              "name": "兰石重装",
               "sourceGroup": "行动优先级Top 5",
-              "rank": 4,
+              "rank": 5,
               "sourceState": "事件待核",
-              "technicalScore": 75,
+              "technicalScore": 79,
               "confirmationScore": 10,
               "eventScore": null,
               "eventGrade": null,
               "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第4位：技术75分，确认+10；事件待核，量能、时机未通过；无买点信号。",
+              "reason": "行动优先级Top5第5位：技术79分，确认+10；事件待核，量能、时机未通过；无买点信号。",
               "reasonType": "来源榜单状态及评分",
               "market": {
                 "date": "2026-12-31",
-                "close": "30.97",
-                "change": "+0.42%",
-                "marketCapYi": "404.15",
-                "ytd": "+32.69%",
-                "return20d": "+16.43%",
-                "ytdBaseline": 23.34,
+                "close": "7.11",
+                "change": "+2.16%",
+                "marketCapYi": "92.88",
+                "ytd": "-33.30%",
+                "return20d": "+37.26%",
+                "ytdBaseline": 10.66,
                 "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 26.6,
+                "return20dBaseline": 5.18,
                 "return20dBaselineDate": "2026-12-03",
                 "sources": [
                   {
@@ -3016,51 +3056,11 @@
                   },
                   {
                     "label": "腾讯行情前复权日K（年初至今及20交易日）",
-                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600060,day,2025-12-31,2026-12-31,350,qfq"
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603169,day,2025-12-31,2026-12-31,350,qfq"
                   },
                   {
                     "label": "腾讯同日盘后收盘与市值",
-                    "url": "https://qt.gtimg.cn/q=sh600060"
-                  }
-                ]
-              }
-            },
-            {
-              "code": "001914",
-              "name": "招商积余",
-              "sourceGroup": "行动优先级Top 5",
-              "rank": 5,
-              "sourceState": "事件待核",
-              "technicalScore": 73,
-              "confirmationScore": 18,
-              "eventScore": null,
-              "eventGrade": null,
-              "sourceNote": "量能、时机未通过；无买点信号",
-              "reason": "行动优先级Top5第5位：技术73分，确认+18；事件待核，量能、时机未通过；无买点信号。",
-              "reasonType": "来源榜单状态及评分",
-              "market": {
-                "date": "2026-12-31",
-                "close": "9.07",
-                "change": "-0.77%",
-                "marketCapYi": "95.57",
-                "ytd": "-12.96%",
-                "return20d": "+10.34%",
-                "ytdBaseline": 10.42,
-                "ytdBaselineDate": "2025-12-31",
-                "return20dBaseline": 8.22,
-                "return20dBaselineDate": "2026-12-03",
-                "sources": [
-                  {
-                    "label": "选股来源",
-                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
-                  },
-                  {
-                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
-                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz001914,day,2025-12-31,2026-12-31,350,qfq"
-                  },
-                  {
-                    "label": "腾讯同日盘后收盘与市值",
-                    "url": "https://qt.gtimg.cn/q=sz001914"
+                    "url": "https://qt.gtimg.cn/q=sh603169"
                   }
                 ]
               }
