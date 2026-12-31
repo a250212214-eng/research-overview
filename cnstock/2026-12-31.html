@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>上海证券报 · 2026年12月31日 · 新闻版面汇总</title>
+<style>/* Realhunter 投研资料库 · 统一主题 v1 */
+:root{
+  --bg:#f4f6fa; --card:#ffffff; --ink:#162032; --sub:#64708a; --muted:#93a0b8;
+  --line:#e5eaf2; --line-soft:#eef2f8;
+  --brand:#1f4d8f; --brand-2:#2f6fd0; --brand-soft:#eaf1fb;
+  --accent:#b8323a; --accent-soft:#fdf0f1;
+  --up:#c53030; --up-soft:#fdecec; --down:#1b7f4b; --down-soft:#e8f7ef;
+  --flat:#a56a14; --flat-soft:#fdf4e3;
+  --nav:#0f1b2e; --nav-ink:#c8d3e6;
+  --radius:14px; --shadow:0 1px 2px rgba(18,38,72,.04),0 8px 24px rgba(18,38,72,.05);
+  --shadow-hover:0 4px 12px rgba(31,77,143,.10),0 14px 32px rgba(18,38,72,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:14.5px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-decoration:none;transition:color .15s}
+a:hover{color:var(--brand-2)}
+h1,h2,h3,h4{line-height:1.35;letter-spacing:-.01em}
+
+/* 顶部统一导航（浅色） */
+.rh-nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(18,38,72,.04)}
+.rh-nav-in{max-width:1180px;margin:0 auto;padding:0 24px;height:58px;display:flex;align-items:center;gap:26px}
+.rh-brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:750;font-size:15.5px;letter-spacing:.02em;white-space:nowrap}
+.rh-brand:hover{color:var(--brand)}
+.rh-mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#4b8bf5,#2c5aa8);
+  display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:#fff;
+  box-shadow:0 2px 8px rgba(75,139,245,.28)}
+.rh-brand small{font-size:11px;font-weight:500;color:var(--muted);margin-left:2px}
+.rh-links{display:flex;align-items:center;gap:4px;margin-left:auto;flex-wrap:nowrap}
+.rh-links a{color:var(--sub);font-size:13.5px;padding:7px 13px;border-radius:8px;white-space:nowrap;transition:.15s}
+.rh-links a:hover{color:var(--brand);background:var(--brand-soft)}
+.rh-links a.on{color:var(--brand);background:var(--brand-soft);font-weight:650;box-shadow:inset 0 0 0 1px #c9dcf7}
+.rh-tag{font-size:11px;color:var(--brand);background:var(--brand-soft);border:1px solid #d4e2f6;border-radius:20px;padding:2px 9px;white-space:nowrap}
+
+/* 主容器与页头 */
+.wrap{max-width:1180px;margin:0 auto;padding:30px 24px 72px}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 30px;margin-bottom:20px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand) 60%,var(--accent))}
+.hero h1{font-size:26px;font-weight:750;margin:0 0 8px;color:var(--ink)}
+.hero h1 .ico{margin-right:6px}
+.sub,.meta{color:var(--sub);font-size:13px;margin:0}
+.meta a{color:var(--brand)}
+.hero .meta{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.hero .meta span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--brand-2);display:inline-block}
+.back,.crumb{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--sub);margin-bottom:14px}
+.back:hover,.crumb a:hover{color:var(--brand)}
+.crumb a{color:var(--sub)}
+.crumb a:hover{color:var(--brand)}
+.crumb .sep{color:var(--muted);margin:0 6px}
+.crumb b{color:var(--ink);font-weight:600}
+
+/* 统计卡 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;
+  box-shadow:var(--shadow);position:relative;overflow:hidden}
+.stat:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--brand-2)}
+.stat:nth-child(2):before{background:var(--brand)}
+.stat:nth-child(3):before{background:#5b7cb8}
+.stat:nth-child(4):before{background:var(--accent)}
+.stat .n{font-size:27px;font-weight:750;line-height:1.2;color:var(--ink);font-variant-numeric:tabular-nums}
+.stat .l{font-size:12px;color:var(--sub);margin-top:4px}
+
+/* 面板 / 说明 */
+.panel,.note,.notice,.box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 20px;margin-bottom:18px;box-shadow:var(--shadow);font-size:13px;color:#4a5872}
+.panel b,.note b,.notice b{color:var(--ink)}
+.note,.notice{background:#fcfaf2;border-color:#f0e6c8;color:#7a6428;border-left:4px solid #d9a638}
+.box{padding:22px 24px}
+.box h3{font-size:16px;font-weight:700;margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:8px;color:var(--ink)}
+header h1{font-size:24px;font-weight:750;margin:0 0 6px}
+
+/* 区块标题 */
+h2{margin:28px 0 12px;font-size:18px;font-weight:700;display:flex;align-items:center;gap:9px;color:var(--ink)}
+h2:before{content:"";width:4px;height:18px;border-radius:2px;background:var(--brand-2)}
+.kw-tag{font-size:11.5px;font-weight:600;color:var(--brand);background:var(--brand-soft);
+  border-radius:20px;padding:2px 10px;margin-left:4px}
+.month{font-size:13px;font-weight:700;color:var(--brand);letter-spacing:.04em;margin:26px 0 12px;
+  display:flex;align-items:center;gap:10px}
+.month:after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* 筛选按钮 */
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.bar button{border:1px solid var(--line);background:var(--card);color:var(--sub);padding:7px 16px;
+  border-radius:9px;cursor:pointer;font-size:13px;font-weight:500;transition:.15s;font-family:inherit}
+.bar button:hover{border-color:var(--brand-2);color:var(--brand)}
+.bar button.on{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 2px 8px rgba(31,77,143,.22)}
+
+/* 表格（慧博研报） */
+.tbl-wrap{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);margin-bottom:18px}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line-soft);vertical-align:top;font-size:13px}
+th{background:#f0f4fa;color:var(--sub);font-weight:650;font-size:12px;letter-spacing:.03em;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr{transition:background .12s}
+tbody tr:hover td{background:#f7faff}
+.dir{white-space:nowrap;font-weight:650;font-size:12px;display:inline-block;
+  padding:3px 10px;border-radius:20px;line-height:1.4}
+.up{color:var(--up);background:var(--up-soft)}
+.down{color:var(--down);background:var(--down-soft)}
+.flat{color:var(--flat);background:var(--flat-soft)}
+.name{font-weight:650;color:var(--ink);font-size:13.5px}
+.org{color:var(--muted);font-size:11.5px;display:inline-block;margin-top:3px}
+.abs{color:#4c5a72;font-size:12.5px;line-height:1.75}
+.stk{color:var(--brand);font-size:12px;line-height:1.75;max-width:240px}
+.hide{display:none}
+
+/* 日期列表（索引页） */
+.dlist{display:flex;flex-direction:column;gap:9px;margin-top:16px}
+.dit,.d-item{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);
+  border-radius:11px;padding:14px 18px;text-decoration:none;color:var(--ink);
+  box-shadow:0 1px 2px rgba(18,38,72,.03);transition:.18s}
+.dit:hover,.d-item:hover{border-color:#b8cdea;box-shadow:var(--shadow-hover);transform:translateY(-1px);color:var(--ink)}
+.dit .dt{font-weight:650;color:var(--ink);font-size:14.5px;display:flex;align-items:center;gap:8px}
+.dit .dc{color:var(--sub);font-size:12.5px;margin-left:auto;white-space:nowrap}
+.dit:hover .dc{color:var(--brand)}
+.d-item .d-date{font-variant-numeric:tabular-nums;color:var(--brand);font-size:13px;font-weight:650;min-width:172px}
+.d-item .d-title{flex:1;font-size:14px;font-weight:550}
+.d-item .d-tag{font-size:11.5px;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:20px;white-space:nowrap}
+
+/* 公众号页 */
+.day{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;
+  overflow:hidden;box-shadow:0 1px 2px rgba(18,38,72,.03)}
+.day-h{background:#f7f9fd;border-bottom:1px solid var(--line);padding:10px 18px;
+  display:flex;justify-content:space-between;align-items:center}
+.day-h .d{font-weight:700;font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums}
+.day-h .c{color:var(--muted);font-size:12px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+.row{padding:11px 18px;border-bottom:1px solid var(--line-soft);display:flex;gap:9px;align-items:center;flex-wrap:wrap;transition:.12s}
+.row:last-child{border-bottom:none}
+.row:hover{background:#f8fbff}
+.ttl{color:var(--ink);font-size:14px;font-weight:550}
+.ttl:hover{color:var(--brand-2);text-decoration:underline}
+.cat{font-size:11px;color:var(--sub);background:#f1f4f9;border-radius:5px;padding:2px 8px}
+.badge{font-size:10.5px;border-radius:5px;padding:2px 7px;white-space:nowrap;font-weight:600}
+.badge.orig{color:var(--down);background:var(--down-soft)}
+.badge.snap{color:var(--brand);background:var(--brand-soft)}
+.badge.srch{color:var(--flat);background:var(--flat-soft)}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin:18px 0}
+.hub-grid .card,.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;display:block;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:.18s}
+.hub-grid .card:hover{border-color:#a9c6ee;box-shadow:var(--shadow-hover);transform:translateY(-2px)}
+.card .tt,.card h3{font-size:16.5px;font-weight:700;color:var(--ink);margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.card .ds{font-size:12.5px;color:var(--sub);margin:0 0 14px}
+.card .st{font-size:12px;color:var(--sub);padding-top:12px;border-top:1px solid var(--line-soft)}
+.card .st b{color:var(--brand);font-size:14px;font-variant-numeric:tabular-nums}
+.fav-sec{margin-top:28px}
+.fav-title{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.fav-title:before{content:"";width:4px;height:17px;border-radius:2px;background:var(--accent)}
+.fav-count{font-size:12px;font-weight:400;color:var(--muted)}
+.fav-list{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.fav-item{padding:13px 20px;border-bottom:1px solid var(--line-soft)}
+.fav-item:last-child{border-bottom:none}
+.fav-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.fav-acct{font-size:11px;color:var(--brand);background:var(--brand-soft);border-radius:5px;padding:2px 8px}
+.fav-date{font-size:11px;color:var(--muted)}
+.fav-note{font-size:12.5px;color:var(--sub);margin-top:6px}
+
+/* 上证报单日页 */
+header{background:linear-gradient(125deg,#ffffff 0%,#f6f9fe 60%,#eef4fc 100%);color:var(--ink);
+  border:1px solid var(--line);border-radius:var(--radius);padding:30px 34px;margin-bottom:18px;
+  box-shadow:var(--shadow);position:relative;overflow:hidden}
+header:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--accent),#d96b72)}
+header h1{color:var(--ink);font-size:26px;font-weight:750;letter-spacing:.02em;margin-bottom:7px}
+header .sub{color:var(--sub);font-size:14px}
+header .stats{margin-top:16px;display:inline-block;font-size:12.5px;background:var(--accent-soft);
+  padding:6px 15px;border-radius:20px;color:var(--accent);border:1px solid #f3d8db}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;position:sticky;top:58px;
+  background:rgba(244,246,250,.94);backdrop-filter:blur(8px);padding:10px 0;z-index:20}
+.nav-chip{background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;
+  font-size:12.5px;color:var(--sub);text-decoration:none;transition:.15s;box-shadow:0 1px 2px rgba(18,38,72,.03)}
+.nav-chip:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.nav-chip b{color:var(--brand)}
+.nav-chip:hover b,.nav-chip:hover .cnt{color:#fff}
+.nav-chip .cnt{color:var(--muted);font-size:11.5px}
+section{margin-bottom:30px}
+.sec-head{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--line);
+  padding-bottom:10px;margin-bottom:16px}
+.sec-no{background:var(--brand);color:#fff;font-size:12.5px;font-weight:650;padding:3px 11px;border-radius:7px}
+.sec-head h2{font-size:18px;margin:0}
+.sec-head h2:before{display:none}
+.sec-cnt{margin-left:auto;font-size:12px;color:var(--muted)}
+.card{margin-bottom:12px}
+.card .meta{font-size:12px;color:var(--muted);margin-bottom:12px}
+.card .meta a{color:var(--brand)}
+.body p{font-size:15px;color:#314057;margin-bottom:11px;text-align:justify}
+.cont-note{font-size:13px !important;color:var(--brand) !important;background:var(--brand-soft);
+  border-left:3px solid var(--brand);padding:7px 13px;border-radius:0 6px 6px 0}
+.chip{background:var(--accent-soft);color:var(--accent);border:1px solid #f3d8db;border-radius:5px;
+  padding:1px 7px;font-size:11px;margin-left:4px}
+.rest{display:none}
+.card.open .rest{display:block}
+.expand-btn{margin-top:4px;background:#fff;border:1px solid #c9d8ee;color:var(--brand);
+  font-size:12.5px;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:.15s;font-family:inherit}
+.expand-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
+  text-align:center;font-size:12px;color:var(--muted);line-height:1.9}
+
+/* 首页门户（浅色） */
+.portal-hero{background:linear-gradient(120deg,#ffffff 0%,#f4f8ff 58%,#eaf2fe 100%);
+  color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:40px 42px;margin-bottom:24px;
+  position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.portal-hero:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand) 65%,var(--accent))}
+.portal-hero:after{content:"";position:absolute;right:-60px;top:-90px;width:320px;height:320px;
+  border-radius:50%;background:radial-gradient(circle,rgba(90,150,255,.14),transparent 70%)}
+.portal-hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--brand);background:#fff;border:1px solid #c9dcf7;
+  padding:4px 12px;border-radius:20px;margin-bottom:16px}
+.portal-hero h1{font-size:34px;font-weight:800;margin:0 0 10px;color:var(--ink);letter-spacing:-.02em}
+.portal-hero .lead{color:var(--sub);font-size:14.5px;max-width:680px;margin:0}
+.portal-hero .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.portal-hero .chips span{font-size:12px;color:var(--sub);background:#fff;
+  border:1px solid var(--line);padding:5px 13px;border-radius:20px}
+.portal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.portal-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;text-decoration:none;color:inherit;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:.2s;position:relative;overflow:hidden}
+.portal-card:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--brand-2)}
+.portal-card.c2:before{background:var(--accent)}
+.portal-card.c3:before{background:#2b8a6b}
+.portal-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:#adc8ee}
+.portal-card .ic{width:42px;height:42px;border-radius:11px;background:var(--brand-soft);color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:14px}
+.portal-card.c2 .ic{background:var(--accent-soft);color:var(--accent)}
+.portal-card.c3 .ic{background:#e7f6ef;color:#2b8a6b}
+.portal-card h3{font-size:18px;font-weight:750;margin:0 0 6px;color:var(--ink)}
+.portal-card .d{font-size:13px;color:var(--sub);line-height:1.7;margin:0 0 16px;flex:1}
+.portal-card .f{display:flex;align-items:center;justify-content:space-between;font-size:12px;
+  color:var(--muted);padding-top:14px;border-top:1px solid var(--line-soft)}
+.portal-card .f b{font-size:15px;color:var(--brand);font-variant-numeric:tabular-nums}
+.portal-card .arrow{color:var(--brand);font-weight:700;transition:transform .18s}
+.portal-card:hover .arrow{transform:translateX(4px)}
+.portal-foot{margin-top:26px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-size:12px;color:var(--muted)}
+
+@media(max-width:760px){
+  .rh-nav-in{padding:0 14px;gap:12px}.rh-brand small,.rh-tag{display:none}
+  .rh-links a{padding:6px 9px;font-size:12.5px}
+  .wrap{padding:20px 14px 56px}.hero,.panel,.box{padding:18px}
+  .portal-hero{padding:28px 22px}.portal-hero h1{font-size:26px}
+  th,td{padding:9px 10px;font-size:12px}.stk{max-width:none}
+}
+@media print{.rh-nav,.nav,.expand-btn{display:none}body{background:#fff}.rest{display:block !important}}
+</style>
+</head>
+<body>
+<nav class="rh-nav"><div class="rh-nav-in"><a class="rh-brand" href="../index.html"><span class="rh-mark">R</span>Realhunter <small>投研资料库</small></a><div class="rh-links"><a href="../index.html">总览</a><a href="../hibor.html">慧博研报</a><a href="../cnstock.html" class="on">每日上证报</a><a href="../gzh-monitor.html">公众号库</a></div><span class="rh-tag">自动更新</span></div></nav>
+<div class="wrap">
+  <header>
+    <h1>上海证券报 · 新闻版面汇总</h1>
+    <div class="sub">2026年12月31日（星期四） · 电子版 paper.cnstock.com</div>
+    <div class="stats">收录 33 篇 · 共约 50k 字 · 覆盖第1版（封面）至第8版（上证研究）新闻版面</div>
+  </header>
+
+  <div class="notice">
+    <b>收录说明：</b>按版面结构整理第1版（封面）至第8版（上证研究）全部文章；
+    已剔除<b>广告版面</b>与<b>信息披露版面</b>；《资本市场2026：投融资改革再深化  稳市迈向制度化》一文已合并其第1版续篇。
+    每篇文章默认显示标题与首段，点击「查看全文」展开完整正文。
+  </div>
+
+  <nav class="nav"><a class="nav-chip" href="#sec-0"><b>第1版</b> 封面 <span class="cnt">5篇</span></a><a class="nav-chip" href="#sec-1"><b>第2版</b> 要闻 <span class="cnt">4篇</span></a><a class="nav-chip" href="#sec-2"><b>第3版</b> 市场 <span class="cnt">3篇</span></a><a class="nav-chip" href="#sec-3"><b>第4版</b> 财经新闻 <span class="cnt">4篇</span></a><a class="nav-chip" href="#sec-4"><b>第5版</b> 特别报道 <span class="cnt">8篇</span></a><a class="nav-chip" href="#sec-5"><b>第6版</b> 公司 <span class="cnt">3篇</span></a><a class="nav-chip" href="#sec-6"><b>第7版</b> 公司 <span class="cnt">5篇</span></a><a class="nav-chip" href="#sec-7"><b>第8版</b> 上证研究 <span class="cnt">1篇</span></a></nav>
+
+  
+<section id="sec-0">
+  <div class="sec-head"><span class="sec-no">第1版</span><h2>封面</h2><span class="sec-cnt">5 篇</span></div>
+  
+<article class="card" id="art-2308604">
+  <h3>新年戏曲晚会在京举行 习近平李强赵乐际王沪宁蔡奇丁薛祥李希韩正出席观看</h3>
+  <div class="meta">第1版 · 封面 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308604.htm" target="_blank">原文链接 ↗</a> · 569字</div>
+  <div class="body">
+    <p>◎新华社北京12月30日电</p><p>2027年新年戏曲晚会30日晚在国家大剧院举行。党和国家领导人习近平、李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希、韩正等，同首都各界群众一起观看演出，喜迎新年的到来。</p>
+    <div class="rest"><p>夜色中的国家大剧院华灯璀璨，剧场内气氛热烈。19时45分许，习近平等党和国家领导人来到晚会现场，全场响起热烈掌声。</p><p>弦歌雅韵贺新岁，国粹风华迎嘉年。铿锵激昂的器乐演奏《锣鼓贺新春》拉开晚会序幕。京剧联唱《艺苑青秀》行当荟萃、各具神采。昆曲《玉簪记》选段尽显雅致隽永的古典韵味。名剧名段《徽汉合流汇皮黄》展示同源汇流的剧种风采，彰显艺脉绵延的蓬勃生机。赣南采茶戏《小河弯弯向南流》选段生动演绎赣港两地同饮一江水的深厚情缘。现代京剧《智取威虎山》选段唱响英雄大义的豪迈旋律。情境表演《戏迷群英会》呈现戏曲艺术弦歌共赏、青蓝相继的喜人景象。武戏集粹《武彩菁华》腾挪翻跃技艺精湛，排兵布阵气势恢宏。余韵悠长的戏歌《戏传千载》将晚会气氛推向高潮，表达了广大文艺工作者坚持以习近平文化思想为指引，不断开创文艺事业繁荣发展新局面，努力铸就中华文化新辉煌的共同心声。艺术家们的精彩表演赢得全场阵阵喝彩和热烈掌声。</p><p>整场晚会老中青少竞展风华，不同剧种精彩纷呈，展现了戏曲艺术百花齐放的繁荣景象，唱响了奋进新征程的时代凯歌。</p><p>党和国家有关领导同志，有关部门负责同志观看演出。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308605">
+  <h3>国家主席习近平将发表二〇二七年新年贺词</h3>
+  <div class="meta">第1版 · 封面 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308605.htm" target="_blank">原文链接 ↗</a> · 165字</div>
+  <div class="body">
+    <p>◎新华社北京12月30日电</p><p>国家主席习近平将于31日晚7时通过中央广播电视总台和互联网，发表二〇二七年新年贺词。中央广播电视总台所属中央电视台综合频道、新闻频道、中文国际频道、4K频道，中国国际电视台各外语频道，中央人民广播电台，中国国际广播电台，以及人民网、新华网、央视新闻客户端等中央主要新闻媒体所属网站、新媒体平台将准时播出。</p>
+    <div class="rest"></div>
+    
+  </div>
+</article>
+<article class="card" id="art-2308606">
+  <h3>中国诚通、中国国新同步发声 持续发挥长期资本、耐心资本、战略资本作用</h3>
+  <div class="meta">第1版 · 封面 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308606.htm" target="_blank">原文链接 ↗</a> · 628字</div>
+  <div class="body">
+    <p>12月30日，中国诚通、中国国新同步发声，表示坚定看好中国资本市场发展前景。</p><p>中国诚通表示，公司坚定看好中国资本市场发展前景，已累计使用股票回购增持贷款资金增持上市公司股票超过600亿元。</p>
+    <div class="rest"><p>后续，中国诚通将全面落实常态化稳市工作部署要求，立足国有资本运营公司定位，用好用足股票回购增持再贷款政策，加大权益资产配置，持续发挥长期资本、耐心资本、战略资本作用，加大力度支持央企科技上市公司，服务央企高质量发展，促进资本市场平稳健康发展。</p><p>中国国新表示，坚定看好中国资本市场发展前景，坚决当好长期资本、耐心资本、战略资本，坚定支持央企科技创新和产业创新，助力央企高质量发展。2025年4月以来，中国国新旗下国新投资有限公司相关主体已累计运用股票回购增持专项贷款及自有资金增持近700亿元，重点投向战略性新兴产业和战略安全领域关键环节的央企上市公司。</p><p>下一步，中国国新将坚决贯彻落实党中央、国务院关于完善资本市场稳市机制的决策部署，按照国务院国资委健全中央企业常态化稳市机制工作要求，持续发挥国有资本运营公司功能作用，用好用足股票回购增持专项再贷款政策工具，积极开展有关股票增持，更大力度支持科技类央企上市公司，助力央企上市公司高质量发展，为促进资本市场平稳健康运行作出更大贡献。</p><p>12月29日，国务院国资委就健全中央企业常态化稳市机制答记者问，明确支持中央企业股票回购增持，将指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款，积极开展有关股票回购和增持。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308607">
+  <h3>山东港口青岛港全年货物吞吐量突破8亿吨</h3>
+  <div class="meta">第1版 · 封面 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308607.htm" target="_blank">原文链接 ↗</a> · 91字</div>
+  <div class="body">
+    <p>据山东港口青岛港集团发布的数据，截至12月30日，青岛港全年货物吞吐量突破8亿吨、集装箱吞吐量突破3600万标箱。图为12月23日拍摄的繁忙的山东港口青岛港前湾集装箱码头。新华社图文</p>
+    <div class="rest"></div>
+    
+  </div>
+</article>
+<article class="card" id="art-2308608">
+  <h3>资本市场2026：投融资改革再深化  稳市迈向制度化</h3>
+  <div class="meta">第1版 · 封面 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308608.htm" target="_blank">原文链接 ↗</a> · 4392字 <span class="chip">含跨版续篇</span></div>
+  <div class="body">
+    <p>资本市场2026：投融资改革再深化 稳市迈向制度化</p><p>□ 在投资端，打通“引长钱”卡点堵点，促使资金结构向耐心资本转变；在融资端，着力服务经济社会高质量发展，持续提升制度包容性、适应性</p>
+    <div class="rest"><p>□ 从年初首提“完善中国特色稳市机制建设”，到年末稳市机制纳入顶层部署，稳市机制建设已从应对波动的阶段性举措，转为常态化、制度化的系统性安排</p><p>□ “改”与“稳”协同发力，资本市场韧性增强，正在加快形成良好发展生态</p><p>2026年是资本市场以深化改革提质、以稳市机制筑基的一年。</p><p>面对变乱交织的外部环境，资本市场投融资综合改革协同推进，把全力维护市场安全稳定置于重要位置，稳市机制建设持续完善，着力阻断外部市场风险冲击、增强市场内在稳定性。</p><p>改革攻坚：投融资综合改革持续深化</p><p>改革是塑造长期价值的动力。投融资综合改革仍在持续深化，着力增强市场内在稳定性。</p><p>在投资端，打通“引长钱”卡点堵点，促使资金结构向耐心资本转变。4月修改公布的《证券期货法律适用意见第18号》将全国社保基金、基本养老保险基金、企业年金、商业保险资金、公募基金、银行理财等中长期资金明确纳入战略投资者；12月发布的《全国社会保障基金境内投资管理办法》扩大了全国社保基金投资范围。</p><p>公募基金改革同步推进，《公开募集证券投资基金运作管理办法》时隔12年迎来全面修订，权益类基金成立门槛下调；支持中小基金公司规范健康发展一揽子措施快速跟进，摊余成本法债券基金重启，股债恒定比例指数基金上报获受理，科创债场外指数基金首批已成立……</p><p>权威部门11月底公布的数据显示，今年以来，公募基金、券商自营、各类养老金、保险资金等机构投资者合计净买入A股近8500亿元。</p><p>在融资端，着力服务经济社会高质量发展，持续提升制度包容性、适应性。深化创业板改革意见发布，增设第四套上市标准；科创板第五套上市标准适用范围扩大至人工智能领域，并支持量子科技、生物制造、具身智能等未来产业企业上市……适配科技创新规律的直接融资服务体系有望加速构建。</p><p>突出“扶优限劣”，再融资制度正迎来重构。沪深北交易所推出优化再融资一揽子措施，未盈利科技企业再融资间隔期缩短至不少于6个月；主板“轻资产、高研发投入”认定标准业务指引发布，落地主板科创企业再融资差异化安排；修订后的《上市公司证券发行注册管理办法》公开征求意见，拟建立定增储架发行制度……</p><p>iFinD数据显示，沪深交易所年内共计70家企业IPO，融资金额约2116.04亿元，其中九成以上属于战略性新兴产业和高新技术企业，资本市场与新质生产力双向奔赴的态势加快形成。</p><p>制度铺路：稳市机制转向常态化安排</p><p>“稳市机制”是今年资本市场一条鲜明的政策脉络。从年初首提“完善中国特色稳市机制建设”，到年末稳市机制纳入顶层部署，稳市机制建设已从应对波动的阶段性举措，转为常态化、制度化的系统性安排。</p><p>“完善中国特色稳市机制建设，丰富跨周期逆周期调节的手段和机制，进一步增强市场内在稳定性。”中国证监会主席吴清在今年全国两会上谈及“十五五”时期推进资本市场高质量发展的主要考虑时说。</p><p>4月召开的中央政治局会议提出“稳定和增强资本市场信心”，7月召开的中央政治局会议强调“提升资本市场韧性和信心”。国联民生证券首席经济学家陶川认为，从“稳信心”到“提韧性”的措辞变化，体现出更加侧重外部震荡下的制度护城河建设。</p><p>进入下半年，外部冲击加剧，政策加力稳市。四季度以来，政策端密集出手，稳市机制从阶段性托底转向常态化安排。</p><p>11月6日、11月27日，国务院常务会议两次部署资本市场工作，先后提出完善、持续完善资本市场稳市机制。12月召开的中央政治局会议、中央经济工作会议将“完善资本市场稳市机制”纳入2027年经济工作部署。</p><p>稳市有工具——股票回购增持再贷款利率降至1%，第三批证券基金保险互换便利落地操作，沪深北交易所将融资保证金比例下限降低至80%，沪深北交易所、中国结算推出一揽子降费措施，首批18只主动ETF合计募资360亿元，创业板做市制度落地……稳市工具接连落地，释放出持续维护市场平稳发展的强信号。</p><p>稳市有力度——iFinD数据显示，10月初以来，股票型ETF累计净申购超1万亿元，总规模达到3.23万亿元。第三批互换便利操作落地后，目前实际投放金额已超三分之一；11月股票回购增持贷款申请额度创近年来单月新高，超过今年前10个月申请贷款额度累计总和。</p><p>稳市有后手——中央财办有关负责人解读中央经济工作会议精神时强调“优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动”。中国证监会近期已就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流，各方将加强工作协同，实施好存量政策，谋划出台更多增量政策。</p><p>生态优化：打造更具韧性的资本市场</p><p>“改”与“稳”协同发力，资本市场韧性增强，正在加快形成良好发展生态。</p><p>上市供给向硬科技集聚。iFinD数据显示，年内A股共计进行了144宗IPO，募资总额2371.66亿元。其中，科创板和创业板企业合计达到47家，募资规模占比超六成。从行业分布看，电子行业募资占比近五成。</p><p>“让更多代表新质生产力的优质企业获得资本支持，尤其是硬科技企业能够获得资本支持，是推动经济高质量发展、高水平科技自立自强的重要一环。”方正证券首席经济学家燕翔说。</p><p>回报力度向新高点攀升。年内A股合计分红超2.51万亿元、同比增长25%，加上已披露未实施部分，全年将突破2.6万亿元；超过1500家公司已实施回购，实际回购金额超过1800亿元，其中用于“注销式回购”金额占已实施总金额的六成。</p><p>在博时基金首席策略分析师陈显顺看来，上市公司分红、回购持续夯实估值安全边际，盈利改善推动估值修复，中长期资金入市重塑市场定价体系，A股估值中枢具备上行基础。</p><p>严监管强保护更有力度。据不完全统计，年内百余家上市公司被立案调查，部分公司高管被刑事追责。新一轮上市公司治理专项行动开展半年多来，截至11月底，37家公司大股东归还占用资金超196亿元，15家涉及资金占用、违规担保的上市公司及有关责任人被严肃惩处。</p><p>这一年，债券、期货市场等扩容提质，股债期协同服务实体经济的格局更加清晰。</p><p>数据显示：今年前10个月，交易所债券市场发行科创债、绿色债等专项品种债券1.12万亿元；年内新成立公募REITs规模较去年全年增长51.8%；9个期货和期权品种年内上市……</p><p>向前看，随着稳市机制持续完善、投融资改革持续深化，资本市场将以更稳的制度底座、更畅的投融资循环，更好服务实体经济与新质生产力发展，为经济高质量发展注入持久资本动能。</p><p class="cont-note">（以下内容接第1版）</p><p>iFinD数据显示，沪深交易所年内共计70家企业IPO，融资金额约2116.04亿元，其中九成以上属于战略性新兴产业和高新技术企业，资本市场与新质生产力双向奔赴的态势加快形成。</p><p>制度铺路：稳市机制转向常态化安排</p><p>“稳市机制”是今年资本市场一条鲜明的政策脉络。从年初首提“完善中国特色稳市机制建设”，到年末稳市机制纳入顶层部署，稳市机制建设已从应对波动的阶段性举措，转为常态化、制度化的系统性安排。</p><p>“完善中国特色稳市机制建设，丰富跨周期逆周期调节的手段和机制，进一步增强市场内在稳定性。”中国证监会主席吴清在今年全国两会上谈及“十五五”时期推进资本市场高质量发展的主要考虑时说。</p><p>4月召开的中央政治局会议提出“稳定和增强资本市场信心”，7月召开的中央政治局会议强调“提升资本市场韧性和信心”。国联民生证券首席经济学家陶川认为，从“稳信心”到“提韧性”的措辞变化，体现出更加侧重外部震荡下的制度护城河建设。</p><p>进入下半年，外部冲击加剧，政策加力稳市。四季度以来，政策端密集出手，稳市机制从阶段性托底转向常态化安排。</p><p>11月6日、11月27日，国务院常务会议两次部署资本市场工作，先后提出完善、持续完善资本市场稳市机制。12月召开的中央政治局会议、中央经济工作会议将“完善资本市场稳市机制”纳入2027年经济工作部署。</p><p>稳市有工具——股票回购增持再贷款利率降至1%，第三批证券基金保险互换便利落地操作，沪深北交易所将融资保证金比例下限降低至80%，沪深北交易所、中国结算推出一揽子降费措施，首批18只主动ETF合计募资360亿元，创业板做市制度落地……稳市工具接连落地，释放出持续维护市场平稳发展的强信号。</p><p>稳市有力度——iFinD数据显示，10月初以来，股票型ETF累计净申购超1万亿元，总规模达到3.23万亿元。第三批互换便利操作落地后，目前实际投放金额已超三分之一；11月股票回购增持贷款申请额度创近年来单月新高，超过今年前10个月申请贷款额度累计总和。</p><p>稳市有后手——中央财办有关负责人解读中央经济工作会议精神时强调“优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动”。中国证监会近期已就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流，各方将加强工作协同，实施好存量政策，谋划出台更多增量政策。</p><p>生态优化：打造更具韧性的资本市场</p><p>“改”与“稳”协同发力，资本市场韧性增强，正在加快形成良好发展生态。</p><p>上市供给向硬科技集聚。iFinD数据显示，年内A股共计进行了144宗IPO，募资总额2371.66亿元。其中，科创板和创业板企业合计达到47家，募资规模占比超六成。从行业分布看，电子行业募资占比近五成。</p><p>“让更多代表新质生产力的优质企业获得资本支持，尤其是硬科技企业能够获得资本支持，是推动经济高质量发展、高水平科技自立自强的重要一环。”方正证券首席经济学家燕翔说。</p><p>回报力度向新高点攀升。年内A股合计分红超2.51万亿元、同比增长25%，加上已披露未实施部分，全年将突破2.6万亿元；超过1500家公司已实施回购，实际回购金额超过1800亿元，其中用于“注销式回购”金额占已实施总金额的六成。</p><p>在博时基金首席策略分析师陈显顺看来，上市公司分红、回购持续夯实估值安全边际，盈利改善推动估值修复，中长期资金入市重塑市场定价体系，A股估值中枢具备上行基础。</p><p>严监管强保护更有力度。据不完全统计，年内百余家上市公司被立案调查，部分公司高管被刑事追责。新一轮上市公司治理专项行动开展半年多来，截至11月底，37家公司大股东归还占用资金超196亿元，15家涉及资金占用、违规担保的上市公司及有关责任人被严肃惩处。</p><p>这一年，债券、期货市场等扩容提质，股债期协同服务实体经济的格局更加清晰。</p><p>数据显示：今年前10个月，交易所债券市场发行科创债、绿色债等专项品种债券1.12万亿元；年内新成立公募REITs规模较去年全年增长51.8%；9个期货和期权品种年内上市……</p><p>向前看，随着稳市机制持续完善、投融资改革持续深化，资本市场将以更稳的制度底座、更畅的投融资循环，更好服务实体经济与新质生产力发展，为经济高质量发展注入持久资本动能。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+</section>
+<section id="sec-1">
+  <div class="sec-head"><span class="sec-no">第2版</span><h2>要闻</h2><span class="sec-cnt">4 篇</span></div>
+  
+<article class="card" id="art-2308609">
+  <h3>七部门部署大中小企业融通三年行动 推动国企率先首购中小企业创新产品</h3>
+  <div class="meta">第2版 · 要闻 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308609.htm" target="_blank">原文链接 ↗</a> · 1181字</div>
+  <div class="body">
+    <p>工业和信息化部等七部门12月30日对外发布《推动大中小企业协同融通发展三年行动计划（2027—2029年）》。这是“十五五”规划纲要明确“推动大中小企业协同融通发展”后，首份以协同融通为主题的专项行动计划。</p>
+    <div class="rest"><p>计划提出：到2029年，分行业分领域推动建成一批以产业链生态建设为驱动、以数据要素赋能为核心的产业数字化平台；打造平台赋能、数据联通、创新协同、产能共享等一批新型融通模式；大中小企业融通创新、相互赋能格局基本形成。</p><p>创新互促是此次政策部署的重要抓手。计划提出：常态化开展大企业“发榜”、中小企业“揭榜”，推动国有企业率先试用、首购中小企业创新产品；支持央国企、龙头企业主动开放试验验证场景、应用场景、规模化商用场景，积极与中小企业共享技术、标准、渠道等资源；支持大中小企业结成“应用场景联合体”，共同打造首台（套）重大技术装备、首批次新材料、首版次软件和新产品等创新成果。</p><p>蓝点触控创始人、董事长刘吴月在接受上海证券报记者采访时表示，龙头企业开放真实产线，对具身智能等中小企业的创新产品而言，不只是提供一次试用机会，更是完成产品验证和数据积累的关键一步。他认为，真实产线产生的数据质量高于实验室模拟数据，这些数据又能反向优化算法和产品，形成“现场部署—数据回流—算法迭代—性能升级”的闭环。</p><p>在市场共拓方面，计划提出：鼓励跨境电商、海外仓、国际物流、直播电商等平台企业发挥品牌、市场、渠道优势，为中小企业提供资讯、通关、物流、合规等一站式出海服务；支持大企业联合中小企业组团境外参展，鼓励有条件的地方给予政策支持。</p><p>在产业共链方面，计划提出：引导大企业联合中小企业建立完善供应链预警机制，集合中小企业零散采购需求开展长期协议采购和团购；引导大企业及时支付中小企业账款，优先采用现金支付，不得强制中小企业接受各类非现金支付方式和滥用非现金支付方式变相延长付款期限。</p><p>为增强政策落地的持续性，计划提出：探索开展大中小企业协同融通发展评价，从供应链开放、及时付款、协同创新、价值共享、风险共担等维度进行定量评价，推动评价结果应用；引导上市公司在可持续发展报告中专门披露平等对待中小企业情况。计划还提出，将国有企业向中小企业开放创新资源纳入经营业绩考核特殊事项清单，对融通创新取得重大成果的企业在产业链链长及专精特新企业认定、重点产品及工艺联合申报等方面予以支持。</p><p>计划提出，支持大企业依法通过股权投资、战略入股等方式，与掌握关键核心技术、创新能力突出的优质中小企业建立资本纽带，实现优势互补、发展共赢。</p><p>刘吴月认为，计划将大中小企业融通从单次对接、短期合作，推向创新协同、订单共享、供应链共稳、风险共担的长期机制。随着国企率先试用、首购中小企业创新产品，以及供应链预警、集中采购、协同融通评价等举措落地，中小企业将获得更多进入大企业供应链、参与重大项目和拓展国内外市场的机会。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308610">
+  <h3>明年第一批“国补”资金已下达 支持地方抓紧启动实施以旧换新政策</h3>
+  <div class="meta">第2版 · 要闻 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308610.htm" target="_blank">原文链接 ↗</a> · 461字</div>
+  <div class="body">
+    <p>“两新”政策前置，2027年第一批设备更新项目清单和消费品以旧换新资金已经下达。</p><p>近日，国家发展改革委会同有关部门：下达2027年第一批超长期特别国债支持设备更新项目清单，共安排约490亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约2500个项目；下达2027年第一批400亿元超长期特别国债支持消费品以旧换新资金，支持地方抓紧启动实施2027年以旧换新政策，更好满足元旦、春节假期群众消费需求。</p>
+    <div class="rest"><p>下一步，国家发展改革委将会同各有关部门，强化统筹推进和跟踪调度，加强项目和资金监管，加快设备更新项目建设，合理把握以旧换新工作节奏，均衡有序使用中央资金，持续释放“两新”政策效能。</p><p>国家发展改革委表示，自2024年实施“两新”政策以来，在支撑产业升级、释放消费潜能、促进绿色转型、改善民生福祉等方面取得了显著成效。在“两新”政策带动下，2024年、2025年和2026年前11个月，设备工器具购置投资分别同比增长15.7%、11.8%和8.5%，装备制造业增加值分别同比增长7.7%、9.2%和10.2%。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308611">
+  <h3>一张处方的“破冰之旅”——“十五五”开局之年脑机接口商业化探路记</h3>
+  <div class="meta">第2版 · 要闻 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308611.htm" target="_blank">原文链接 ↗</a> · 2569字</div>
+  <div class="body">
+    <p>“捏起一颗小金桔，对普通人而言是一个再寻常不过的动作，但对丧失手部功能的高位截瘫患者来说，这是康复路上一个值得欣喜的进步。”博睿康医疗科技（上海）有限公司产品总监王昱婧说，经过4个月的康复训练，小徐已经能够徒手捏起小金桔。</p>
+    <div class="rest"><p>2026年7月13日，博睿康植入式脑机接口手部运动功能代偿系统（NEO）获批上市后的首张处方在上海开出，全球首例商业化脑机接口植入手术在复旦大学附属华山医院完成。小徐正是NEO系统“首方”植入手术的患者。该系统为符合条件的脊髓损伤患者手部运动功能重建带来全新治疗方案。</p><p>2026年被业内称作脑机接口临床应用元年。在政策支持下，随着神经信号处理、人工智能等技术突破，我国脑机接口呈现多技术路线协同推进、体系化发展的格局。</p><p>十年前一场车祸导致小徐脊髓损伤，右手手指长期蜷缩。植入NEO系统4个月后，他已经能完成倒水动作。“右手臂力量大了许多，也能抬得更高了，许多以前做不到的事现在都可以做到了。”小徐笑着说，希望加强训练提升生活自理能力。12月初，在浦江创新论坛2026脑机接口大会开幕式现场，小徐和另外两位植入式脑机接口受试者徒手写下了“脑机接口临床应用元年”的字样。</p><p>2026年3月，NEO系统获得国家药监局三类医疗器械注册证，成为全球首款获批上市的侵入式脑机接口医疗器械。NEO获批上市后两天即获国家医保局医保编码赋码，体现了注册审评、临床应用和支付衔接的系统性协同能力。从“首证”到“首方”，脑机接口的健康有序发展体现了多方面的协同。</p><p>政策端密集发力。2026年，培育发展脑机接口等未来产业被写入政府工作报告；“十五五”规划纲要提出，推动脑机接口等成为新的经济增长点。药监部门启动相关审评要点编制与标准制定，为行业明确了发展路径和监管预期。</p><p>临床端走向规范化。全国性的临床术式规范化培训启动，头部医院牵头搭建标准化的手术、康复与随访路径，行业开始从少数团队开展的探索性手术，转向可复制、可推广的常规临床技术。</p><p>支付端实现破冰。以上海等地为代表，创新产品获批后快速纳入地方医保医用耗材目录，商业健康保险同步适配覆盖，商业化的支付闭环开始形成，为新技术普惠化落地创造条件。</p><p>“从全球‘首证’到全球‘首方’，从单中心探索到全国多中心验证，再到临床病房建设全面铺开，脑机接口正在以‘中国速度’完成临床应用‘从0到1’的历史性跨越。”临港实验室首席科学家洪波说。</p><p>“首方”之后，更多符合NEO系统植入条件的脊髓损伤患者选择尝试这项前沿技术。王昱婧介绍，博睿康已在国内多省市完成36例临床试验以及20余例上市后商业化植入手术，整体推进节奏符合预期，NEO系统全部受试者全植入时长累计超22000天，最长植入时长超1100天。</p><p>展望未来，受访人士预判，随着硬膜外植入式、皮层刺入式等多种技术路线并行发展，我国脑机接口技术有望围绕不同应用需求持续取得突破，在医疗、消费、工业等多场景落地。</p><p>——高通量、高性能产品加快布局。“高通量、高性能是侵入式脑机接口技术攻关的重点。”北京智冉医疗科技有限公司联合创始人、首席执行官宋麒说，开展确证性临床试验，是产品获批的必经之路和最关键的一步。国内方面，智冉医疗和上海阶梯医疗科技有限公司开展的多中心注册临床案例合计已近80例，意味着我国自主研发的高通量侵入式脑机接口技术进入临床转化的快车道。在宋麒看来，未来两年全侵入式产品有望获证上市。</p><p>——由功能代偿向神经功能修复和精准诊疗拓展。“一位瘫痪近5年的患者采用脑机接口与脊髓电刺激联合方案，术后一年实现支具辅助下拄拐行走。”中国信息通信研究院知识产权与创新发展中心主任、脑机接口产业联盟秘书长李文宇说，脊髓损伤、脑卒中后运动障碍、语言障碍、癫痫、帕金森病等方向的临床验证牵引脑机接口技术创新迭代；面向失明、失聪等适应症的探索，也在积极推进。</p><p>李文宇预判，随着新型电极材料、高通量神经信号采集芯片、人工智能及微创植入技术的协同突破，脑机接口将加快由简单指令识别向连续运动控制、自然语言解码和双向神经交互演进。</p><p>——加快多元应用场景落地。非侵入式产品的临床探索和商业化起步较早，主要集中在康复训练、监测评估、认知障碍干预等场景。华脑安全（北京）科技有限公司运营合伙人陈赣萍介绍，未来脑机接口技术将会广泛应用于生产生活中，目前，便携式终端设备已在冶金、矿山、电力等工业高危作业场景应用，依托脑机接口对中枢神经的解码机制，可以从源头表征作业人员的作业安全状态和健康变化情况。</p><p>据不完全统计，我国接受脑机接口植入手术超过一个月且设备仍在体内的患者超过160人，超过20家医院开设脑机接口相关门诊或病房。虽然已经有不少植入患者，多家医院也开设了门诊或病房，但脑机接口的长期安全性和卫生经济学证据仍不充分。此外，可持续的支付体系不完善、临床规范和术后随访机制不健全也是亟待补齐的短板。</p><p>——明确脑机接口适应症的评价标准。“脑机接口适应症的评价标准有待统一，以视觉脑机为例，使用后，失明患者是以能够分辨物体作为临床终点，还是要分辨具体颜色、形状，目前还不明确。”英诺基金执行董事李英杰说，当前，设备植入时间还相对较短，长期安全性还需要更多临床数据支撑。</p><p>业内人士表示，监管部门已出台脑机接口产品分类界定、通用名称、术语标准等基础文件，建议进一步细化各类产品对应的临床证据要求和审批流程，为企业提供清晰的合规路径。</p><p>——探索多元化支付方式。脑机接口产品研发和制造成本高，仅靠患者自费难以实现规模化普及。王昱婧、宋麒等业内人士建议，持续推动医保、商保、惠民保等多元支付方式衔接，鼓励有条件的地方先行先试，逐步降低患者支付门槛。</p><p>——建立临床规范和术后长期随访机制。“电极和封装能用多久、新设备能不能兼容已经植入的系统、产品停产或者企业退出以后谁来接手维护，这些问题从设计产品的第一天起就要考虑。”首都医科大学附属北京天坛医院神经外科副主任医师周文剑龙说，脑机接口产业创新和临床研究要特别加强安全、隐私保护与伦理治理，让患者真正获益。</p><p>业内人士普遍建议，加快建立行业统一的临床规范和分级培训体系，扩大临床人才储备；建立长期随访登记制度，动态补齐临床和术后服务的配套能力短板。</p><p>“随着政策、支付、服务等配套不断完善，脑机接口将加快从‘技术突破’迈向‘规模应用’。”李文宇说。</p><p>（新华社北京12月30日电）</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308612">
+  <h3>出海2026：新质生产力领跑 外贸动能焕新</h3>
+  <div class="meta">第2版 · 要闻 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308612.htm" target="_blank">原文链接 ↗</a> · 2237字</div>
+  <div class="body">
+    <p>◎记者 宋薇萍 罗茂林 严曦梦</p><p>2026年，我国人工智能、机器人、创新药相关产品加快走向世界，成为继电动汽车、锂电池、光伏产品之后，中国外贸的新动能。更深刻的变化在于，中国企业出海正从单一产品输出，向技术标准、研发平台、临床运营与全链条服务能力输出跃升。</p>
+    <div class="rest"><p>机器人：从卖机器到输出能力</p><p>在挪威当地的汉堡王门店，擎朗机器人接管了店里的清洁工作，服务人员可以更好地专注于顾客服务，客流量随之增长30%……过去一年，擎朗海外营收占比已稳超五成，仅商用清洁机器人的收入占比就已超过40%。</p><p>上海海关数据印证了这种旺盛势头。今年前11个月，上海口岸清洁机器人、工业机器人、手术机器人及仿生机器人出口额达172.7亿元，占全国机器人出口总额的35.9%，销往131个国家和地区。其中：清洁机器人是主力，占上海口岸机器人出口总值的65.6%；工业机器人出口额同比增长22.3%。</p><p>微创机器人创始人、董事长何超对上海证券报记者表示，截至11月13日，公司的图迈腔镜手术机器人全球商业化订单累计突破400台，今年海外新增订单超过200台，覆盖70多个国家和地区。</p><p>复购、增购也是新看点。“在克利夫兰医学中心阿布扎比医院，临床团队在充分使用后选择增购，并把订单给了中国品牌，这充分说明中国手术机器人在性能、临床价值和服务上已不逊色于国际品牌。”何超说。</p><p>傅利叶已为全球40多个国家和地区的2000余家机构与医院提供服务。傅利叶创始人兼CEO顾捷把“第二次采购”归结为两个因素：一是中国拥有全球最完整的机器人产业链，能够推动技术快速迭代和规模化应用；二是中国已经成为全球机器人创新最活跃的市场之一，涌现出大量创新成果，并率先进入真实场景验证。</p><p>微创机器人认为，当装机规模从近300台迈向500台，挑战已不再局限于生产产能，更在于各国医生培训、耗材供应、临床支持和工程师服务能否同步跟上。商业化竞争的瓶颈，正在从生产制造端向组织交付和本地化运营能力转移。</p><p>优必选不单纯售卖机器人硬件，而是联合本地合作伙伴，针对不同场景做二次开发，形成软硬件一体的解决方案。例如：在泰国，公司与国王科技大学共建共研共创中心，开放硬件SDK接口，让本土团队自己开发汽车和新能源场景；在韩国、欧洲，公司通过合作，把产品送进汽车零部件产线做POC验证。</p><p>AI模型：Coding浪潮与国产模型出海</p><p>7月31日，DeepSeek低调更新了一则API日志，外界期待已久的V4-Flash悄然上线。市场却很快给出反馈：隔周港股开盘，阿里巴巴、MiniMax分别上涨7.01%和7.2%。又过了一周，V4-Flash以8.83万亿token的周调用量登上OpenRouter平台榜首。</p><p>DeepSeek的故事是今年大模型行业的缩影。如果说“Coding”写下了今年国产大模型商业化叙事的一笔，那另一笔则由“开源”书写。</p><p>中国大模型在海外的存在感，最先体现在开源社区的数据里：今年一季度，Hugging Face报告显示：中国研发的开源模型下载量已占全球总量的41%，居世界第一；在最受欢迎的开放模型榜单上，Qwen、Kimi、DeepSeek占据多个席位。开源的价值在于“外溢”：它可打破封闭式研发的高墙，迅速激活产业链上下游。</p><p>Kimi可作案例。7月17日，Kimi K3一经发布即登顶Arena前端编程榜首；10天后，月之暗面公司公布完整权重、技术报告和训练基础设施，向社区开源；两个月后，AWS宣布K3上线Bedrock，由其托管推理和计费，全球开发者可直接调用、按token付费。</p><p>在东吴证券首席分析师张良卫看来，开源模型正在冲击闭源模型的定价根基：中国开源模型能力快速提升，虽与海外顶尖闭源模型仍有差距，但已迈过“可用”门槛，且价格显著更低。开源扩散之后，越来越多国家和企业直接把中国模型当成产品底座。</p><p>“国产AI模型已从技术验证进入海外开发者真实付费阶段。”国联民生证券分析师吕伟认为，随着token服务和模型收入同步放大，收入链条有望延伸至国产芯片、超节点和算力服务。</p><p>短短一周，瑞博生物接连宣布两笔重磅海外合作：12月16日与拜耳达成最高超过10亿欧元的BD交易，推进心脏靶向siRNA药物研发；此前，公司刚与瑞典Sobi签下潜在总额约44亿美元的授权协议。</p><p>这两笔岁末大单是中国创新药出海热潮的缩影。今年以来，石药集团与阿斯利康、恒瑞医药与百时美施贵宝、翰森制药与罗氏先后达成潜在总额均超过百亿美元的授权合作。医药魔方数据显示，截至12月14日，中国创新药对外授权交易总金额已超过1900亿美元，较2025年增长38%，占全球的59.6%。</p><p>“平台化”“早期化”“长期化”是今年我国创新药出海的关键词。“头部交易的标的从单个分子拓展至多个项目及研发平台，跨国药企开始在‘播种期’就与中国药企并肩下注。”上海市卫生和健康发展研究中心主任金春林表示，创新药出海已从早期产品外销，转向靶点发现、临床转化和全球注册能力的系统输出。</p><p>随着创新药加速进入全球市场，全球临床开发能力正成为新的门槛。面向2027年，多款国产创新药将迎来关键临床数据读出和海外监管审评节点，其能否顺利进入国际市场，将成为观察中国创新药出海质量的重要窗口。</p><p>在金春林看来，接下来创新药产业仍须补齐四方面短板：一是全球多中心临床运营能力，这是多数企业最直接的瓶颈；二是海外商业化与市场准入能力，需积累当地诊疗规则和支付体系经验；三是上游关键耗材的国产化替代能力；四是源头创新能力，提高出海天花板。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+</section>
+<section id="sec-2">
+  <div class="sec-head"><span class="sec-no">第3版</span><h2>市场</h2><span class="sec-cnt">3 篇</span></div>
+  
+<article class="card" id="art-2308614">
+  <h3>A股2026 告别极致分化 结构归于均衡</h3>
+  <div class="meta">第3版 · 市场 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308614.htm" target="_blank">原文链接 ↗</a> · 2621字</div>
+  <div class="body">
+    <p>上证指数1年以来的周K线图 张大伟 制图</p><p>2026年，全球多数股市都在AI资产的裹挟下，经历了从“美好夏天”到“行情艰难”的转换。从亢奋到迷茫，从“怕错过”到“怕失去”，全球股民走过相似的心路历程。</p>
+    <div class="rest"><p>A股亦冲高回落，主要股指均在6月前后定格全年高点。截至12月30日收盘，上证指数报3583.57点，年K线下跌9.71%；深证成指年线跌23.67%，创业板指年K线跌31.46%，科创综指年K线跌14.69%。</p><p>展望2027年，“收敛”“均衡”成为机构研判行情时提到的关键词。部分机构认为，明年A股的行情宽度有望拓展。对于AI板块，虽然产业趋势仍在，但股价上行需要更多超预期因素催化；非AI板块或将迎来转机，内需修复、制造业出海等主线有望获得更多关注。</p><p>全球联动更加紧密，是2026年市场的重要特征。</p><p>今年全球市场紧密联动，背后主要有两个原因：一是AI产业链在全球范围的精细分工；二是全球投资者对AI前景的一致性预期。头部云厂商定期公布的AI资本开支指引，成为引导市场预期的重要指标，极大程度左右了AI板块的交易情绪。</p><p>今年上半年，北美四大云厂商（谷歌、微软、亚马逊、Meta）陆续更新资本支出展望，将2026年资本开支预期上调至合计7000亿美元至7300亿美元，同比增长68%至70%，远超市场预期。此举显著拔高了AI交易热度，进一步造成全球股市的极致结构性分化。</p><p>中信证券研究部测算，今年以来，全球股票市场的行情宽度普遍收窄，AI与非AI板块的走势明显分化。其中，中、美、日、韩四个市场的AI核心组合相对非AI核心组合的超额收益在上半年快速上行，一度达到约150%，该现象历史罕见。</p><p>中信证券分析，上半年行情走向偏离预期，主要是难以预料到随着AI投资规模的急剧扩张，AI硬件对其他经济部门短期内产生了大量的“负外部效应”，即导致消费品生产物料价格暴涨，虹吸债券市场使得海外政府债券利率飙升等，使得行情分化的极端程度大幅超出预期。</p><p>日中则昃，月满则亏，极致分化最终演变为极致收敛。下半年，北美四大云厂商2026年三季度合计自由现金流转负，引发市场对资本开支前景的担忧。同时，各大市场的AI交易已十分拥挤，任何筹码松动都可能引发行情反转。</p><p>7月开始，全球AI资产集体高位下挫。截至12月下旬，英伟达市值一度较峰值蒸发近3万亿美元，SK海力士股价较高点回撤约三分之二。A股市场中，电子、通信两大热门行业下半年板块内不少高弹性的标的回撤超过50%，中际旭创、新易盛等龙头公司年内股价振幅超过150%。</p><p>但在AI投资退潮过程中，A股也有一些积极迹象值得关注：一方面，国产算力主线下半年持续升温，半导体设备、华为昇腾、国产GPU等细分方向轮动走强，显示部分资金将关注点从海外链转向国产链；另一方面，AI短剧爆火，人形机器人离商业化只差“临门一脚”，产业热度从上游基建逐步扩散至下游应用。</p><p>上半年，在AI交易如火如荼之际，一种名为“HALO策略”的配置策略在全球投资圈兴起。HALO是指“重资产、低淘汰”的资产类别，它们不易被AI颠覆，在资产配置中能够与高成长科技股形成平衡，从而降低组合的波动率。</p><p>对于HALO策略在A股的应用，国金证券首席策略官牟一凌在今年3月的演讲中表示，海外投资者寻找的HALO资产，或许在中国市场存在更好的平替。相比于美股，A股营收分布本就集中于采矿业、制造业等不易被AI取代的行业，中国资产具有很强的实物属性。建议关注原油、铜铝、煤炭等资源品，并寻找消费板块的结构性机会。</p><p>回头看，在AI资产冲高回落的剧烈波动下，确实有部分行业展现较强的抗跌属性。以申万一级行业划分，截至12月30日收盘：煤炭、银行、石油石化指数今年以来均逆势飘红，年内分别上涨20%、10%和1%；公用事业、食品饮料、家用电器指数今年以来跌幅均在4%以内，跑赢同期大盘指数。</p><p>细分看，上述全年表现优秀的品种，可归为两类：一是传统高分红资产，包括煤炭、银行、石油石化、公用事业。机构认为，在低利率延续、中长期资金持续入市以及股东回报机制不断完善的背景下，红利资产具备较高的配置价值；二是大消费主线，包括食品饮料、家用电器。</p><p>部分机构表示，12月召开的中央政治局会议与中央经济工作会议均把扩大内需摆在突出位置，在政策支持下，我国服务消费潜力有望进一步释放。</p><p>展望2027年，机构普遍判断，AI与非AI板块的“跷跷板效应”仍可能延续较长时间，但板块间的结构性分化将趋于收敛。</p><p>就AI而言，尽管今年股票价格剧烈回撤，但产业发展趋势并未发生根本性改变。2027年，AI大厂投资继续增加，有机构预测北美四大云厂商资本开支合计接近1万亿美元。此外，GPU、高带宽内存、光模块等AI硬件目前仍然供不应求。</p><p>同时，有关AI的质疑开始涌现。市场担心如果AI商业化迟迟未取得重大突破，届时AI投资周期的向下拐点可能伴随新一轮风险资产出清。另外在2026年年末，黑客借AI工具入侵支付系统、Anthropic大规模毁书训练等风险事件集中爆发，引发人们对AI安全及AI道德的讨论。</p><p>摩根士丹利中国首席经济学家邢自强日前接受上海证券报记者采访时表示，2026年全球资本市场发生变化的最重要原因，是投资者对AI的商业前景、投资回报开始进入冷静期，这一趋势在2027年仍会延续。</p><p>“AI叙事降温不等于科技革命停滞。”邢自强说，“就AI产业而言，投资的上半场聚焦算力等‘卖铲人’，而下半场则在于应用如何落地。从这一点来看，具身智能代表的物理AI可能是下一阶段提升生产率的关键。”</p><p>对于非AI板块，中信证券首席策略师包承超在年度策略会上直言：没有理由对非AI板块继续悲观。在他看来，“分化收敛、行情宽度拓展”，可能是明年最重要的市场特征，表现为AI板块内部走势分化，非AI板块存在广泛的结构性修复机会。</p><p>包承超判断，2027年非AI板块潜在的改善因素在增多，包括海外高利率状况可能会缓解，汇兑损失有望同比减少，以先进制造业为代表的出海板块值得重点关注。此外，内需修复也是明年的重要线索，中央财政加力是内需行业盈利回升的核心变量。</p><p>东方财富证券首席策略官陈果将2027年中国股市策略主题定为“蓄力新均衡”，核心思路是以合理预期收益率为锚，从把握景气胜率转换至布局估值赔率。他认为：站在中期维度，AI产业趋势没有发生改变，AI应用赛道方兴未艾；价值风格与内需方向的潜在机会在增加，自由现金流稳定的资产与各行业拥有竞争壁垒的蓝筹具备重估机会。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308615">
+  <h3>接连开展不同期限逆回购操作 央行护航资金面平稳跨年</h3>
+  <div class="meta">第3版 · 市场 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308615.htm" target="_blank">原文链接 ↗</a> · 1626字</div>
+  <div class="body">
+    <p>12月29日，央行投放2000亿元可跨年的7天期资金</p><p>12月30日，央行将隔夜逆回购操作量由前一日的1030亿元增至2115亿元</p>
+    <div class="rest"><p>目前市场上隔夜资金充裕，但机构对2027年初资金价格的判断仍有分歧</p><p>临近年末，央行接连开展不同期限逆回购操作，呵护资金面平稳跨年。</p><p>债市方面，30年期国债期货也续创年内新高。随着跨年资金陆续到位，市场目光逐渐转向年初央行如何接续到期资金，以及银行何时加大债券配置力度。</p><p>观察年末央行如何安排资金投放，除了看单日投放多少，还要看这笔钱能用至何时。</p><p>12月29日，央行以固定数量、利率招标、多重价位中标方式，开展2000亿元7天期逆回购操作。同日，央行还开展1030亿元隔夜逆回购操作，全额满足一级交易商需求，操作利率维持在1.25%。当日有560亿元隔夜逆回购和4000亿元14天期逆回购到期，公开市场实现净回笼1530亿元。</p><p>尽管29日资金投放量小于到期量，但两笔资金的到期时间值得关注。12月15日投放的4000亿元14天期资金于年内到期，此后央行未再开展14天期操作。12月29日，2000亿元7天期资金落地，为机构提前安排跨年头寸提供支持。次日，央行加大隔夜资金投放力度，满足机构当日融资需求。</p><p>债市交易中，超长端国债期货表现活跃。12月30日，30年期国债期货主力合约跳空高开，盘初涨幅一度超过0.4%，最高报120.5元，触及年内高位，午后维持高位震荡，收报120.33元，上涨0.34%。相比之下，现券午后回调更为明显。30年期国债活跃券收益率早盘一度明显下行，午后回升至1.90%上方。</p><p>机构对明年初资金价格判断有分歧</p><p>将视线从年末几个交易日拉长至整个12月，可以看到，在这笔跨年资金落地之前，机构借隔夜资金的成本已经有所下降，非银机构的感受尤为明显。</p><p>据财通证券统计，截至12月25日，12月存款类机构隔夜质押式回购加权平均利率（DR001）均值为1.259%，较11月下降2.9个基点。同期，全市场隔夜回购利率（R001）与DR001的平均利差由6.6个基点收窄至2.5个基点，反映出非银机构与银行之间的隔夜融资成本差距缩小。</p><p>这一变化背后，是大行有了更多可供融出的资金。据财通证券统计，12月25日当周，大行净融出余额由3.14万亿元升至4.32万亿元。该机构分析，前期部分理财资金回流居民存款，稳定了银行负债，加之信贷需求偏弱，大行融出资金的能力有所增强。非银机构的资金安排也在变化。</p><p>不过，眼下隔夜资金充裕，机构对2027年初资金价格的判断仍有分歧。浙商证券认为，12月上半月，较低的隔夜利率与市场对流动性宽松的预期共同推动债券收益率下行。进入下半月，税期过后资金面未进一步明显转松，叠加当月中期借贷便利（MLF）缩量2000亿元、12月25日未投放可跨年的7天期逆回购等因素，部分投资者对年初资金面的判断趋于谨慎，1年期同业存单收益率转为窄幅震荡。</p><p>关注资金接续与银行配置节奏</p><p>跨年之后，资金面将迎来新一轮考验。</p><p>据财通证券测算，2027年1月5日、15日和25日，将分别有约1.2万亿元、1.4万亿元买断式逆回购和0.9万亿元MLF到期。与此同时，季初缴税、年初信贷投放及春节前备付，也将陆续影响银行的资金安排。</p><p>在财通证券看来，2027年初较难再现今年初存款增长超预期、央行主动大额投放、外汇占款补充流动性等因素叠加的局面。不过，考虑到1月政府债净融资和同业存单到期续发压力相对有限，资金面大幅收紧的可能性同样不高。该机构预计，央行或在较长期工具到期时增加短期资金投放，DR001有望继续围绕1.25%窄幅波动，银行与非银机构的融资成本差距或较12月略有扩大。</p><p>资金供给之外，年末卖债的银行何时回归买方，也是观察长债走势的一条线索。天风证券认为，跨年后，若银行逐步回补债券仓位，长端收益率可能在震荡中缓步下行，10年期国债收益率短期或先围绕1.5%左右震荡。对债市而言，从年末交易行情转向年初配置行情，还要看这部分买盘何时落地。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308616">
+  <h3>配置能力与陪伴成色成胜负手 基金投顾迈入百家竞逐新阶段</h3>
+  <div class="meta">第3版 · 市场 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308616.htm" target="_blank">原文链接 ↗</a> · 1845字</div>
+  <div class="body">
+    <p>第三批基金投资顾问业务试点名单12月29日落地，累计参与试点机构超过百家。叠加年内面向基金投顾服务参与者的专属T类份额设立，走过七年的基金投顾行业迎来供给扩容与制度重塑，加速向“以投资者回报为中心”的买方服务转型。</p>
+    <div class="rest"><p>在部分业内人士看来，随着业务资格稀缺性下降，行业竞争重心从“牌照”转向“服务与陪伴”：配置能力决定组合的风险收益底色，陪伴成色决定客户能否把账面收益转化为实际回报，两者共同构成百家竞逐新阶段的胜负手。</p><p>此次41家机构新增入围基金投顾业务试点，包括广发证券、长江证券、方正证券等24家证券公司，国寿安保基金、摩根基金、中信建投基金等15家基金管理公司，上海天天基金销售有限公司、北京雪球基金销售有限公司2家独立基金销售机构。至此，试点机构由首批5家扩容至百余家。</p><p>在中信证券看来，此次试点扩围后，标志着以基金投顾业务为代表的买方投顾服务已经迈向多层次、广覆盖的常态化发展新阶段。更多行业机构加入试点行列，既有利于以买方投顾专业服务提升投资者体验，又有助于引导居民财富有序转化为资本市场的中长期资金。</p><p>广发基金表示，从首批5家机构起步，到本次第三批落地，券商、外资公募、头部三方销售机构纷纷入局。这说明基金投顾不再是个别机构的创新试验，而正在成为财富管理行业的基础能力，竞争重心也从“牌照”转向“服务与陪伴”。</p><p>不同类型的主体各有所长，有望形成多元互补的行业服务生态。</p><p>中欧财富董事长郑焰认为，更多机构参与基金投顾业务，将丰富行业业态、形成多元互补的服务格局：各机构发挥自身差异化优势，协同打磨产品与服务，让投资者拥有更丰富的选择、更贴合需求的投资陪伴，最终收获更好的投资体验。</p><p>在永赢基金看来，随着市场参与主体不断丰富，业务资格本身所带来的差异化优势将逐步减弱。未来，行业竞争的重心将从组合管理能力、投资者陪伴服务能力，延伸到以客户投资目标为导向的综合财富管理能力。</p><p>配置能力与陪伴成色，首先体现在基金投顾业务客户持有体验上。</p><p>中欧财富提供的数据显示：截至今年9月末，75.45%的投资者认为投顾服务体验更好，较上年提升超过12个百分点。广发基金提供的数据显示，截至今年11月末，投顾客户平均使用投顾服务的时间已达579天。</p><p>国寿安保基金表示，基金投顾从机制上重塑利益分配，推动基金公司、销售机构与客户利益趋于一致，并通过长期陪伴式服务与投资者教育，帮助投资者提升投资认知能力、改善投资行为。</p><p>制度供给进一步理顺了利益链条。今年11月，中国证券投资基金业协会发布《关于做好公开募集证券投资基金投资顾问份额设立工作的通知》，设立专供投顾组合使用的T类份额。</p><p>中信证券认为，T类份额将投顾服务费和底层产品费用清晰切分，使投顾机构的收入更加独立和透明，付费真正来源于客户对投顾服务的认可，有利于行业竞争进一步向配置能力与陪伴服务倾斜。</p><p>“T类份额进一步切断了申赎佣金与销售行为的利益链条。”广发基金提到，切换T类份额后，收入从申赎佣金与尾佣转向投顾服务费，短期收入与长期投入之间的剪刀差会持续存在，机构需要足够的战略定力，把增长建立在客户保有和长期信任上。</p><p>向以客户投资目标为导向转型</p><p>从产品组合到账户服务，再到以客户投资目标为导向的财富规划，百家竞逐的格局已经铺开。</p><p>在业内人士看来，基金投顾资格放开只是起点，配置能力决定服务底色，陪伴成色与以客户利益为先的商业模式决定能走多远。把每位投资者的收益曲线管好，才能把制度红利转化为长期托付。</p><p>“一个组合只有一条净值曲线，但每一位投资者都有一条属于自己的收益曲线。”永赢基金表示，资金投入时点、持有期限以及申赎行为，都可能使客户实际收益与组合业绩产生较大差异，评价投顾服务的价值，除关注组合本身的风险收益表现外，还须更加重视客户账户层面的资金加权收益率、持有行为以及投资目标的达成情况。</p><p>这种以目标为导向的服务，最终仍落在信任与考核机制上。永赢基金提出：能否对合适的赎回与合适的买入给予同样的正向评价，是检验买方投顾理念是否真正落地的关键；客户取走大额用款后仍愿把子女教育、养老规划交回打理，这种长期信任才是投顾业务具有复利价值的资产。</p><p>郑焰也认为，基金投顾是长期服务，信任不是一次性建立的，短期市场波动和阶段性策略表现都可能影响客户对服务价值的判断，机构需要始终保持判断稳定、透明、可复盘。</p><p>人工智能的深入应用，为规模化提供个性化服务新工具。广发基金表示，未来将深化AI在投研数据处理、客户分层经营、陪伴内容生产等环节的应用——让AI处理数据和内容，让团队专注判断和陪伴。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+</section>
+<section id="sec-3">
+  <div class="sec-head"><span class="sec-no">第4版</span><h2>财经新闻</h2><span class="sec-cnt">4 篇</span></div>
+  
+<article class="card" id="art-2308617">
+  <h3>2026券商投行业务盘点：科创项目改写座次  投行转向“产业组织者”</h3>
+  <div class="meta">第4版 · 财经新闻 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308617.htm" target="_blank">原文链接 ↗</a> · 2648字</div>
+  <div class="body">
+    <p>2026券商投行业务盘点：科创项目改写座次 投行转向“产业组织者”</p><p>承销金额(亿元) 市场份额(%) 承销家数 市场份额(%)</p>
+    <div class="rest"><p>中金公司 789.57 33.27 21 12.80</p><p>中信证券 357.99 15.08 14 8.54</p><p>中信建投证券 353.40 14.89 13 7.93</p><p>国泰海通 292.71 12.33 29 17.68</p><p>华泰证券 86.76 3.66 8 4.88</p><p>广发证券 72.70 3.06 4 2.44</p><p>国投证券 45.59 1.92 6 3.66</p><p>国联民生 44.80 1.89 6 3.66</p><p>申万宏源证券 43.45 1.83 4 2.44</p><p>招商证券 42.37 1.79 4 2.44</p><p>国信证券 31.71 1.34 7 4.27</p><p>中泰证券 31.64 1.33 4 2.44</p><p>东吴证券 27.82 1.17 7 4.27</p><p>国金证券 23.26 0.98 6 3.66</p><p>财通证券 21.33 0.90 2 1.22</p><p>国元证券 14.22 0.60 2 1.22</p><p>长江承销保荐 13.40 0.56 3 1.83</p><p>中国银河 11.35 0.48 3 1.83</p><p>东莞证券 10.94 0.46 2 1.22</p><p>东方证券 9.16 0.39 2 1.22</p><p>数据来源：Wind 数据整理：徐蔚</p><p>2026年券商投行在温和复苏中完成结构性重塑：承销业务头部集中加剧，科创大项目改写投行座次；并购与跨境成为关键变量，能力分层与交易重构同步加速。展望2027年，券商投行从“通道商”向“产业组织者”转型，已不再是选择题，而是关乎生存的必答题。</p><p>向头部集中，科创改写座次</p><p>2026年A股IPO市场呈现回暖态势。截至12月30日，按上市日统计，全年共有144家公司完成IPO上市，累计募资2373.19亿元，较2025年分别增长26.32%和81.66%。但增量的分配高度不均：中金公司、中信证券、中信建投、国泰海通四家IPO承销金额分别为789.57亿元、357.99亿元、353.40亿元和292.71亿元，合计约1793.67亿元，占全年IPO募资总额的近八成；同期有16家券商IPO承销金额不足10亿元。</p><p>头部排序被大型科创项目改写。凭借募资666.07亿元的长鑫科技项目，中金公司IPO承销金额断层领先。长鑫科技IPO承销团由六家券商组成，中金公司、中信建投担任联席保荐机构及主承销商，国泰海通、国元证券、华泰联合、招商证券担任联席主承销商。这一单项目几乎让中金公司锁定全年IPO承销金额榜首的位置，也集中体现了超大项目对投行资本实力与风险承担能力的筛选效应。</p><p>债券承销的基本盘依然稳固，头部效应同样显著。截至12月30日，中信证券以24644.39亿元的承销规模居首位，国泰海通、中信建投、中金公司、华泰证券分列第二至第五位，承销金额均超过1.3万亿元。但与此同时，也有27家券商承销金额不足100亿元。</p><p>黑崎资本首席战略官陈兴文在接受上海证券报记者采访时表示，2026年是券商投行业务“筑底回升，结构重塑”的一年。从总量看，上市券商投行净收入重回增长通道，IPO融资连续第二年修复，债券承销保持扩张。但更值得重视的是深层变化：一方面，融资功能修复与节奏审慎并存，IPO延续“少而精”，资源向硬科技和新质生产力集中；另一方面，行业分化明显加深，头部机构凭借全链条能力扩大份额，中小机构则向北交所、区域产业债等细分赛道收缩、聚焦。“这种‘高质量扩容’，本质上是一次供给侧出清，为下一个周期奠定了更健康的竞争格局。”他说。</p><p>跨境业务成为头部与次头部券商之间的新“分水岭”。在2026年港股IPO保荐承销榜上，中金公司以884.57亿港元的承销规模领跑。港股股权承销前十名中，中资投行占据六席。中资投行对内地企业产业链的触达深度和下沉能力，正在转化为对国际大行的结构性优势。对头部券商而言，跨境能力决定项目弹性；对不具备跨境平台的中小券商而言，这条增量赛道几乎不可触及。投行业务的“分层”正从收入分层扩展为能力分层。</p><p>与此同时，并购重组成为2026年券商投行重塑格局的又一关键变量。年内A股并购重组审核持续放量，上会项目同比增逾六成。并购交易集中在半导体、算力、人工智能、高端装备等新质生产力方向，以及央国企专业化整合领域，交易类型以横向整合、补链强链、吸收合并为主。</p><p>南开大学金融发展研究院院长田利辉对记者表示，并购逻辑已从重规模转向重协同、买时间、抢赛道。券商从保荐承销转向交易顾问，必须补三门课：一是产业研究，真正懂技术路线与产业链卡位；二是估值定价，会为硬科技、未盈利资产和协同效应定价；三是交易结构设计，善用股份加现金、分期支付与业绩安排，并懂投后整合。“并购顾问卖的不是通道，而是产业判断与撮合能力。懂产业，才能定好价、配好局。”他说。</p><p>并购与跨境之外，全生命周期服务是同一逻辑的延伸。陈兴文认为，未来并购有望从政策驱动走向产业自发，财务顾问收入占比将持续抬升，并牵引投行、研究、投资、财富管理的全生命周期协同——谁先完成从“卖项目”到“经营客户”的转身，谁就能在下一轮周期中赢得定价权。</p><p>展望2027年，多名受访人士认为，券商投行的增量仍将呈结构性特征，投行收入从依赖股权融资周期转向多元驱动，竞争关键在产业深度与跨境广度。</p><p>田利辉认为，2027年的机会集中在五条线：一是IPO延续质量优先，大型硬科技企业与中小企业稳步发行并行推进；二是再融资靠储架发行与并购配套融资放量；三是并购重组在硬科技补链强链与央国企专业化整合中持续活跃；四是债券承销量增费降，科创债、绿色债与REITs、资产证券化是破局点；五是出海打开第二增长曲线。“投行的未来，不在牌照红利上，而在产业深度与跨境广度上。”他说。</p><p>在陈兴文看来，企业融资需求正从“上市追求”转向“资本规划”：更多企业依据现金流、产业周期与估值窗口，在IPO、定增、可转债和并购退出之间理性排序；再融资制度引入储架发行、市价定增等安排后，灵活性与市场化程度明显提升。发行节奏或将长期保持温和且富有弹性，“按需融资，小额快速”有望成为优质企业的新常态。</p><p>陈兴文表示：2027年融资工具或将更加分层，承销收入更多由再融资、科创债和证券化业务共同贡献；产业整合深化，将提升并购顾问、估值定价和交易方案设计的收入权重；投资联动可能打开收益空间，但也更考验资本约束与风险管理。从长远来看，投行竞争不再是项目数量的竞争，而是产业理解、资本组织与持续服务能力的竞争，收入稳定性与专业含金量有望同步提升。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308618">
+  <h3>从盯收益率到盯交易行为 债市宏观审慎管理聚焦源头</h3>
+  <div class="meta">第4版 · 财经新闻 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308618.htm" target="_blank">原文链接 ↗</a> · 1239字</div>
+  <div class="body">
+    <p>央行货币政策委员会2026年第四季度例会近日召开，关于债券市场的一处表述变化值得关注。会议提出，在延续“从宏观审慎的角度观察、评估债市运行情况”的基础上，将此前的“关注长期收益率的变化”调整为“密切关注主要投资者的非理性交易行为”。</p>
+    <div class="rest"><p>从关注收益率变化到关注投资者交易行为，这体现出央行对债券市场运行规律的认识进一步深化：宏观审慎管理更加注重风险形成的源头和传导过程；在保持适度宽松货币政策基调的同时，通过引导机构理性投资、防范顺周期行为放大市场波动，为债券市场高质量发展营造更加稳健的环境。</p><p>理解这一政策信号，需要结合当前债券市场的运行特征。今年以来，债市利率水平总体处于低位。12月30日，10年期国债收益率报1.543%，30年期国债收益率报1.909%。银行间隔夜资金利率维持在较低水平。</p><p>低利率环境有助于降低实体经济融资成本，但也对金融机构的投资能力和风险管理水平提出了更高要求。</p><p>随着债券票息收益空间收窄，部分机构倾向于通过拉长久期、提高杠杆、增厚交易收益等方式提升投资回报。当市场预期高度一致、交易策略趋同时，单个机构的投资行为可能通过市场交易相互强化，进而放大债券价格波动。</p><p>这一现象在近期债券市场有所体现。10月末以来，受部分信用主体风险舆情、资金面边际变化、交易盘止盈、机构预防性减仓及资管产品赎回等因素影响，部分债券出现阶段性调整。净值回撤、投资者赎回与机构卖券之间的相互传导，进一步凸显了加强宏观审慎管理的重要性。</p><p>从这一角度看，关注“非理性交易行为”，主要着眼于防范过度加杠杆、盲目拉长久期、交易行为过度趋同等潜在风险，避免局部风险通过顺周期交易向整个市场传导。</p><p>相较于单纯观察收益率变化，央行将机构交易行为纳入重点关注范围，有助于提高风险识别的前瞻性，在风险积累阶段及时加强监测和引导，增强债券市场自身的稳定性和韧性。</p><p>值得注意的是，此次例会在强调关注债券市场交易行为的同时，继续明确实施适度宽松的货币政策，保持流动性充裕，促进社会综合融资成本低位运行。这意味着，加强债券市场宏观审慎管理与保持货币政策适度宽松并不矛盾。前者着眼于维护金融市场稳健运行，后者着眼于为实体经济发展提供适宜的货币金融环境，二者相互配合、相互促进。</p><p>事实上，今年以来，央行已在完善债券市场稳定机制方面作出新的制度安排。比如10月26日，央行宣布设立债市非银大额赎回互换便利（BNSF）。该工具并非日常流动性供应，也不用于处置机构自身信用恶化等信用风险。</p><p>两项安排相互衔接，体现出债券市场宏观审慎管理正在进一步完善：一方面，通过加强对主要投资者交易行为的监测，防范风险过度积累；另一方面，通过建立应急流动性支持机制，降低风险集中释放时的市场冲击。</p><p>一个成熟的债券市场，既需要充足的流动性，也需要有效的风险约束；既需要充分发挥市场化定价功能，也需要健全的宏观审慎管理体系。从关注长期收益率变化，到关注主要投资者的非理性交易行为，表述调整的背后，是风险管理更加注重源头治理，市场稳定机制更加注重长效建设。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308619">
+  <h3>从5600美元到3500美元 黄金的2026换了“剧本”</h3>
+  <div class="meta">第4版 · 财经新闻 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308619.htm" target="_blank">原文链接 ↗</a> · 2301字</div>
+  <div class="body">
+    <p>黄金/美元 (XAU)周K线图</p><p>（1月2日——12月30日）</p><p>2026年12月某天一早，投资者李苏（化名）赶到工商银行宁波某支行，准备把200克积存金提取成金条。她在社交平台上说：“短线总是卖飞，这次提出来，我就不信十年后不值钱。”</p>
+    <div class="rest"><p>这或许是许多黄金投资者在2026年的真实写照。在全球通胀压力与美联储政策逆转下，国际金价从年初近5600美元/盎司的历史高点一路跌至3500美元/盎司附近，全年振幅创2013年以来最大。截至目前，国际金价年内累计跌逾17%。</p><p>投资者的黄金资产收益也坐上“过山车”：有的“老玩家”浮盈大幅减少；抄底抄在半山腰的“新玩家”进退维谷；有经验者早早转变策略以降低风险。新剧情早已上演，黄金已从稳健的避险资产，切换为高波动避险资产。每个市场参与者，都已置身一个全球资本重构与风险重估的财富变局中。</p><p>还沉浸在2025年史诗级行情中的投资者万万没想到，2026年伊始国际金价冲上5598.75美元/盎司，竟是全年最后的高光时刻。</p><p>彼时，全球目光还聚焦在美联储何时重启降息，看涨黄金之声此起彼伏。“心动了。有点闲钱想投资，黄金比较好入手。”想吃点短期红利的投资者陈琳（化名）告诉上海证券报记者，6月她第一次以约每克900元买入积存金，“周围人都说能涨回1000元以上”。</p><p>市场也给了她一点“甜头”，今年8月金价迎来一波反弹，一度重返1000元/克。然而行情很快反转，陈琳不仅浮盈尽失，而且浮亏难止。“就这么被套牢了，年底持仓还亏逾13%。”陈琳说，当时听劝没在高点卖出令她很懊悔，“我以为黄金不会像股票波动那么大”。</p><p>抄底热背后有一个被多数人忽视的巨变：黄金，已从传统印象中的稳健“避风港”，向高波动避险资产迁移。</p><p>“2026年黄金走势更像股票。”分析人士称，回顾全年，金价从1月底的历史高点回落逾36%，衡量黄金与股市联动程度的相关系数也从长期接近零的水平升至约0.41，9月以来，黄金在美股下跌日有超过七成时间同步走低。分析人士称，美联储加息、美元走强和股票抛售中的变现需求压过了避险属性。</p><p>在股票抛售过程中，黄金成了“提款机”。海通期货研究所宏观首席研究员周松源对记者表示，美联储加息后，AI板块被抛售，这就使得前期部分做多美股的杠杆仓位爆仓，投资者需补充保证金。在此情况下，投资者抛售黄金，以迅速获得流动性补仓美股。</p><p>“黄金都当股票炒了！”2025年入场的投资者张女士从今年初一路补仓，把积存金成本降至1051元/克，高点卖掉部分后又在5月末以960元/克的价格补了几万元。“现在金价跌了这么多，全当定存吧。”她说。</p><p>上下坡都要系紧“安全带”</p><p>当不少人在黄金“过山车”中迷失时，也有人凭借对市场的敬畏、对仓位的纪律和顺势切换，在剧烈波动中实现保值增值。</p><p>资深投资者靳成（化名）经历过多轮周期，此轮从2023年滚动持有黄金期货多单。踩中金价高点后，他始终绷着一根弦：去年末当看到金店挤满抢购金条、金饰的散户时，便决定先止盈离场。“这两年全球科技股和黄金都是大行情，能保住胜利果实就知足。”他说。</p><p>在黄金创造赚钱效应的同时，宏观环境已在悄然变化。2026年，中东能源冲击叠加美联储框架调整，共同改写了全球市场的定价坐标。靳成告诉记者，他今年也顺势而为，从高风险、高收益的黄金期货，转向震荡行情里赚取权利金的期权投资。</p><p>对普通投资者而言，这堂生动的黄金投资课，或许就是不要把短期投机当成稳赚不赔，要系紧“安全带”。“做短线的资金，见涨就及时抛出，不贪多也不要随波逐流。定期买的金条就作为长期配置。”陈琳表示，她也从追涨杀跌、被动跟随行情，逐渐学会了在极端市场情绪前控制自己的买卖节奏。</p><p>黄金正重归配置逻辑，消费市场也更趋理性。年末，全国最大的黄金珠宝产业聚集地深圳水贝一度水泄不通，一家档口店主告诉记者，黄金克价回到800多元，消费者的心态也逐渐企稳。</p><p>世界黄金协会中国区投资业务高级主管余铭敏表示，过去十年最大的变化在于，黄金正从以佩戴装饰为主的消费品，逐步转变为居民资产组合中的一类重要配置资产。有很多金融机构也开始发行含黄金策略的产品，并把原来的战术性黄金仓位，变成更具战略、更长期的策略。</p><p>在2026年收官之际，市场开始期待黄金拿到“新剧本”。大幕还未启，地缘冲突的消息却再度传来。兴业证券首席经济学家刘郁在研报中表示，美军打击古巴的消息未能扭转黄金跌势，美元是更强避险资产。</p><p>这一逻辑短期还将延续，金价仍受高利率和强美元压制。那么，拐点究竟在哪？</p><p>“美联储何时停止加息，决定2027年黄金投资时点何时出现。”招商证券首席宏观分析师张静静在研报中表示，当前主导金价的主要是金融属性。无论是美元指数还是美债实际利率走势，都与美联储货币政策挂钩。一旦美联储结束加息，黄金的货币属性将再次主导金价。</p><p>站在2027年的门槛上，招商银行资金营运中心预计，金价下方跌幅空间相当有限。全球央行大额购金、ETF资金在美联储加息周期告一段落后，或将成为有效的金价稳定器。</p><p>世界黄金协会预计，2027年全球央行购金量将高于约700吨的十年平均水平。中国社科院世界经济与政治研究所副所长张明撰文称，从大国央行购金行为与节奏看，国际金价跌破3000美元/盎司的概率很低，2027年有望在3300美元至4300美元/盎司区间波动。</p><p>世界黄金协会展望2027年全球黄金市场时称：在基准情景下，金价或在当前水平上下5%的区间内震荡；若全球经济走弱或金融市场承压，黄金或迎来10%至20%的上涨空间。黄金下行风险相对有限。</p><p>招银团队还认为：2027年打压黄金的AI叙事、美伊战争等话题或退出市场炒作视野；下半年等待美联储加息预期转为降息预期，金价有望反弹。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308620">
+  <h3>政策延长优化 六大行明确个人消费贷财政贴息细则</h3>
+  <div class="meta">第4版 · 财经新闻 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308620.htm" target="_blank">原文链接 ↗</a> · 436字</div>
+  <div class="body">
+    <p>◎新华社北京12月30日电</p><p>工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行表示，积极落实有关要求，个人消费贷款（含信用卡分期）财政贴息政策延续实施至2027年12月31日，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。</p>
+    <div class="rest"><p>财政部、国家发展改革委等六部门12月29日对外发布通知，明确自2027年1月1日起，延续并优化实施财政金融协同促内需政策。</p><p>六大行表示，为最大程度便利客户，此前已签署过相关贴息服务协议的客户，适用最新贴息政策，无需重新签订协议。同时，办理个人消费贷款和信用卡分期贴息不额外收取服务费用。</p><p>建设银行介绍，贴息比例为年化1个百分点，且最高不超过贷款合同利率的50%。</p><p>此外，中国银行说明，贴息范围包括个人消费贷款及信用卡分期，其中信用卡分期含专项分期、账单分期、商户分期、现金分期等各类分期产品。借款人可享受的个人消费贷款和信用卡分期业务累计贴息上限为每年5000元，2027年1月1日起将统一更新已申请贴息客户额度至5000元。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+</section>
+<section id="sec-4">
+  <div class="sec-head"><span class="sec-no">第5版</span><h2>特别报道</h2><span class="sec-cnt">8 篇</span></div>
+  
+<article class="card" id="art-2308626">
+  <h3>国智技术姚忠兵：AI时代资管平台建设重心应转向数据、模型和算力</h3>
+  <div class="meta">第5版 · 特别报道 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308626.htm" target="_blank">原文链接 ↗</a> · 629字</div>
+  <div class="body">
+    <p>12月29日，由上海证券报主办、基煜基金全程协办的“2026上海外滩资管数智发展大会”在上海黄浦举行。上海国智技术首席金融工程师姚忠兵围绕大模型能力如何构建资管应用平台新范式进行了分享。他表示，数据、模型和算力是AI时代的“三原力”，资管应用平台的建设重心应从应用建设转向这三项基础能力的建设。</p>
+    <div class="rest"><p>姚忠兵认为，每家机构对数据、业务流程、模型等的需求各不相同，固定功能的页面模式难以适应。系统提供商在定制化方面花费了大量人力物力，仍需经历从需求分析到研发、测试、上线的漫长流程。</p><p>在姚忠兵看来，金融科技部门或金融科技机构可以将数据清洗、模型构建等做成通用的基础能力。在此基础上，用户可以利用AI强大的应用层开发能力，自行构建满足个性化需求的应用。</p><p>“大模型可以赋能投资研究的全流程。”姚忠兵表示，投研场景丰富且变化较快，传统系统界面难以实时适配。借助AI，用户可以自主定制页面，也可以利用智能体调用各类数据，无需经历漫长的系统研发过程。</p><p>在风险管理方面，姚忠兵表示，过去风险分析依赖资深人员对众多量化指标和非量化信息作出主观判断，容易受到非理性心理的影响。如今，AI一方面可以把个人的经验转化为可复用的流程资产，另一方面可以减少非理性心理对投资决策的干扰。</p><p>“AI给建议，人做决定并担责。”姚忠兵表示，在引入大模型能力的同时，新的模型风险也随之而来。在系统设计过程中，需要确保全链路决策路径可追溯、模型逻辑可解释，并开展全周期评测，防范大模型幻觉，同时保留人工介入的环节。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308627">
+  <h3>浦发银行副行长张健：资管机构应立足受托责任  把能力建设落到实处</h3>
+  <div class="meta">第5版 · 特别报道 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308627.htm" target="_blank">原文链接 ↗</a> · 884字</div>
+  <div class="body">
+    <p>浦发银行副行长张健：资管机构应立足受托责任 把能力建设落到实处</p><p>12月29日，由上海证券报主办、基煜基金全程协办的“2026上海外滩资管数智发展大会”在上海黄浦举行。浦发银行副行长张健表示，低利率既是当前行业面临的现实考验，也是推动资管行业回归本源、重塑能力的重要契机。</p>
+    <div class="rest"><p>在张健看来，低利率环境下，居民财富配置需求正逐步由单一保本储蓄向多资产组合迁移，财富管理的普惠性与安全性要求进一步提升。同时，资管行业竞争也正由规模扩张转向价值创造，对资管机构的资产配置能力、产品研发能力、风险管理能力和长期服务能力等提出了更高要求。</p><p>结合当前低利率环境，张健认为，这一变化是宏观经济结构、金融运行方式和居民财富预期共同作用的结果，给资管行业带来三重影响，分别是收益来源的重构、需求结构的分化、风险形态的复杂化。</p><p>资管行业如何应对环境变化？张健认为，资管机构应立足受托责任，围绕客户需求、资产配置、风险控制和长期考核，持续完善经营管理体系，把能力建设落到实处。</p><p>一是以产品迭代为起点，重构对客户需求的理解方式。客户委托的并非同质化的“一笔资金”，而是“几类资金”，对应不同的久期、流动性要求与回撤容忍度，这就需要不同的策略、资产与产品去承接。</p><p>二是以组合管理为抓手，构建风险预算约束下的资产配置体系。立足客户需求及风险承受能力，坚持风险预算前置，合理确定组合整体风险水平。</p><p>三是以品控和披露为保障，建立可验证的受托责任。资管机构应将品控管理嵌入产品创设、投资运作、风险监测与到期复盘全过程，帮助投资者充分理解产品运作逻辑。</p><p>四是以长期考核为支撑，培育可持续的专业投资能力。顺应监管对长周期经营的导向，资管机构应逐步弱化对短期规模、阶段性收益的过度关注，引导投研团队立足长期视角开展宏观研判、资产定价、组合构建与风险管理，努力实现稳健、可持续的长期价值创造。</p><p>展望未来，张健表示，浦发银行将向内深耕、向新而行，把握财富管理转型和资管行业高质量发展的机遇，以稳健合规为底线、以投研能力为根基、以集团协同为支撑，持续提升资产配置和长期受托管理水平，为上海国际金融中心能级提升以及金融强国建设贡献应有之力。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308628">
+  <h3>申万宏源赵伟：积极线索正在显现  2027年投资重在“向内看”</h3>
+  <div class="meta">第5版 · 特别报道 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308628.htm" target="_blank">原文链接 ↗</a> · 744字</div>
+  <div class="body">
+    <p>申万宏源赵伟：积极线索正在显现 2027年投资重在“向内看”</p><p>12月29日，由上海证券报主办、基煜基金全程协办的“2026上海外滩资管数智发展大会”在上海黄浦举行。申万宏源证券首席经济学家赵伟在会上表示，经济结构转型关键阶段结构分化仍在，但积极线索正在积累，2027年可重点从技术突破、传统行业出清、价格格局改善和“向内看”等方向寻找景气向上线索。</p>
+    <div class="rest"><p>赵伟认为，中国经济转型已进入快速蜕变窗口，技术密集领域开始集中突破。境外资金对中国看法的变化以“DeepSeek时刻”为分界，此后对中国的关注度始终保持高位。</p><p>传统行业加快出清，对代表性企业的支撑已开始体现。赵伟表示，到三季度末，中下游价格韧性开始显现，固定资产周转率年内也普遍见底回升。对资本市场投资而言，不应忽视传统行业，部分经营状况稳定、价值价格低估的传统行业代表性企业具备配置价值。</p><p>从宏观角度寻找投资线索，他建议多“向内看”：一是重视内需中过去几年出清较彻底、定价被充分压制的领域；二是重视本土企业的产业积累及技术突围，国内很多领域经过很长时期的科研与产业迭代，已经具备较强国际竞争优势。</p><p>赵伟认为，中国庞大的市场如同一个非常高效的孵化器，产业一旦跑通，面对的却是全球市场。从“孵化”到“成熟”的过程，对应的恰是新的产业链、供应链从磨合到成熟的过程，中国庞大的消费市场与强大的制造业基础，是其他任何国家都不具备的基础条件。</p><p>上述基础能否进一步转化，关键还在于“科技、产业、金融”循环是否畅通。在赵伟看来，政策层面强调畅通“科技、产业、金融”循环、推动科技创新与产业创新深度融合，并以“人工智能+”为代表推进产业化与庞大消费市场结合，金融机构在服务产业快速转型升级中大有可为。赵伟建议，2027年更多关注结构中的积极线索，投资重在“向内看”。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308621">
+  <h3>数智赋能 聚势向新 共话资管行业高质量发展</h3>
+  <div class="meta">第5版 · 特别报道 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308621.htm" target="_blank">原文链接 ↗</a> · 119字</div>
+  <div class="body">
+    <p>12月29日，由上海证券报主办的“智赋资管，聚势向新”2026上海外滩资管数智发展大会在上海黄浦举行。来自政府、资管机构、科技企业、业界专家等300余名代表共聚一堂，探讨中国财富管理行业如何顺应数智变革之势，共话资管行业高质量发展新路径。</p>
+    <div class="rest"></div>
+    
+  </div>
+</article>
+<article class="card" id="art-2308622">
+  <h3>AI重塑资管行业 业内建议扎紧安全围栏</h3>
+  <div class="meta">第5版 · 特别报道 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308622.htm" target="_blank">原文链接 ↗</a> · 1081字</div>
+  <div class="body">
+    <p>在AI浪潮下，中国资管行业主动拥抱变革、深入谋篇布局。然而，资管受托资金的特殊性决定了AI应用不能止于提效，必须经得起净值表现、合规要求和业绩考核的闭环检验。12月29日，在由上海证券报主办、基煜基金全程协办的“2026上海外滩资管数智发展大会”上，多位行业专家围绕上述话题展开讨论与实践分享。</p>
+    <div class="rest"><p>“近期相关安全事件敲响警钟，需扎紧安全围栏、做好数据治理、完善政策法规责任体系，在打好这些基础后，AI才能安全、可靠，真正落到提升生产力的范畴。”信银理财总裁助理方琦在“AI浪潮重塑资产管理行业”圆桌对话中表示。</p><p>农银理财副总裁刘湘成列举了AI带来的变化：在投研端，AI明显提高了信息处理和策略研究效率，投资经理可以把更多精力放在资产配置、信用判断和客户需求匹配上；在风控端，提升组合风险识别和监测的及时性，提供信用预警等辅助作用；在客户交付端，AI可以用于客户画像、净值波动解释、投诉处理等。</p><p>在华泰资产副总经理尤小刚看来，AI应用还能提升交易执行纪律性和有效性，能够清晰地帮助我们区分短期扰动和长期价值，辅助投资决策，使保险公司的资负匹配更有前瞻性、更合理。</p><p>AI正在深度影响资管行业。与会嘉宾认为，AI在合规风控领域尤其大有可为。华锐技术董事长邹胜表示，合规风控在大型资管机构中是一项非常复杂的工作。传统合规风控体系经过多年的积累，不断“打补丁”，运作效率较低。</p><p>邹胜认为：将AI能力与专家经验相结合，可对大量风控规则进行分析、归纳和压缩；将精简后的规则加载至高性能实时风控引擎，大幅提升风控计算效率，并且可实现分层下钻、精确计算，团队能够迅速识别投资行为未通过风控审核的根本原因，及时调整方案。</p><p>工具越先进，越应明确边界。围绕人机边界如何划分，方琦介绍说，信银理财从引入AI之初就确立了“对内不对外，辅助不决策”的基本原则。</p><p>在此基础上，他提出三点实操原则：一是明晰责任边界。信银理财在银行风控框架下建立了定责、问责与追责机制，明确责任主体。二是厘清人机分工。大量算力部署在投研端，由AI负责搜集、统计、筛选信息，人工主要负责分析、判断和决策。三是将AI使用纳入公司全面风险管理体系。</p><p>此外，财富管理机构正借助AI，推动业务向买方投顾转型。京东财富副总经理冯永昌表示，京东财富打造机构智能体“资管小方”，纵向把金融工程策略沉淀为可复用的技能与工具，横向把资产配置、赛道配置、基金选品全链路SOP串联起来，提升投研服务效率。</p><p>展望未来，刘湘成认为，未来3年最关键的还是以AI重塑现有工作流程，推动每个岗位都配备智能体。如果能够实现，资管机构的工作效率、投资能力都将得到极大提高。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308623">
+  <h3>中国太保副总裁苏罡：四大创新驱动保险公司重塑资负管理模式</h3>
+  <div class="meta">第5版 · 特别报道 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308623.htm" target="_blank">原文链接 ↗</a> · 842字</div>
+  <div class="body">
+    <p>12月29日，由上海证券报主办、基煜基金全程协办的“2026上海外滩资管数智发展大会”在上海黄浦举行。中国太保副总裁苏罡在会上表示，低利率正在持续重塑中国保险公司的经营模式。穿越经济周期，保险公司重塑资负管理模式需要坚持创新驱动，包括制度设计创新、服务实体创新、资本市场创新、经营评价创新。</p>
+    <div class="rest"><p>苏罡表示：第一是制度设计创新，在资负新规、预定利率规则、新会计准则、偿付能力规则、长周期考核等一系列制度要求下，只有通过合理的制度设计创新，才能推动资负管理的“稳匹配”；第二是服务实体经济创新，做好金融“五篇大文章”、服务新质生产力，这是保险资金长期回报的最稳定来源；第三是资本市场创新，保险资金作为中国长期资本和耐心资本的标杆，要在稳定的市场机制下，更好实现资产负债管理的可持续性；第四是经营评价创新，要用营运利润等长期财务指标稳定预期，让资本市场更好理解保险公司的经营模式，支持保险公司更长期发展。</p><p>“无论是从北美、欧洲和日本市场来看，营运利润都是在本世纪初大家已经普遍在采用的、能更好地衡量保险公司价值和盈利稳定性的一个重要管理指标。”苏罡说，营运利润指标可以理清中长期投资预期与短期投资波动之间的关系，形成行业机构之间可比、可跟踪的标尺，推动资负管理、投资管理、财务管理、精算管理、资本管理在长期经营目标下的深度衔接，有利于改进与长期投资者的沟通方式、促进上市主体的长期价值提升。</p><p>在苏罡看来，低利率环境中保险公司的经营模式面临四个“重构”：重构公司治理与资产负债管理的关系；重构资产负债管理的制度、流程、系统、评价与人才；重构负债端的多元产品形态与精算假设；重构资产端价值链各环节间的内在关系与核心策略。</p><p>在低利率环境下如何做好权益资产投资，苏罡认为这是资负管理中的必答题。</p><p>据介绍，中国太保的权益投资策略是夯实和细化股息价值策略，持续强化多元布局。“我们坚持以股息价值策略为核心，与‘卫星’策略充分结合，通过确定性高的资产与成长类风格资产以及高赔率资产相结合，守住长期收益底线。”苏罡表示。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308624">
+  <h3>基煜基金董事长王翔：把握慢变量  培育新动能</h3>
+  <div class="meta">第5版 · 特别报道 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308624.htm" target="_blank">原文链接 ↗</a> · 977字</div>
+  <div class="body">
+    <p>基煜基金董事长王翔：把握慢变量 培育新动能</p><p>12月29日，由上海证券报主办、基煜基金全程协办的“2026上海外滩资管数智发展大会”在上海黄浦举行。基煜基金董事长王翔在主题演讲中表示，我国资管行业正处在由大向强的关键阶段，人口结构、经济发展阶段和监管导向是决定行业长期走势的根本力量，由此形成的三个慢变量，不会因短期市场波动而改变。</p>
+    <div class="rest"><p>就资金端来看，中长期资金成为行业增量的主体。王翔表示，居民财富正由实物资产和储蓄存款向标准化金融资产转移，以养老金、保险资金为代表的中长期资金持续扩容，构成未来十年行业发展最确定的增量。</p><p>在资产端，配置能力成为收益的核心来源。12月，10年期国债收益率首次跌破1.5%，依靠单一资产实现稳健收益的难度明显加大。王翔认为，资管机构的核心竞争力正由获取高收益资产，转向构建穿越周期的配置体系，“稳健不再是资产与生俱来的属性，而是配置能力和风险管理能力共同作用的结果”。</p><p>从机制端来看，行业由重规模向重回报转型。王翔表示，公募基金、保险资金、信托、银行理财等领域的改革指向同一个方向：考核更重长期，管理更重主动，披露更重透明。率先完成机制与能力切换的机构，将在新一轮发展中赢得主动。</p><p>而机遇能否兑现，取决于能力能否承接。结合基煜基金服务机构投资者10余年的实践，王翔提出三种新动能：</p><p>一是以研究为内核，提升甄别能力。全市场公募基金已接近1.5万只，关键在于从海量产品中形成可执行的配置清单。基煜研究团队为公募基金建立了统一的标签体系，其中权益类基金细分48条赛道，使底仓可穿透、策略可比较、风险可识别。</p><p>二是以陪伴为抓手，构建全周期服务体系。中长期资金需要贯穿投前、投中、投后的服务，数字化和人工智能正在提升各环节的效率与精度。以基煜基金打造的数字化基金交易平台基构通为例，其拥有2000余个字段的底层数据仓库，让报表从“定制开发”变为“配置生成”，将单张报表的交付周期，从10天压缩到30分钟。</p><p>三是以方案为载体，增强配置能力。王翔提出，单一产品将逐步让位于组合方案。如何以解决方案，服务不同机构风险收益目标和负债特征，这是资管机构和服务机构的共同课题。</p><p>“慢变量不会带来爆发式的惊喜，却会给长期主义者复利的回报。”王翔表示，面向下一个十年，基煜基金将继续守拙向新，以科技提效，以研究赋能，做机构投资者可靠的托举者、资管数字化进程坚定的建设者。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308625">
+  <h3>业内共议养老金融下一程：从“管好钱”到“建生态”</h3>
+  <div class="meta">第5版 · 特别报道 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308625.htm" target="_blank">原文链接 ↗</a> · 1039字</div>
+  <div class="body">
+    <p>12月29日，在由上海证券报主办、基煜基金全程协办的“2026上海外滩资管数智发展大会”上，来自保险、银行理财、信托的机构高管共聚一堂，围绕老百姓所想所盼，共同探讨养老金融发展的下一程：从资金供给到服务闭环，实现大康养生态的金融协同。</p>
+    <div class="rest"><p>中国太保寿险总经理助理刘余庆认为，未来20年到30年，大康养产业会是一条极具长期价值的优质赛道：“因为伴随着人均寿命提升，以及‘70后’等当前财富创造的主流人群进入养老阶段，他们必须做好相应的财富预算和养老规划，届时康养需求就会爆发。”</p><p>上海信托副总经理吴海波表示，如今上海60岁以上人口占比超过37%，居民养老需求显著提升，信托公司发力普惠养老服务信托正当其时。</p><p>金融机构布局大康养产业需要以满足客户需求为中心。“从慢病管理到居家养老，客户更关注的是有没有不同的团队，在不同的生命周期陪伴，给他们一些专业的选择和意见，这种多元需求是我们看到的发展趋势。”平安人寿董事长特别助理兼养老事业部总经理王宇科说。</p><p>王宇科认为，大康养产业发展周期长，需要保险等耐心资本投入，确保上下游供应商、服务商不受短期回报压力影响，专注于保障服务品质。</p><p>面对老百姓多元化的财富管理和康养服务需求，大康养生态的建设，需要各类金融机构各展所长。</p><p>友邦人寿副总经理张敏表示，参与养老金融，从业务底层逻辑来看，保险扮演着三种角色：风险对冲的基石、穿越周期的耐心资本、客户全生命周期的陪伴者。长寿时代下，居民健康、医疗、照护、财富积累等需求面临新的考验，而保险公司可以提供健康保障和养老财富规划。</p><p>杭银理财副总经理黄焱认为，养老产业是一个长期产业，需要耐心资本的投入，保险等单一产品很难贯穿整个养老产业投融资的始终，在这方面，银行理财负债周期较短，早期难进入，但待养老产业成熟后，可通过政府专项债、ABS等形式承接成熟资产后半程，与保险形成“接力分工”长效机制。</p><p>大康养生态建设是一项长期事业，金融机构在业务开展过程中也会遇到不少挑战。</p><p>“第一个挑战是运营成本的刚性。”吴海波说，不论大额还是小额普惠信托，尽调、签约、核验和运营流程都不能省略，纯靠人工做不出规模，固化基础规则和操作流程，压降单笔业务的边际成本势在必行。第二个调整是配套制度与服务能力不足同样制约推广，意定监护落地细则尚不健全，专业监护人及组织较难遴选，与信托合同的衔接规则有待完善。</p><p>在黄焱看来，目前养老理财试点规模占比仍偏低，部分机构尚未取得试点资格，若能有序扩大试点范围，养老理财产品有望在大康养生态中发挥更积极的作用。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+</section>
+<section id="sec-5">
+  <div class="sec-head"><span class="sec-no">第6版</span><h2>公司</h2><span class="sec-cnt">3 篇</span></div>
+  
+<article class="card" id="art-2308629">
+  <h3>材料厂商与机器人企业双向奔赴 轻量化材料规模化临界点或在2028年</h3>
+  <div class="meta">第6版 · 公司 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308629.htm" target="_blank">原文链接 ↗</a> · 2338字</div>
+  <div class="body">
+    <p>随着功能材料被写入工业和信息化部等九部门印发的《国家人形机器人产业标准体系建设指南（2026版）》（以下简称《指南》），以碳纤维、PEEK（聚醚醚酮）、镁合金等为代表的轻量化材料，正从产业链的隐形配角变成决定人形机器人续航、负载与安全冗余的关键一环。</p>
+    <div class="rest"><p>目前，多家材料厂商正加速切入机器人赛道，头部机器人企业亦开始批量采用轻量化材料。业内专家表示，随着机器人逐步走向规模化量产，轻量化材料的应用有望提速。受验证周期与加工工艺制约，这一进程的规模化临界点预计在2028年前后出现。</p><p>《指南》提到，人形机器人产业标准体系结构包括基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理等6个部分。</p><p>在业内人士看来，《指南》将功能材料纳入规范，等于给上游材料进入整机供应链提供了统一的技术接口，材料从“样件可选”变成“标准可依”，其中轻量化材料成为重要的发展方向。“人形机器人有望成为轻量化材料落地的重要赛道。”万丰奥威相关负责人此前在接受上海证券报记者采访时直言。</p><p>“今年以来，项目对接需求、联合开发项目数量及技术交流频次均显著增长，不少客户主动前来对接。”HRC汽车副总经理杨梅香向记者表示，自2026年起，越来越多的人形机器人厂商已将轻量化纳入设计输入条件，明确对材料重量、使用寿命、工作温度等指标提出硬性约束。</p><p>在杨梅香看来，人形机器人依靠电池驱动实现自主行走，整机重量越高，关节负载、发热与能耗压力随之上升，减重因此成为提升续航能力、改善能效水平最直接的路径之一。</p><p>钛虎机器人相关负责人表示，轻量化于人形机器人而言并非锦上添花的加分项，而是决定其能否落地实用的关键底线。其底层逻辑十分清晰：机器人自重每增加一公斤，可用于承载作业的载荷便相应减少一公斤，同时还会加剧续航与散热压力。轻量化的本质，就是把有限的出力预算，从支撑自身重量转移到承载有效负载上。</p><p>工业和信息化部信息通信经济专家委员会委员盘和林将轻量化需求进一步分层。他认为，消费级机器人或以铝镁合金、拓扑优化、注塑工艺为主；工业全尺寸机器人则在关节传动环节“以塑代钢”，PEEK玻纤复合材料将率先渗透；特种场景机器人的碳纤维与PEEK复合材料占比将提升。“减重的重点不只是外壳，而是关节、传动等核心部件，以提高部件灵活性、降低磨损度。”盘和林表示。</p><p>政策东风之下，材料厂商加速向机器人领域延伸。记者注意到，一批材料上市公司已公开披露在机器人领域的布局。</p><p>上纬新材相关负责人告诉记者，公司高性能复合材料技术已为机器人业务提供支撑，轻量化、高强度、安全柔性的材料开始应用于机器人脚掌、连杆等结构件的研发验证。此外，公司自研的QDD关节模组通过使用新材料，在关节性能相同的情况下，关节整体重量减少30%，提高了机器人的动力特性与续航能力。</p><p>“目前，HRC已服务于多家头部机器人企业，加速推动碳纤维在机器人领域的技术落地与商业化进程。”HRC相关负责人透露。</p><p>永茂泰已研发出耐高温、抗蠕变性能高的镁合金。永茂泰方面表示，将继续聚焦机器人零部件领域战略布局，参与机器人零部件产品的同步研发。</p><p>整机端同样在加速采用轻量化材料。优必选在11月底发布全新一代工业人形机器人Walker S3，整机采用航空级轻量化材料结合拓扑优化设计，较上代减重14.29%。松延动力高性能消费级人形机器人“小布米”同样采用轻量化材料。上纬新材旗下消费级具身智能品牌启元机器人今年9月发布启元Q1、启元T1两款个人机器人，本体采用轻量、高刚性的复合材料。</p><p>钛虎机器人相关负责人表示，行业轻量化路径主要分为三类：材料替代减重，功能集成，结构优化精简。近期，钛虎机器人发布的轻量化关节模组Lite-1，通过极简结构设计将整机部件精简至6个。行星关节模组PG-Lite系列采用电机控制板、驱动器与编码器三合一集成设计，轴向长度较同规格PG系列至多缩短14%，额定转速最高提升约54%。“这能够将人形机器人的头部、手腕等部位做得更加纤巧紧凑，同时为仿生包络与自由度布局留出更大设计余量。”钛虎相关负责人表示。</p><p>“面向复杂场景作业的人形机器人，对结构件的轻量化、高柔韧、耐疲劳、高响应灵敏度提出了更严苛的性能要求，直接重塑上游化工轻量化材料的需求逻辑。”光大证券在研报中判断，随着人形机器人逐步走向规模化，高端碳纤维、PEEK等材料将具备较高的应用潜力。</p><p>验证周期与工艺成本成掣肘</p><p>尽管前景可观，受访人士普遍认为，轻量化材料的规模化放量仍需跨越多重门槛。</p><p>“验证周期是最核心的考量因素。”盘和林表示：很多材料方案需要经历长期验证过程和应对长周期疲劳测试；加工工艺是第二道门槛，以PEEK注塑为例，其对设备精度要求极高；材料成本则排在最后。“预计规模化临界点大概在2028年出现。”他说。</p><p>这一判断与产业现状相互印证。记者了解到，目前不少材料企业的机器人业务仍处于培育初期，营收贡献占比暂时较低。杨梅香表示，当前行业仍处于验证早期阶段，材料及单个小样件的技术相对成熟，但面向人形机器人的专用测试标准、配套试验平台仍在搭建，行业整体处于送样测试与小批量同步验证的状态，“真正制约行业规模化量产的，并非材料本身的单价，而是成品件的综合成本”。</p><p>钛虎机器人相关负责人提到了材料可靠性的问题。“不少新型材料的长期可靠性尚未得到充分验证。机器人关节需要在高负载、高频次条件下长时间连续运转，实验室测试表现和数万小时实际工况下的耐久能力并不等同。团队会持续跟踪、预研新材料，但不会贸然将其大批量导入量产环节。”该负责人说。</p><p>从市场空间看，盘和林预计，到2030年，全球轻量化人形机器人配件规模有望达到150亿美元。在他看来，人形机器人整体市场空间仍在扩张，但需求尚未稳定，轻量化材料放量节奏可能比整机更靠后。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308630">
+  <h3>可转债市场2027年将迎规模“大考” 高溢价率与信用成定价核心因素</h3>
+  <div class="meta">第6版 · 公司 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308630.htm" target="_blank">原文链接 ↗</a> · 1948字</div>
+  <div class="body">
+    <p>可转债市场2027年将迎来多重挑战。</p><p>2027年1月，发行规模高达200亿元的上银转债即将到期兑付，可转债市场进入兑付高峰年。据测算，2027年可转债到期规模高达1218亿元。叠加提前赎回退出，整个可转债市场债券余额2027年或将跌破4000亿元大关。</p>
+    <div class="rest"><p>在日渐稀缺的环境中，可转债高溢价率现象成为市场关注的焦点。</p><p>部分机构人士认为，从2026年表现看，高溢价率大幅削弱了可转债跟随正股上行动能。同时，个别信用波动事件令低资质品种的抗风险能力大幅弱化。可转债此前“上不封顶，下有保底”的投资特性正在面临考验。</p><p>不过，机构人士还表示，未来随着A股公司盈利能力提升，2027年可转债市场依旧存在结构性机会。</p><p>可转债市场迎新一轮到期高峰</p><p>2027年可转债市场将迎来新一轮到期高峰。其中，规模较大的银行、农牧板块均为到期主力品种。</p><p>2027年1月，发行规模高达200亿元的上银转债即将到期。上海银行最新公告称，上银转债将于2027年1月20日停止交易，到期日为2027年1月24日。</p><p>根据募集说明书约定，在可转债期满后5个交易日内，上海银行将以可转债票面面值112%的价格向投资者赎回全部未转股的可转债。</p><p>Wind数据显示，2027年到期的可转债规模为1218亿元。其中，发行规模较大的品种占比较高。例如，发行规模500亿元的兴业转债以及生猪养殖行业的牧原转债、温氏转债、希望转2等。此外，2027年仍会有众多可转债通过提前赎回这一主流方式退出。</p><p>可转债供给仍存在不确定性。Wind数据显示，已披露预案的可转债拟发行规模为1191亿元。其中，长沙银行、西安银行等多家银行转债合计拟募资338亿元。</p><p>值得关注的是，近期尚未有银行相关债券发行的最新进展。</p><p>华创证券固收首席分析师周冠南表示，在中性情形下，2027年可转债新券上市规模约为当年到期余额的一半。若权益市场偏弱，计入强赎和自然转股后，全年或净萎缩约1106亿元。</p><p>数据显示，2023年末，存续可转债高达578只，债券余额为8758亿元。截至2026年12月30日收市，可转债市场规模已经大幅缩水，其中存续可转债为329只，债券余额为4623.04亿元。</p><p>一位机构人士表示，在到期和提前赎回的双重推动下，2027年可转债规模或大幅减少，存量余额将跌破4000亿元大关。</p><p>高溢价率延续 信用事件备受关注</p><p>在市场规模持续萎缩的背景下，高溢价率现象成为市场关注的焦点。</p><p>所谓“高溢价率”，即可转债的转股溢价率明显高于历史均值的现象。</p><p>上海懋良负责人沈忱向记者表示，一直以来可转债被认为具有“进可攻，退可守”的投资特性，但2026年下半年以来，可转债ETF跌幅与相关股指跌幅相近，并未体现低回撤和防御性的特点，这与此前高溢价率密不可分。</p><p>截至2026年12月30日，百元可转债的溢价率为25.24%，虽较11月高位有所回落，但仍显著高于2018年以来的均值20.78%。</p><p>沈忱认为，过去两年可转债市场涌入了不少新的投资者，可转债市场转股溢价率水涨船高。需要重视的是，尽管稀缺性导致可转债市场估值偏高，但可转债有明确的到期日，高溢价率并不会一直延续，临近到期之前往往会出现快速收敛。</p><p>不仅如此，信用事件的增多也令可转债“下有保底”的属性加速弱化。从各家机构年度展望看，信用事件备受关注。</p><p>沈忱表示，侨银转债案例给市场敲响警钟，低资质品种开始出现批量跌破面值的现象。因此，2027年投资者必须做好提前防范。</p><p>目前，宏图转债及闻泰转债等17只可转债跌破面值。其中，宏图转债一度跌破40元，信用评级降至CC级。</p><p>中信证券首席经济学家明明表示，2027年会有更多的可转债进入最后2年存续期，其中不少为大型可转债，其评级调整、信用冲击带来的扰动需要提前关注。</p><p>不过，不少机构认为，2027年可转债市场结构性机会也将出现。</p><p>国联民生证券首席固收分析师徐亮向记者表示，2027年宏观政策仍以稳增长和扩内需为主，“反内卷”推动部分行业供给出清和价格修复。在这一背景下，A股的驱动力有望从2026年的估值收缩，逐步转向盈利修复。当前，部分高弹性偏股可转债溢价率仍较高，但是短剩余期限的债性和平衡可转债的估值已明显回落，部分标的呈现较优的涨跌盈亏比。因此，2027年可转债相对正股的跟涨能力或将明显恢复。</p><p>国泰海通证券分析师顾一格认为，2027年A股仍具备政策托底、低利率和股债性价比支撑，但指数上行高度取决于企业盈利和增量资金。国内稳市机制进一步明确，中长期资金入市、分红回购和资本市场供需改善等有助于降低尾部风险。以上这些因素均有利于可转债的表现。</p><p>广州嗣盈资产总经理张晓东向记者表示，2027年可转债市场仍值得关注。目前，部分可转债已跌到价格底部区域。2027年部分可转债将触发下修机制，随着股票市场的企稳，优质品种将迎来表现机会。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308631">
+  <h3>价格创近三年新高 2027年煤炭供给格局或生变</h3>
+  <div class="meta">第6版 · 公司 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308631.htm" target="_blank">原文链接 ↗</a> · 2050字</div>
+  <div class="body">
+    <p>2026年秦皇岛港动力煤(Q&gt;5500)周度绝对价格走势</p><p>（数据来源：我的钢铁网）</p><p>12月30日，中国煤炭市场网发布的CCTD环渤海动力煤现货参考价5500大卡规格品收于1129元/吨，按同口径较上年同期上涨约442元/吨，创2024年以来新高。产地供应收缩、港口与电厂库存同步去化、寒潮推高日耗是近期煤价快速上涨的三大推手。</p>
+    <div class="rest"><p>2027年即将到来，供给条件将发生怎样的变化？有煤炭行业人士向上海证券报记者表示，煤矿产量按自然年核算，意味着此前因额度用尽而减产的煤矿或将集中复产。另有煤炭行业研究员预测，2027年秦皇岛港5500大卡动力煤价格中枢将集中在每吨800元至900元，较当前现货价格明显回落，煤炭供应格局将生变。</p><p>当前是传统的煤炭消费旺季。国家统计局数据显示，11月规上工业水电发电量同比下降11.7%，风电、太阳能发电增速分别放缓27.3个和17.6个百分点，火电发电量同比增长2.9%。</p><p>中煤能源12月18日披露的调研记录提到，入冬以来寒潮频发电厂日耗加速攀升、水电等新能源发力偏弱等因素均推动12月煤价先稳后扬。中国电力企业联合会（下称“中电联”）发布的《CECI指数分析周报》统计显示，截至12月24日，统计口径内燃煤电厂本月累计耗煤量同比增长11.5%。</p><p>当前的动力煤供给端却呈现全面收紧的局面。国家统计局数据显示，11月规上工业原煤产量为4.0亿吨、同比下降7.7%，1月至11月累计产量为42.2亿吨、同比下降4.2%。下水动力煤的中转环节——环渤海港口场存也处于快速去化的状态。“我的钢铁网”监测显示：12月25日当周，55个港口动力煤库存合计为5198.8万吨、周环比减少181.1万吨；秦皇岛港、曹妃甸港、京唐港三港场存合计2077万吨，同比减少871万吨。电厂的库存缓冲垫也在变薄。截至12月25日，全国493家样本燃煤电厂日均耗煤482.4万吨、周环比增加5.6万吨，厂内库存8896.7万吨，可用天数降至18天、较前一周减少1天。</p><p>“由于库存处于低位，电厂对现货的边际采购增加，近期煤价快速上涨是有需求支撑的。”一家电厂从事燃料采购的人士告诉记者。</p><p>然而，煤炭产量短期较难释放。“公司煤矿产量超过核定的指标，已停产一段时间，正在等待2027年元旦后再复工。”位于内蒙古鄂尔多斯的一家煤炭公司的销售人士向记者透露。</p><p>多位行业人士向记者证实，煤矿安全事故对行业的影响仍在延续中，主要产煤省份均加大了对煤矿安全的监管力度，且监管力度在四季度进一步升级。按7月1日起施行的《煤矿重大事故隐患判定标准》，煤矿全年原煤产量超过核定（设计）生产能力110%或井工煤矿季度原煤产量超过核定（设计）生产能力30%，即属重大事故隐患。</p><p>内蒙古某大型煤炭企业的煤炭调运业务主管高金鑫在接受记者采访时表示，针对煤矿的合规边界是不断收紧的，而煤矿的生产额度普遍已提前用尽。近期有关部门还在开展“回头看”抽查，煤矿超产一旦被认定就要停产整改，基本没有煤矿去做铤而走险的事。</p><p>随着当前动力煤市场价涨至近3年新高，煤炭行业利润也迎来快速修复。国家统计局12月27日发布的数据显示，1月至11月煤炭开采和洗选业营业收入为26854.5亿元、同比增长13.6%，营业成本为17986.5亿元、增长5.7%。收入增速比成本增速高出7.9个百分点。</p><p>华阳股份12月18日回应投资者称，进入10月以来，各矿井均保持正常生产且运行稳定，预计四季度产销量环比有望进一步改善，全年原煤产量计划保持不变。公司主业为煤炭，煤价高位对盈利总体偏正面。</p><p>中煤能源在预测12月煤价时判断，北方港口5500大卡动力煤现货价格区间为每吨1016元至1040元。当前的动力煤市场价显然已明显高出预测上沿。</p><p>煤炭生产成本是刚性的，因此煤价上涨会显著放大利润倍数。按照煤炭行业资深研究员的测算，以年营收规模在1500亿元左右的煤炭企业为例，煤价每上涨100元/吨，对应的企业利润将增加30亿元至40亿元。</p><p>2027年煤炭供需格局或生变</p><p>“2027年元旦过后，煤矿将迎来新的生产周期。”高金鑫表示，随着煤矿复产比例上升，煤炭供应形势将好转，煤价将趋于平稳。</p><p>在中国煤炭市场网的专家看来，当前市场恐高情绪在持续升温，行情已经进入高风险博弈窗口期，若后期供给节奏加快、寒潮影响弱于预期，动力煤市场的调整压力将快速上升。</p><p>从更长的时间维度来看，业界普遍认为，2027年我国的煤炭消费量增长有限，需求端相对平稳，分歧在于供给端。银河证券公用环保行业报告预计，2027年我国原煤产量将同比增加近2亿吨，达到49亿吨，增幅接近5%。中信证券报告则预计，在安监的继续约束下，2027年我国动力煤新增产量在5500万吨至6000万吨之间，进口煤小幅增长1.8%。业内普遍预测，2027年5500大卡动力煤价格中枢将集中在每吨800至900元。</p><p>另有业内人士透露，当前煤价高企，业内仍然存在违规转卖、挪占长协煤炭资源的情况。若2027年长协环节的制度约束有效收紧，或将对煤价形成一定的支撑。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+</section>
+<section id="sec-6">
+  <div class="sec-head"><span class="sec-no">第7版</span><h2>公司</h2><span class="sec-cnt">5 篇</span></div>
+  
+<article class="card" id="art-2308632">
+  <h3>锚定算力大机遇  万亿华为再出发 2026年营收或首破万亿元</h3>
+  <div class="meta">第7版 · 公司 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308632.htm" target="_blank">原文链接 ↗</a> · 1776字</div>
+  <div class="body">
+    <p>锚定算力大机遇 万亿华为再出发 2026年营收或首破万亿元</p><p>华为2026年营收有望首次站上万亿元</p><p>12月30日，华为轮值董事长徐直军在2027年新年致辞中披露，2026年华为销售收入预计将超过1万亿元人民币，创历史新高。</p>
+    <div class="rest"><p>这份一年一度的致辞，既是一份成绩单，也是一张路线图：在营收有望首次站上万亿元台阶之后，华为2027年把资源投向何处、如何守住经营质量、怎样破解供应约束，答案均清晰呈现。</p><p>对华为而言，“万亿”二字分量十足。2020年，华为销售收入达8914亿元，距万亿元仅一步之遥；受外部制裁升级等影响，2021年华为营收回落至6368亿元。此后，华为用五年时间逐级修复，2025年实现销售收入8809.41亿元。按照此次预计口径，2026年华为营收将实现两位数同比增长，不仅收复失地，更一举刷新历史峰值。</p><p>支撑这一跃升的是多条业务线的同步向好。联接领域，华为助力运营商建成60万个5G-A站点，为约1.8亿用户提供极速网络体验；算力领域，昇腾950系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理提供算力支撑；终端与生态方面，鸿蒙手机、平板及PC设备数超过1亿台，跨越生态发展的规模临界点。此外，华为基于六年实践总结出芯片设计“韬定律”，以“时间缩微”代替传统“几何缩微”，为产品竞争力与产业演进提供新的路径。</p><p>在营收创历史新高的当口，华为保持冷静克制。“华为能够克服极端困难活下来，首先要感谢国家的战略指引以及广大客户和合作伙伴的鼎力支持。对此，我们要始终心怀感恩，保持谦虚谨慎，绝不能自我膨胀，甚至滋生傲慢心态。”徐直军说。站上万亿元新台阶，华为强调回归以客户为中心的本质，依靠过硬的产品和优质的服务为客户创造价值，赢得客户发自内心的认可。</p><p>战略聚焦 锚定算力“大机会”</p><p>如果说营收数字回答的是“过去做得怎么样”，战略定调则是回答“未来资源往哪里投”。徐直军在新年致辞中明确：算力基础设施是确定性的大机会。2027年，华为将把有限资源集中到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设机会三个方向上。</p><p>这一定调有扎实的基本盘支撑。此前，徐直军曾透露，2026年昇腾芯片发货量已突破百万，未来五年有望实现十倍增长，昇腾将以近乎一年一代、算力翻倍的速度持续演进。</p><p>在新年致辞中，华为进一步明确商业变现路径：坚持硬件战略，以销售硬件产品及服务实现商业变现；基础软件和工具链通过开源开放繁荣生态；盘古大模型则聚焦支持华为自身产品、网元、网络和算力平台的智能化，持续开源，与昇腾形成深度亲和。</p><p>与此同时，华为再次强调“战略聚焦”。徐直军表示，“该投入的投足，该收缩的收缩，该关闭的关闭”，通过经营规则优化控制“虚胖”，不让“假币驱逐真币”，让产品和业务回归主航道。</p><p>“各产业都要面向AI时代提升竞争力，抓住智能化机会。联接产业要抓住AI带动数据中心网络建设的机会，终端要追求AI体验领先，AIDC供电解决方案部要构筑AIDC供电解决方案竞争力，云计算要将可获取的算力资源转换为价值。”徐直军说。</p><p>新的一年着力解决供应瓶颈</p><p>“今天，人工智能带来了新的历史性机遇，华为已经走在正确的方向上。”徐直军说。走向新的胜利，供应瓶颈是主要短板。徐直军判断，全球AI关键供应资源的争夺已进入白热化阶段，地缘政治的不确定性将导致半导体先进制程、底层装备和材料在长时间内持续紧张，“一定要提高警惕，各产业都可能面临供应风险与竞争力挑战”。</p><p>这一判断直指国产算力产业链规模交付的现实约束。随着昇腾超节点等产品供不应求，先进制造产能、存储、高速互联等关键环节的供需矛盾日益凸显。华为的应对之策是供应链“结盟”：与战略供应商共建高质量、有竞争力的健康产业链，通过联合创新提高产品竞争力，构筑长期稳定的供应格局。</p><p>对产业链而言，这意味着角色转换——从过去“共渡难关”的应急保供，转向提前投入、共担风险、共享增长的长期同盟。对行业而言，华为的定调再次确认：国产算力竞争已从“有没有”进入“好不好，稳不稳”的深水区，能否把规模化交付的质量做好，将决定这一轮产业红利的最终分配。</p><p>营收有望首破万亿元，是华为过去多年攻坚克难的成果，而徐直军在致辞中反复提到的“聚焦”“质量”“供应”，则勾勒出这家公司在AI时代行稳致远的战略取向。华为要带领产业链突围的不仅是供应瓶颈，更是产品可靠性和生态可持续性。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308633">
+  <h3>“热点”信息披露岂能只讲“前半句”</h3>
+  <div class="meta">第7版 · 公司 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308633.htm" target="_blank">原文链接 ↗</a> · 1190字</div>
+  <div class="body">
+    <p>唯特偶近日公告称，公司及相关责任人收到深圳证监局警示函。经查，公司在光模块、先进封装等相关业务收入及在手订单规模较小的情况下，在2026年4月至5月的投资者关系活动中信息披露不完整，且未充分提示风险。这一警示函，不仅是对一家上市公司违规行为的纠偏，也是对A股市场长期存在的“蹭热点”式信息披露顽疾的一次精准敲打。</p>
+    <div class="rest"><p>今年4月至5月，正值AI算力与光模块概念火热之际，唯特偶在不到一个月内密集发布了7份投资者关系活动记录表，其中6份提及光模块应用，2份提及先进封装。对于一家主营微电子焊接材料的企业而言，这些前沿应用场景无疑极具吸引力。然而，公司在推介时只强调了产品与热点领域的“关联”，却刻意隐去了关键的“后半句”——具体的收入贡献和订单规模。直到6月回复深交所关注函时，真相才浮出水面：两项业务营收占比均不足1%，相关主要客户在手订单合计仅千余元。</p><p>这种“说一半，留一半”的信息披露策略，本质上是一种选择性误导。产品能用于光模块，并不代表该业务已形成规模效应；技术上有应用可能，也不能替代对经营实质影响的说明。当关键数据缺位时，投资者看到的只是公司与热点概念的虚幻连线，难以判断其真实业绩含金量。</p><p>北京威诺律师事务所主任杨兆全的分析可谓一语中的：此类不完整披露涉嫌构成误导性陈述，让投资者基于片面信息作出决策，损害了市场的公平性。投资者可依法索赔，后续能否获赔及赔偿数额，将由法院结合虚假陈述的重大性、交易因果关系、损失因果关系等因素依法认定。</p><p>唯特偶并非孤例。2026年以来，监管部门对“蹭热点，炒概念”的打击力度显著升级。有公司多次通过投资者互动平台回答产品商业航天应用进展，却未准确完整说明订单金额及占比较小等情况，随后被监管部门处罚；有公司在公众号发布采购市场关注度极高的产品的消息，但未说明产品用途、对公司生产经营的影响及相关风险，收到行政处罚事先告知书。</p><p>今年以来，A股市场因误导性陈述引发的行政处罚及事先告知书有近10起，查处效率之高、处罚力度之大，释放出明确信号：无论通过法定公告、互动平台还是社交媒体发布信息，只要涉及重大市场热点，都必须确保真实、准确、完整。</p><p>监管部门的核心意图清晰：上市公司必须把话讲完整。新技术的应用、新订单的获取，若与投资者决策相关，理应客观披露“有多少”“进展如何”“风险何在”。这不仅是合规底线，更是上市公司赢得长期信任的基础。“前半句”或许能短暂吸引目光，但唯有加上“后半句”才能检验成色。把一句话前因后果讲清楚、说完整，既是信息披露的底线，也是上市公司赢得长期信任绕不开的重要一课。</p><p>对于上市公司而言，摒弃借科技之名、行炒作之实的投机心态，回归主业，以透明、规范的信息披露回应市场关切，才是穿越周期、实现高质量发展的必由之路。对于投资者而言，面对突如其来的“热点”利好，亦需保持理性，穿透概念迷雾，审视基本面真相，避免为信息不对称轻易“埋单”。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308634">
+  <h3>以智能化穿越周期 雪榕生物探索“食用菌+AI”转型</h3>
+  <div class="meta">第7版 · 公司 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308634.htm" target="_blank">原文链接 ↗</a> · 2260字</div>
+  <div class="body">
+    <p>面对金针菇价格的回暖，雪榕生物董事长蒋智保持着清醒：“消费者需求已从增量阶段转入存量阶段，依靠扩产抢占市场份额的老路已不再适用。”入主雪榕生物一年有余，蒋智正在尝试通过AI智能化改造、产品结构升级、产能规划优化等途径，为这家食用菌企业换上一套新增长逻辑</p>
+    <div class="rest"><p>临近年末，火锅、烧烤等餐饮需求回升。具有周期属性的金针菇随之进入消费旺季。中国食用菌商务网统计数据显示，截至2026年12月末，金针菇报价回升至约6元/公斤，较二季度消费淡季约3元/公斤的价格明显上涨。</p><p>面对价格回暖，雪榕生物董事长蒋智保持着清醒：“消费者需求已从增量阶段转入存量阶段，依靠扩产抢占市场份额的老路已不再适用。”入主雪榕生物一年有余，蒋智正在尝试通过AI智能化改造、产品结构升级、产能规划优化等途径，为这家以金针菇为主要产品的食用菌企业，换上一套新增长逻辑。</p><p>价格的起落，是食用菌行业难以规避的周期属性。2026年一季度，金针菇出厂价维持在每公斤5元至6元，雪榕生物单季实现归母净利润1.73亿元。进入二季度，金针菇价格跌破3元/公斤，公司单季亏损约1.55亿元。此后，金针菇价格持续低迷，公司前三季度累计亏损0.47亿元。</p><p>“金针菇行业近年的产能扩张与价格剧烈波动，是我们在落地农业新质生产力发展要求的过程中，必须直面的现实课题。”蒋智对上海证券报记者表示，靠调转部分高成本产线、压减亏损菇种来优化产能结构行之有效，但也存在边界。</p><p>2026年9月，由蒋智实控的青岛万紫千鸿智能科技有限公司（原上海万紫千鸿智能科技有限公司）正式接管雪榕生物的生产经营。此后，公司经营策略从规模导向彻底转为效益导向，确立“以利定销，以销定产”原则，不再按设计产能满负荷生产。</p><p>“头部企业减产，在一定程度上能够托举价格底部。但市场价格能否企稳，仍取决于全行业的整体在产规模。”蒋智表示，持续压产会削弱固定成本摊薄效应、抬升单位成本，且会打断连续生产工艺验证的经验积累，拉长复产后的产能爬坡周期，因此减产降本需把握合理边界。</p><p>在守住金针菇基本盘的同时，雪榕生物开始向多品类延伸，升级产品结构。据介绍，冬虫夏草、鹿茸菇、牛肝菌等特色品种均在推进试产与市场投放。新品种同样遵循以销定产逻辑，优先完成产品品质和销售渠道验证。</p><p>食用菌，是典型的工厂化农业。传统生产模式是在适配菇类生长需求的厂房内，用温控、湿控、风控、光控等设备模拟生长环境，并依托操作人员的经验设定参数、巡检纠偏。</p><p>“过去行业完成的工厂化改造，属于机械工业时代的产业变革，主要解决了稳定生产的问题，现在要通过智能化，解决效率和成本的问题。”蒋智表示。</p><p>2026年中央一号文件明确，因地制宜发展农业新质生产力，促进人工智能与农业发展相结合，拓展无人机、物联网、机器人等应用场景，加快农业生物制造关键技术创新。</p><p>从雪榕生物的智能化尝试来看，公司为发展农业新质生产力，搭建了三层业务架构：底层是存储与算力硬件；中层是操作系统搭配食用菌行业大模型；上层是食用菌工厂、采收机器人、智能终端等场景应用。</p><p>为使战略落地，2026年11月，雪榕生物全资设立上海兆亿鸿智能科技有限公司，定位为AI、存储与算力硬件的产业承接平台。12月，公司披露拟出资4500万元参股上海佰玥超芯科技有限公司45%股权，计划依托合作方的物理AI操作系统与底层大模型技术，联合开发食用菌农业大模型。</p><p>“数据已经和菌种、设备并列，成为企业重要的生产要素。”蒋智表示，雪榕生物手握国内规模较大、连续性强的食用菌生产数据集，具备行业新进入者短期内难以积累的资源壁垒。</p><p>据介绍，食用菌农业大模型现已完成场景梳理与小试。污染预警准确率、环境设定优化、单产提升幅度、吨耗下降等核心指标，以及品种选育、品种结构商业化效果等，将在工序上线后逐项验证。</p><p>在原有设备和工艺的基础上叠加行业垂类模型，食用菌工厂高度参数化的环境控制系统得以和菌种表现、成品率等数据打通，经由大模型输出环境设定、污染与品质预警、排产及能耗优化等建议，再下发至生产设备执行，最后将结果回流校正模型。这套模型判断经验成熟后，可从单一工厂向公司九大生产基地复制。</p><p>雪榕生物这场自上而下的变革，始于2025年的控制权变更。记者了解到，新控股股东入主初期的工作重心集中于董事会层面的合规治理与风险防控，直至2026年二季度未干预具体业务经营。进入2026年9月，公司完成业务经营人员调整，经营策略随之快速革新。</p><p>“在发展农业新质生产力的过程中，人工智能等技术是重要抓手，但两者的结合需要循序渐进。我们为推动公司转型所做的布局和尝试，首要落点是服务主业，改善主业的生产效率和成本结构，实现长期可持续发展。”蒋智说。</p><p>对于公司本轮转型的底层逻辑，蒋智将其概括为三项生产要素的重组：劳动者从人工值守设备转向人机协同作业；劳动资料从单机自动化升级为智能装备搭配行业模型；劳动对象从菌种拓展为菌种叠加生产数据。</p><p>据介绍，雪榕生物设立全资科技平台，并拟参股一家科技企业，既是布局第二增长曲线的组织基础，也是服务主业发展的关键落点。通过对外开展科技股权投资，公司计划依托存储算力硬件支撑食用菌农业大模型运行，并依靠大模型和具身智能机器人完成食用菌生产体系改造。不过，蒋智也表示，对科技产业的投入规模需与主业现金流水平相匹配，避免挤压主业流动性。</p><p>在行业规模效应见顶后，以人工智能为抓手推进智能化升级，成为雪榕生物穿越周期的长期解法。下一阶段，雪榕生物计划围绕科技农业、绿色农业、质量农业、品牌农业等方向进一步实施智能化升级，为培育农业新质生产力开展具象尝试。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308635">
+  <h3>炬光科技多个光通信产品步入批量交付与扩产阶段</h3>
+  <div class="meta">第7版 · 公司 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308635.htm" target="_blank">原文链接 ↗</a> · 899字</div>
+  <div class="body">
+    <p>“公司光通信业务已形成成熟产品批量供应、新产品订单导入及前沿技术产业化准备的梯次商业化格局。”日前，炬光科技在接待投资者现场调研时表示，公司将持续推进相关产品的客户导入、订单交付和规模化生产，推动更多技术和产品成果实现商业化转化。</p>
+    <div class="rest"><p>公司介绍了光通信相关产品的具体商业化阶段。一是可插拔光模块光学元器件已实现批量交付，2026年第三季度导入新客户并进入量产；OCS透镜阵列进入量产爬坡阶段。二是外置激光器耦合光学产品已获得多家客户批量订单并开始批量出货；V型槽阵列已获得批量订单并实现交付。三是节距误差测量系统已获得客户批量订单并实现交付。四是光通信衬底材料正面向多家客户开展样品验证。五是MPLA技术许可业务已与一家客户签署许可协议并开始执行，相关试验生产线正在推进。</p><p>当被问及公司精密光学模压产线主要产品、产能时，炬光科技表示，公司精密光学模压产线主要生产面向光通信应用的精密模压光学元器件，包括可插拔光模块用单透镜及透镜阵列（玻璃材质）及外置激光器耦合透镜，相关产品已由前期小批量交付逐步进入规模化量产阶段。</p><p>在持续扩大产能规模的同时，炬光科技实际产量快速增长，产能利用率保持较高水平。目前，公司正持续推进东莞基地精密光学模压产能建设，规划于2027年初形成约400万件/月的生产能力。该规模是现阶段的扩产目标，后续公司将结合客户订单、需求规划及产能利用情况，适时推进一步扩产，持续提升规模化交付能力。</p><p>公司光刻-反应离子蚀刻产线主要生产应用于光通信领域的单透镜及透镜阵列（硅、熔融石英）、NXN大尺寸透镜阵列等光学元器件，同时支持FAU-PIC光耦合用的MPLA、PMLA等相关产品及技术的产业化。公司通过韶关及瑞士、马来西亚等生产基地的前后道工艺协同，持续提升相关产品的规模化制造和交付能力。</p><p>此外，公司晶圆级同步结构化光学产线主要生产工业应用光学产品及光通信领域的高通道密度V型槽阵列等产品。目前，V型槽阵列已获得客户批量订单并开始交付。公司正根据光通信客户需求扩充V型槽阵列产能，由德国基地负责前道加工、东莞基地承担后道制造。预计2027年初，德国基地相关前道加工V型槽阵列产能达到50万件/月。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+<article class="card" id="art-2308636">
+  <h3>信息披露违规问题频发 华立股份年内二收罚单</h3>
+  <div class="meta">第7版 · 公司 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308636.htm" target="_blank">原文链接 ↗</a> · 863字</div>
+  <div class="body">
+    <p>12月30日晚，华立股份公告称，公司及相关责任人收到广东证监局行政监管措施决定书。广东证监局决定，对公司采取责令改正的行政监管措施，对时任董事长何全洪、董建刚，以及公司董秘孙伟、财务总监孙媛媛4人采取出具警示函的行政监管措施。</p>
+    <div class="rest"><p>回溯过往公告可见，这是公司今年之内第二次被监管采取行政监管措施。</p><p>公告显示，广东证监局依据《上市公司现场检查规则》等规定对公司进行现场检查，认定华立股份存在两方面问题：</p><p>其一，关联方和关联交易披露不完整。华立股份未准确识别并披露对成都川海西部智慧科技有限公司、康定供排水有限责任公司业务经营和财务安排具有重大影响这一情形，未在2025年年报中将上述两家公司披露为关联方，也未将对康定供排水公司的销售收入披露为关联交易。</p><p>其二，销售业务内部控制执行不到位。华立股份子公司苏州尚源智能科技有限公司部分项目存在“施工在先，投标在后”的情形，而公司2024年度内部控制评价报告并未如实反映这一问题。</p><p>广东证监局认为，上述问题导致华立股份披露的相关信息不准确，何全洪、董建刚作为公司时任董事长，孙伟、孙媛媛分别作为董事会秘书、财务总监，未按照相关规定履行勤勉尽责义务，对上述违规行为负有主要责任。广东证监局决定对华立股份采取责令改正的行政监管措施，对何全洪、董建刚、孙伟、孙媛媛采取出具警示函的行政监管措施。同时，公司应对相关责任人员进行内部问责，并于收到决定书30日内完成整改、报送整改及内部问责情况报告。</p><p>2026年5月26日，华立股份收到广东证监局发出的警示函。经查，2025年三季度，华立股份未按《企业会计准则第14号——收入》审慎判断市政水务项目收入核算方法，导致当季财务信息披露不准确，影响营业收入9619.47万元、归母净利润1464.66万元。2026年4月，公司披露前期会计差错更正公告予以更正。</p><p>因该财务信息披露不准确的行为违反相关规定，广东证监局决定，对董建刚、孙媛媛采取出具警示函的行政监管措施。</p><p>由此可见，华立股份规范运作能力正接受持续考验，公司能否在30日内交出一份合格的整改答卷，市场拭目以待。</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+</section>
+<section id="sec-7">
+  <div class="sec-head"><span class="sec-no">第8版</span><h2>上证研究</h2><span class="sec-cnt">1 篇</span></div>
+  
+<article class="card" id="art-2308987">
+  <h3>中国上市公司内部控制指数（2025）的制定、分析与评价</h3>
+  <div class="meta">第8版 · 上证研究 · <a href="https://paper.cnstock.com/html/2026-12/31/content_2308987.htm" target="_blank">原文链接 ↗</a> · 5470字</div>
+  <div class="body">
+    <p>图1：2023—2025年度上市公司内部控制水平</p><p>图5：数据资产化与内部控制</p><p>图7：是否收到问询函或监管函与内部控制</p>
+    <div class="rest"><p>图6：内部控制审计意见与内部控制</p><p>图3：供应链多元化与内部控制</p><p>图4：数智化水平与内部控制</p><p>图2：新质生产力水平与内部控制</p><p>□ 陈汉文 董望 黄轩昊</p><p>2025年是“十四五”规划收官之年，也是谋划“十五五”时期经济社会发展的重要一年。这一年，党的二十届四中全会胜利召开，审议通过了《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》，强调“坚持以经济建设为中心，以推动高质量发展为主题，以改革创新为根本动力”，并将“坚持统筹发展和安全”作为“十五五”时期经济社会发展必须遵循的重要原则。这一年，我国经济工作坚持稳中求进工作总基调，国内生产总值首次突破140万亿元，比上年增长5.0%，经济社会发展主要目标任务顺利完成，高质量发展取得新成效。富有竞争力的企业是经济高质量发展的微观基础，健全有效的内部控制是企业提升经营管理水平、增强风险防范能力的重要保障。在统筹高质量发展和高水平安全的背景下，切实提升上市公司内部控制质量，对于促进企业稳健经营、推动资本市场高质量发展具有重要意义。</p><p>我国高度重视内部控制，并持续推动企业内部控制发展。自2008年6月发布《企业内部控制基本规范》以来，我国陆续发布《企业内部控制配套指引》，并出台《国务院关于进一步提高上市公司质量的意见》《关于进一步提升上市公司财务报告内部控制有效性的通知》《关于强化上市公司及拟上市企业内部控制建设推进内部控制评价和审计的通知》等文件，凸显内部控制在提升公司质量方面的重要意义。2024年，内部控制被首次写入会计法，在第二十五条提出“各单位应当建立、健全本单位内部会计监督制度，并将其纳入本单位内部控制制度”，为建立健全内部控制体系提供了坚实的法律基础。2025年5月，中共中央办公厅、国务院办公厅公开发布《关于完善中国特色现代企业制度的意见》，明确提出“鼓励企业设立独立的内控、法务机构，提升管理效率”，充分体现了内部控制在完善中国特色现代企业制度、提升企业科学管理水平和推动企业高质量发展中的重要作用。</p><p>自2010年以来，我们借鉴国内外通用的评估方法，结合我国的实际情况，构建了一套系统的内部控制指数评价体系，对我国上市公司内部控制发展状况进行持续跟踪、评价和分析，旨在全面客观地评价我国上市公司的内部控制现状，为政府监管、企业完善内部控制以及领导层决策提供有用的参考。今年，我们持续第17年跟踪我国上市公司内部控制发展状况，并对上市公司2025年度内部控制质量进行评价和分析，以期提升上市公司内部控制质量，助力企业行稳致远，促进经济的高质量发展。</p><p>二、内部控制评价方法及样本</p><p>我们依据《企业内部控制基本规范》及其配套指引，综合考虑法律法规及相应文件，同时借鉴国内外已有的内部控制评价研究，确定了内部环境、风险评估、控制活动、信息与沟通、内部监督等5个一级评价指标、24个二级指标、43个三级指标、144个四级指标的四级指标体系。我们采用层次分析法（AHP）和变异系数法确定指标权重。基于此，对每项指标加权平均即得到内部控制评价指数，其五个要素（一级指标）得分分别构成内部环境指数、风险评估指数、控制活动指数、信息与沟通指数和内部监督指数。</p><p>本研究对2025年我国沪深两市上市公司内部控制水平进行评价。在剔除期间退市或证券代码发生变更的旧代码记录后，我们得到5170家上市公司样本。我们收集了上市公司截止到2026年4月30日的公开资料，包括公司年度报告、内部控制自我评价报告、社会责任报告等定期公告、临时公告、公司的规章制度以及处罚和重大事件等。依据的资料主要来源于交易所网站、中国证监会等监管部门网站以及上市公司官方网站等。</p><p>三、上市公司内部控制总体状况评价</p><p>（一）我国上市公司内部控制总体状况</p><p>2023年至2025年间，我国上市公司内部控制总体水平保持稳中有升的发展态势。如图1所示，三年间内部控制指数均值分别为53.37分、54.75分和55.11分，均值呈现逐年提升的趋势，并首次突破55分。从内部控制构成要素来看，内部环境、风险评估、控制活动、信息沟通以及内部监督指数相较于2023年总体保持一定程度的提升或基本稳定，体现了上市公司在高质量发展的背景下，持续完善内部控制体系，不断提升经营管理水平和风险防范能力。值得注意的是，上市公司内部环境和内部监督在五要素中处于后两位，是内部控制亟待补强的重点短板。</p><p>（二）我国各省份内部控制总体状况</p><p>我国各省份经济社会发展水平存在一定差异，上市公司在各地区的分布不均衡，总体上，东部沿海经济发达地区上市公司数量多。为了减少地区上市公司数量对均值的影响，我们基于内部控制百强企业分析各地区内部控制水平。内部控制百强企业为内部控制得分位于前一百的企业，代表了高水平内部控制企业。北京（22家）、上海（14家）、广东（13家）和浙江（11家）位居前四，合计占据百强企业的60个席位，表明经济活跃地区和治理体系较为成熟的省份更易孕育高质量内部控制标杆企业。这些地区良好的经济发展基础、相对健全的市场监管机制和较为丰富的公司治理实践，为上市公司完善内部控制体系、提升内部控制质量创造了有利条件。</p><p>（三）我国各行业内部控制总体状况</p><p>内部控制水平在不同行业上市公司之间表现出较大差异。如表1所示，2025年金融业内部控制指数均值为64.62分，继续位居各行业之首。交通运输、仓储和邮政业（58.47分）、住宿和餐饮业（57.41分）以及电力、热力、燃气及水生产和供应业（57.33分）分别位居第二至第四。从行业内部控制水平的变化来看，19个门类行业中有17个行业的内部控制指数均值较2024年有所提高，表明我国各行业内部控制质量总体呈现稳步提升的良好态势，内部控制体系建设取得较为广泛的成效。综合类行业、建筑业以及文化、体育和娱乐业的内部控制水平仍处于行业相对低位，在完善内部控制体系、提升风险防范能力和规范经营管理等方面仍有较大的提升空间。</p><p>（一）新质生产力与内部控制分析</p><p>新质生产力是以创新为核心驱动力，突破传统经济增长与生产力发展模式，具备高科技、高效能、高质量特征且契合新发展理念的先进生产力质态。新质生产力的载体包括新一代信息技术、人工智能、生物技术、新能源、新材料等战略性新兴产业。这类产业具有高附加值、高创新性和强渗透性等特点，能够推动产业结构优化升级，引领经济发展方向，为经济增长赋能。我们根据CSMAR数据库中各公司的新质生产力发展水平进行分组，比较结果如图2所示。2025年，新质生产力水平较高和较低公司的内部控制指数均值分别为56.00分和55.14分。就各构成要素而言，新质生产力水平较高的公司在内部环境、控制活动和信息沟通方面具有一定优势，其中：信息沟通指数高出3.93分；风险评估和内部监督指数则略低于新质生产力水平较低的公司。这表明新质生产力水平较高的公司整体具有较好的内部控制基础，但仍须进一步加强风险评估和内部监督，推动生产力发展与内部控制建设相协调。</p><p>（二）供应链与内部控制分析</p><p>近年来，随着外部经营环境不确定性增加，提升产业链供应链韧性和安全水平成为企业实现高质量发展的重要保障。供应链多元化不仅有助于降低企业对单一或少数供应商和客户的依赖，增强企业抵御外部风险的能力，也对企业资源配置、业务协调和经营管理提出了更高要求。借鉴已有文献的做法，我们利用企业前五大供应商采购比例与前五大客户销售比例的均值衡量供应链集中度，并据此将企业区分为供应链多元化程度较高和较低的公司。图3结果表明，2025年两类公司的内部控制指数均值分别为55.74分和54.20分，相差1.54分。从内部控制五要素来看，供应链多元化程度较高公司的各项指数均高于供应链多元化程度较低的公司，其中内部环境和控制活动方面的优势较为明显。这表明健全的内部控制体系是企业优化供应链配置、协调供应链合作关系和提升供应链风险防范能力的重要支撑。</p><p>（三）数智化与内部控制分析</p><p>近年来，随着大数据、云计算和人工智能等新一代信息技术的快速发展及其与实体经济的深度融合，企业数字化转型加速向智能化迈进。以人工智能为代表的数智技术能够实现流程自动化和决策智能化，推动内部控制由事后监督向事前预警和事中动态监控转变。我们借鉴已有文献的做法，利用企业已获授权的人工智能相关专利数量反映企业的数智化水平，从而将企业区分为数智化水平较高和较低的公司。图4结果表明，数智化水平较高的上市公司，其内部控制整体水平明显优于数智化水平较低的公司。同时，数智化水平较高公司的内部控制五要素指数均高于数智化水平较低的公司，尤其在内部环境、控制活动和信息沟通方面表现出较为明显的优势，反映出数智技术在优化内部治理环境、提升业务流程管控效率和改善企业信息质量等方面发挥着重要作用。</p><p>（四）数据资产化与内部控制分析</p><p>随着数字经济深入发展，数据日益成为企业开展生产经营活动和实现价值创造的重要资源，数据资产化是释放数据要素价值的重要途径。2024年1月1日，《企业数据资源相关会计处理暂行规定》正式施行，进一步规范了企业数据资源的会计处理和信息披露。数据资产化不仅有助于推动企业数据资源的开发利用和价值实现，也对企业数据治理、资产管理和风险防范提出了更高要求。图5结果表明，2025年数据资产化公司与未数据资产化公司的内部控制指数均值分别为59.18分和55.10分，相差4.08分。从内部控制五要素来看，数据资产化公司的各项指数均高于未数据资产化公司，尤其在内部环境和信息沟通方面具有较为明显的优势。这表明数据资产化与企业内部控制质量密切相关，健全的数据治理体系和规范的数据资产管理是企业提升内部控制质量的重要支撑。</p><p>（五）内部控制审计意见与内部控制分析</p><p>内部控制审计是对企业财务报告内部控制有效性进行独立评价的重要方式，在内部控制审计报告披露日益普及的背景下，审计意见类型成为反映企业内部控制质量的重要信号。我们按照内部控制审计意见类型将公司分为标准意见和非标准意见两类，比较结果如图6所示。2025年，两类公司的内部控制指数均值相差20.10分，且标准意见公司的五要素指数均高于非标准意见公司，其中控制活动指数相差28.13分，信息沟通指数相差22.58分。</p><p>（六）是否收到问询函或监管函与内部控制分析</p><p>问询函和监管函是证券交易所履行一线监管职责的重要手段。两类函件在识别潜在风险、规范上市公司经营管理和保护投资者合法权益等方面发挥着重要作用。我们根据上市公司2025年是否收到问询函或监管函进行分组，比较结果如图7所示。未收到函件和收到函件公司的内部控制指数均值分别为55.89分和51.59分，相差4.30分，且前者的内部控制五要素指数均高于后者。其中，内部环境方面的差异最为突出，相差9.20分。上市公司应进一步完善公司治理结构，强化合规意识和业务流程管控，从源头上防范经营风险与合规风险。</p><p>我们对2025年我国上市公司的内部控制进行分析和评价，结果表明，2025年上市公司内部控制总体水平进一步提高，内部控制指数均值首次突破55分。内部环境和内部监督仍是上市公司内部控制中相对薄弱的方面，亟须进一步改善，以提升整体管控效能、增强风险防范能力。近年来，内部环境、风险评估和控制活动水平持续提高，信息沟通水平总体保持稳定。分类分析结果表明，新质生产力发展水平高、供应链多元化、数智化程度高以及推动数据资产化的公司具有较高的内部控制水平，而收到非标准内控审计意见和问询函或监管函的公司内部控制水平相对较低。此外，我国上市公司内部控制水平在地区和行业方面仍存在一定差异。在统筹高质量发展和高水平安全的背景下，上市公司应强化内部控制认知和意识，将内部控制体系建设与企业发展战略紧密结合，充分发挥数智技术对内部控制的赋能作用，推动内部控制五要素协同改善，不断提升经营管理水平和风险防范能力，为企业行稳致远和资本市场高质量发展奠定坚实基础。</p><p>（陈汉文系南京审计大学审计学部主任；董望系浙江大学财务与会计研究所副所长；黄轩昊系福州大学经济与管理学院会计系党总支书记）</p><p>表1：行业内部控制指数排行榜</p><p>2025排名 2024排名 行业门类 2025 2024</p><p>1 1 金融业J 64.62 64.14</p><p>2 3 交通运输、仓储和邮政业G 58.47 57.45</p><p>3 8 住宿和餐饮业H 57.41 55.63</p><p>4 4 电力、热力、燃气及水生产和供应业D 57.33 56.63</p><p>5 6 卫生和社会工作Q 56.78 56.04</p><p>6 5 采矿业B 56.66 56.15</p><p>7 7 科学研究和技术服务业M 56.36 56.02</p><p>8 9 信息传输、软件和信息技术服务业I 56.05 55.23</p><p>9 11 批发和零售业F 55.96 54.59</p><p>10 2 居民服务、修理和其他服务业O 55.04 62.90</p><p>11 19 教育P 54.69 50.86</p><p>12 12 制造业C 54.66 54.40</p><p>13 10 房地产业K 54.64 54.59</p><p>14 13 租赁和商务服务业L 54.63 54.02</p><p>15 16 水利、环境和公共设施管理业N 53.93 52.58</p><p>16 14 农、林、牧、渔业A 53.21 53.22</p><p>17 15 文化、体育和娱乐业R 52.75 52.58</p><p>18 17 建筑业E 52.70 51.90</p><p>19 18 综合S 52.67 51.26</p></div>
+    <button class="expand-btn" type="button">查看全文 ▾</button>
+  </div>
+</article>
+</section>
+
+  <footer>
+    数据来源：上海证券报电子版（paper.cnstock.com） · 生成时间：2026-12-31<br>
+    内容版权归上海证券报社所有，本页面仅供个人阅读参考
+  </footer>
+</div>
+<script>
+document.querySelectorAll('.expand-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var card = btn.closest('.card');
+    var open = card.classList.toggle('open');
+    btn.textContent = open ? '收起 ▴' : '查看全文 ▾';
+    if (!open) { card.scrollIntoView({behavior:'smooth', block:'nearest'}); }
+  });
+});
+</script>
+</body>
+</html>
