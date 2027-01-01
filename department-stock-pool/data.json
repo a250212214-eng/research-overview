@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31 21:38",
+  "updatedAt": "2027-01-01 21:40",
   "managers": [
     {
       "id": "fang-dan",
@@ -2857,6 +2857,216 @@
       "strategy": "双路径选股 · 行动优先Top5＋双榜共振（候选观察）",
       "kind": "dual-path",
       "records": [
+        {
+          "date": "2027-01-01",
+          "sourceUpdated": "2027-01-01 20:06:00",
+          "sourceBatch": "57",
+          "sourceMarketDate": "2026-12-31",
+          "sourceIntraday": false,
+          "title": "批次 #57 · 元旦休市研究观察（行情12/31，2026年YTD）；无双榜共振，星球抓取再次失败",
+          "items": [
+            {
+              "code": "002850",
+              "name": "科达利",
+              "sourceGroup": "行动优先级Top 5（池外观察）",
+              "rank": 1,
+              "sourceState": "等待买点",
+              "technicalScore": 88,
+              "confirmationScore": 20,
+              "eventScore": 61,
+              "eventGrade": "A",
+              "sourceNote": "池外观察；热评自动推导，量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第1位：池外观察，热评自动推导事件A 61分、技术88分、确认+20；量能与时机未通过，事件证据仍需核实。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-31",
+                "close": "189.22",
+                "change": "+8.75%",
+                "marketCapYi": "541.92",
+                "ytd": "+21.79%",
+                "return20d": "+23.58%",
+                "ytdBaseline": 155.36,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 153.11,
+                "return20dBaselineDate": "2026-12-03",
+                "sources": [
+                  {
+                    "label": "选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（2026年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002850,day,2025-12-31,2026-12-31,350,qfq"
+                  },
+                  {
+                    "label": "腾讯同日盘后收盘与市值",
+                    "url": "https://qt.gtimg.cn/q=sz002850"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "301529",
+              "name": "福赛科技",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 2,
+              "sourceState": "事件待核",
+              "technicalScore": 88,
+              "confirmationScore": 20,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第2位：技术88分，确认+20；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-31",
+                "close": "234.96",
+                "change": "+12.42%",
+                "marketCapYi": "295.07",
+                "ytd": "+190.96%",
+                "return20d": "+37.73%",
+                "ytdBaseline": 80.754,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 170.6,
+                "return20dBaselineDate": "2026-12-03",
+                "sources": [
+                  {
+                    "label": "选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz301529,day,2025-12-31,2026-12-31,350,qfq"
+                  },
+                  {
+                    "label": "腾讯同日盘后收盘与市值",
+                    "url": "https://qt.gtimg.cn/q=sz301529"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "301550",
+              "name": "斯菱智驱",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 3,
+              "sourceState": "事件待核",
+              "technicalScore": 88,
+              "confirmationScore": 17,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第3位：技术88分，确认+17；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-31",
+                "close": "151.06",
+                "change": "+10.95%",
+                "marketCapYi": "506.58",
+                "ytd": "+58.35%",
+                "return20d": "+26.41%",
+                "ytdBaseline": 95.398,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 119.5,
+                "return20dBaselineDate": "2026-12-03",
+                "sources": [
+                  {
+                    "label": "选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz301550,day,2025-12-31,2026-12-31,350,qfq"
+                  },
+                  {
+                    "label": "腾讯同日盘后收盘与市值",
+                    "url": "https://qt.gtimg.cn/q=sz301550"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "603728",
+              "name": "鸣志电器",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 4,
+              "sourceState": "事件待核",
+              "technicalScore": 82,
+              "confirmationScore": 17,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第4位：技术82分，确认+17；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-31",
+                "close": "62.09",
+                "change": "+1.62%",
+                "marketCapYi": "260.08",
+                "ytd": "-14.15%",
+                "return20d": "+17.51%",
+                "ytdBaseline": 72.325,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 52.84,
+                "return20dBaselineDate": "2026-12-03",
+                "sources": [
+                  {
+                    "label": "选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh603728,day,2025-12-31,2026-12-31,350,qfq"
+                  },
+                  {
+                    "label": "腾讯同日盘后收盘与市值",
+                    "url": "https://qt.gtimg.cn/q=sh603728"
+                  }
+                ]
+              }
+            },
+            {
+              "code": "000423",
+              "name": "东阿阿胶",
+              "sourceGroup": "行动优先级Top 5",
+              "rank": 5,
+              "sourceState": "事件待核",
+              "technicalScore": 80,
+              "confirmationScore": 15,
+              "eventScore": null,
+              "eventGrade": null,
+              "sourceNote": "量能、时机未通过；无买点信号",
+              "reason": "行动优先级Top5第5位：技术80分，确认+15；事件待核，量能、时机未通过；无买点信号。",
+              "reasonType": "来源榜单状态及评分",
+              "market": {
+                "date": "2026-12-31",
+                "close": "54.84",
+                "change": "-1.54%",
+                "marketCapYi": "350.88",
+                "ytd": "+18.43%",
+                "return20d": "+6.59%",
+                "ytdBaseline": 46.305,
+                "ytdBaselineDate": "2025-12-31",
+                "return20dBaseline": 51.45,
+                "return20dBaselineDate": "2026-12-03",
+                "sources": [
+                  {
+                    "label": "选股来源",
+                    "url": "https://aba05e6ad8c88afda.app.workbuddy.host/?sharecode=AROAW2VYLS"
+                  },
+                  {
+                    "label": "腾讯行情前复权日K（年初至今及20交易日）",
+                    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz000423,day,2025-12-31,2026-12-31,350,qfq"
+                  },
+                  {
+                    "label": "腾讯同日盘后收盘与市值",
+                    "url": "https://qt.gtimg.cn/q=sz000423"
+                  }
+                ]
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-31",
           "sourceUpdated": "2026-12-31 20:02:26",
