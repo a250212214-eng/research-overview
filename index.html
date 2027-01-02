@@ -422,6 +422,8 @@ a { color:inherit; }
 
     <a class="nav-item" data-cat="research-team" href="#/research-team">研究团队<span class="nb"></span></a>
 
+    <a class="nav-item" data-cat="trading" href="#/trading">交易<span class="nb"></span></a>
+
     <a class="nav-item" data-cat="team" href="#/team">部门管理<span class="nb"></span></a>
 
     <div class="side-ft">研究归档<br>北京时间 · UTC+8</div>
@@ -721,6 +723,16 @@ a { color:inherit; }
       </div>
     </section>
 
+    <!-- 交易 -->
+    <section class="sec" id="sec-trading">
+      <div class="box">
+        <h3>交易</h3>
+        <div class="team-grid">
+          <a class="team-btn" href="https://kline-duel-71b3a.neonflame8192.chatgpt.site/training.html" target="_blank" rel="noopener noreferrer" style="--c1:#214c85;--c2:#237d88;"><b>K线对决</b><span>60日历史行情 · 200日人机双盲模拟交易</span></a>
+        </div>
+      </div>
+    </section>
+
     <!-- 部门管理 -->
 
     <section class="sec" id="sec-team">
@@ -782,7 +794,7 @@ var TITLES = {
 
   'stock':'股票研究', 'daily':'每日日报', 
 
-  'brief':'每日10分钟', 'us-economy':'美国经济每日简报', 'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'research-team':'研究团队', 'xiaohong':'小红的工作结果', 'team':'部门管理', 'stock-pool':'部门股票池汇总'
+  'brief':'每日10分钟', 'us-economy':'美国经济每日简报', 'weekly':'每周复盘', 'research':'研究积累', 'product':'研究资料库', 'research-team':'研究团队', 'xiaohong':'小红的工作结果', 'trading':'交易', 'team':'部门管理', 'stock-pool':'部门股票池汇总'
 
 };
 
@@ -880,7 +892,7 @@ function syncWeeklyCount(){
   if (cardCount) cardCount.textContent = count + ' 期 · 指数周涨跌';
 }
 syncWeeklyCount();
-for(const [cat,selector] of Object.entries({stock:'.ncard',product:'.product-card','research-team':'.team-btn',team:'.team-btn'})){
+for(const [cat,selector] of Object.entries({stock:'.ncard',product:'.product-card','research-team':'.team-btn',trading:'.team-btn',team:'.team-btn'})){
  document.querySelector('[data-cat="'+cat+'"] .nb').textContent=document.querySelectorAll('#sec-'+cat+' '+selector).length;
 }
 document.querySelector('#sec-daily h3 span').textContent='共 '+document.querySelectorAll('#dailyList .d-item').length+' 期 · 按月归档';
